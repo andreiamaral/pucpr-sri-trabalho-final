@@ -12,3 +12,4 @@
 *.pgm binary
 # Preservar bytes de fontes e evidências para os manifestos SHA-256.
 atividades/** -text
+evidencias/** -text

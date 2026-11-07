@@ -17,6 +17,7 @@ log/
 **/.runtime/
 **/runtime/
 .venv-vision/
+*.egg-info/
 **/datasets/*/images/train/
 **/datasets/*/labels/train/
 **/datasets/*/images/val/
