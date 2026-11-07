@@ -1,0 +1,593 @@
+{
+  "audit": "Independent stdlib audit; conversion module not imported",
+  "source_sha256": "7bff3a5f164ece1a65b71a9cae2f7da4a3b6c4f17cf38984b9a43ea9fcef3de2",
+  "source_hash_matches_capture_log": true,
+  "world_sha256": "a0d2e7d2e1139de639749af553cc87633895264a767a33fb96520ae8bb7e9820",
+  "world_hash_matches_source": true,
+  "scans": 20,
+  "total_beams": 14400,
+  "counts": {
+    "valid": 12680,
+    "positive_infinity": 1720
+  },
+  "all_counts_match_expected_720": true,
+  "timestamps_strictly_increasing": true,
+  "timestamp_interval_min_s": 0.09999999999999964,
+  "timestamp_interval_max_s": 0.10000000000000009,
+  "static_ranges_identical_across_scans": true,
+  "all_geometric_hit_classes_agree": true,
+  "geometry_method": "Analytic ray/AABB intersections from collision box extents read directly from the SDF, at sensor height0.3m and identity orientation.",
+  "geometry_limit": "Comparison against this ideal simulated scene; not a hardware accuracy certificate or an official tolerance. No noise configured.",
+  "csv_comparison": {
+    "performed": true,
+    "csv": "resultados\\all_beams.csv",
+    "rows": 14400,
+    "valid_rows": 12680,
+    "maximum_coordinate_difference_m": 0,
+    "every_original_beam_present_once": true,
+    "angles_and_frames_match_source": true,
+    "passed": true
+  },
+  "per_scan": [
+    {
+      "scan_index": 0,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 0
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 1,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 100000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 2,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 200000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 3,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 300000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 4,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 400000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 5,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 500000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 6,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 600000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 7,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 700000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 8,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 800000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 9,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 1,
+        "nanosec": 900000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 10,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 0
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 11,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 100000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 12,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 200000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 13,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 300000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 14,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 400000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 15,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 500000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 16,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 600000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 17,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 700000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 18,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 800000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    },
+    {
+      "scan_index": 19,
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "stamp": {
+        "sec": 2,
+        "nanosec": 900000000
+      },
+      "last_angle_minus_declared_max_rad": -3.6973506212234497e-07,
+      "ideal_ray_box_hits": {
+        "parede_traseira": 148,
+        "parede_direita": 214,
+        "caixa_frontal": 46,
+        "caixa_diagonal": 60,
+        "parede_esquerda": 166
+      },
+      "ideal_vs_measured_hit_mismatches": [],
+      "range_residual_abs_m": {
+        "n": 634,
+        "median": 0.0016229152093416577,
+        "p95_linear": 0.007330409804852468,
+        "maximum": 0.016441411025843955
+      }
+    }
+  ]
+}

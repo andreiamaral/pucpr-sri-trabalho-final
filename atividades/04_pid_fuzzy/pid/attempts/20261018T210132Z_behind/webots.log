@@ -1,0 +1,5 @@
+INFO: 'TurtleBot3Burger' extern controller: Waiting for local or remote connection on port 14919 targeting robot named 'TurtleBot3Burger'.
+INFO: 'TurtleBot3Burger' extern controller: connected.
+INFO: 'TurtleBot3Burger' extern controller: disconnected, waiting for new connection.
+Warning: The X11 connection broke (error 1). Did the X11 server die?
+AL lib: (EE) alc_cleanup: 1 device not closed

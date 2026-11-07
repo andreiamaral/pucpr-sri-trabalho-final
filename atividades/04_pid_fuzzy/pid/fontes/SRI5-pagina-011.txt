@@ -1,0 +1,9 @@
+Vamos praticar!
+ O trabalho de um Engenheiro de Controle!
+ Sintonia (Tuning)  é o processo de ajustar os ganhos 
+Kp,Ki,Kd para obter a resposta desejada.
+ Nosso objetivo:  Levar a tartaruga ao alvo da forma mais 
+rápida e suave possível.
+ Setar uma posição desejada; 
+ Ler a posição no '/turtle1/pose'
+ Publicar velocidades no '/turtle1/cmd_vel'

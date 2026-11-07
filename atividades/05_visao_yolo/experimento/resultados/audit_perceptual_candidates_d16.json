@@ -1,0 +1,44 @@
+{
+  "method": "256-bit horizontal difference hash after grayscale LANCZOS resize 17x16. Different-split candidates only. Visual review is required; this heuristic does not establish scene independence.",
+  "maximum_hamming_distance": 16,
+  "inventory_sha256": "c132df78c2b78ed378734493656980ff661ad19a3454816e33234fead83c9e91",
+  "image_count": 1416,
+  "candidate_count": 7,
+  "candidates": [
+    {
+      "a": "datasets/original/images/test/image834.jpg",
+      "b": "datasets/original/images/train/image833.jpg",
+      "hamming_distance_256_bits": 2
+    },
+    {
+      "a": "datasets/original/images/test/image927.jpg",
+      "b": "datasets/original/images/train/image926.jpg",
+      "hamming_distance_256_bits": 6
+    },
+    {
+      "a": "datasets/original/images/test/image63.jpg",
+      "b": "datasets/original/images/train/image78.jpg",
+      "hamming_distance_256_bits": 9
+    },
+    {
+      "a": "datasets/original/images/test/image40.jpg",
+      "b": "datasets/original/images/train/image42.jpg",
+      "hamming_distance_256_bits": 10
+    },
+    {
+      "a": "datasets/original/images/test/image708.jpg",
+      "b": "datasets/original/images/train/image681.jpg",
+      "hamming_distance_256_bits": 15
+    },
+    {
+      "a": "datasets/original/images/test/image708.jpg",
+      "b": "datasets/original/images/train/image690.jpg",
+      "hamming_distance_256_bits": 15
+    },
+    {
+      "a": "datasets/original/images/test/image708.jpg",
+      "b": "datasets/original/images/train/image713.jpg",
+      "hamming_distance_256_bits": 15
+    }
+  ]
+}

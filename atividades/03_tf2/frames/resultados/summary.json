@@ -1,0 +1,740 @@
+{
+  "pose_tests": [
+    {
+      "name": "identity_planar",
+      "requested_position": [
+        0,
+        0,
+        0.16
+      ],
+      "requested_quaternion_xyzw": [
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "set_pose_command": [
+        "gz",
+        "service",
+        "-s",
+        "/world/tf_demo_world/set_pose",
+        "--reqtype",
+        "gz.msgs.Pose",
+        "--reptype",
+        "gz.msgs.Boolean",
+        "--timeout",
+        "4000",
+        "--req",
+        "name: \"tf_demo_robot\" position: {x: 0 y: 0 z: 0.16} orientation: {x: 0 y: 0 z: 0.0 w: 1.0}"
+      ],
+      "set_pose_response": "data: true",
+      "observed_model": {
+        "header": {
+          "stamp": {
+            "sec": 1,
+            "nanosec": 250000000
+          },
+          "frame_id": "tf_demo_world"
+        },
+        "child_frame_id": "tf_demo_robot",
+        "translation": [
+          0.0,
+          0.0,
+          0.16
+        ],
+        "quaternion_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "observed_pose_batch": [
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 250000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_rr_link",
+          "translation": [
+            -0.18,
+            -0.14,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 250000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_rl_link",
+          "translation": [
+            -0.18,
+            0.14,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 250000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_fr_link",
+          "translation": [
+            0.18,
+            -0.14,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 250000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_fl_link",
+          "translation": [
+            0.18,
+            0.14,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 250000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/lidar_link",
+          "translation": [
+            0.0,
+            0.0,
+            0.19999999999999998
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 250000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/base_footprint",
+          "translation": [
+            0.0,
+            0.0,
+            -0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 250000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/base_link",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 250000000
+            },
+            "frame_id": "tf_demo_world"
+          },
+          "child_frame_id": "tf_demo_robot",
+          "translation": [
+            0.0,
+            0.0,
+            0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "query_stamp": {
+        "sec": 1,
+        "nanosec": 250000000
+      },
+      "clock_latest_at_query": {
+        "sec": 1,
+        "nanosec": 250000000
+      },
+      "lookups": 56,
+      "passed": true
+    },
+    {
+      "name": "translation",
+      "requested_position": [
+        1,
+        -0.5,
+        0.16
+      ],
+      "requested_quaternion_xyzw": [
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "set_pose_command": [
+        "gz",
+        "service",
+        "-s",
+        "/world/tf_demo_world/set_pose",
+        "--reqtype",
+        "gz.msgs.Pose",
+        "--reptype",
+        "gz.msgs.Boolean",
+        "--timeout",
+        "4000",
+        "--req",
+        "name: \"tf_demo_robot\" position: {x: 1 y: -0.5 z: 0.16} orientation: {x: 0 y: 0 z: 0.0 w: 1.0}"
+      ],
+      "set_pose_response": "data: true",
+      "observed_model": {
+        "header": {
+          "stamp": {
+            "sec": 1,
+            "nanosec": 650000000
+          },
+          "frame_id": "tf_demo_world"
+        },
+        "child_frame_id": "tf_demo_robot",
+        "translation": [
+          1.0,
+          -0.5,
+          0.16
+        ],
+        "quaternion_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "observed_pose_batch": [
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 650000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_rr_link",
+          "translation": [
+            -0.17999999999999994,
+            -0.14,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 650000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_rl_link",
+          "translation": [
+            -0.17999999999999994,
+            0.14,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 650000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_fr_link",
+          "translation": [
+            0.17999999999999994,
+            -0.14,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 650000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_fl_link",
+          "translation": [
+            0.17999999999999994,
+            0.14,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 650000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/lidar_link",
+          "translation": [
+            0.0,
+            0.0,
+            0.19999999999999998
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 650000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/base_footprint",
+          "translation": [
+            0.0,
+            0.0,
+            -0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 650000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/base_link",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 1,
+              "nanosec": 650000000
+            },
+            "frame_id": "tf_demo_world"
+          },
+          "child_frame_id": "tf_demo_robot",
+          "translation": [
+            1.0,
+            -0.5,
+            0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "query_stamp": {
+        "sec": 1,
+        "nanosec": 650000000
+      },
+      "clock_latest_at_query": {
+        "sec": 1,
+        "nanosec": 650000000
+      },
+      "lookups": 56,
+      "passed": true
+    },
+    {
+      "name": "yaw_90",
+      "requested_position": [
+        1,
+        -0.5,
+        0.16
+      ],
+      "requested_quaternion_xyzw": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "set_pose_command": [
+        "gz",
+        "service",
+        "-s",
+        "/world/tf_demo_world/set_pose",
+        "--reqtype",
+        "gz.msgs.Pose",
+        "--reptype",
+        "gz.msgs.Boolean",
+        "--timeout",
+        "4000",
+        "--req",
+        "name: \"tf_demo_robot\" position: {x: 1 y: -0.5 z: 0.16} orientation: {x: 0 y: 0 z: 0.7071067811865475 w: 0.7071067811865476}"
+      ],
+      "set_pose_response": "data: true",
+      "observed_model": {
+        "header": {
+          "stamp": {
+            "sec": 2,
+            "nanosec": 50000000
+          },
+          "frame_id": "tf_demo_world"
+        },
+        "child_frame_id": "tf_demo_robot",
+        "translation": [
+          1.0,
+          -0.5,
+          0.16
+        ],
+        "quaternion_xyzw": [
+          0.0,
+          0.0,
+          0.7071067811865475,
+          0.7071067811865476
+        ]
+      },
+      "observed_pose_batch": [
+        {
+          "header": {
+            "stamp": {
+              "sec": 2,
+              "nanosec": 50000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_rr_link",
+          "translation": [
+            -0.18000000000000005,
+            -0.1399999999999999,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 2,
+              "nanosec": 50000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_rl_link",
+          "translation": [
+            -0.17999999999999994,
+            0.1399999999999999,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 2,
+              "nanosec": 50000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_fr_link",
+          "translation": [
+            0.17999999999999988,
+            -0.14000000000000012,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 2,
+              "nanosec": 50000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/wheel_fl_link",
+          "translation": [
+            0.17999999999999994,
+            0.1399999999999999,
+            -0.03
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 2,
+              "nanosec": 50000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/lidar_link",
+          "translation": [
+            -5.551115123125783e-17,
+            0.0,
+            0.19999999999999998
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 2,
+              "nanosec": 50000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/base_footprint",
+          "translation": [
+            -5.551115123125783e-17,
+            0.0,
+            -0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 2,
+              "nanosec": 50000000
+            },
+            "frame_id": "tf_demo_robot"
+          },
+          "child_frame_id": "tf_demo_robot/base_link",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "header": {
+            "stamp": {
+              "sec": 2,
+              "nanosec": 50000000
+            },
+            "frame_id": "tf_demo_world"
+          },
+          "child_frame_id": "tf_demo_robot",
+          "translation": [
+            1.0,
+            -0.5,
+            0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        }
+      ],
+      "query_stamp": {
+        "sec": 2,
+        "nanosec": 50000000
+      },
+      "clock_latest_at_query": {
+        "sec": 2,
+        "nanosec": 50000000
+      },
+      "lookups": 56,
+      "passed": true
+    }
+  ],
+  "lookups": 168,
+  "passed_lookups": 168,
+  "all_passed": true,
+  "static_send_count": 1,
+  "dynamic_send_count": 41,
+  "first_clock": {
+    "sec": 0,
+    "nanosec": 2000000
+  },
+  "last_clock": {
+    "sec": 2,
+    "nanosec": 352000000
+  },
+  "offsets": {
+    "base_footprint": [
+      0,
+      0,
+      -0.16
+    ],
+    "lidar_link": [
+      0,
+      0,
+      0.2
+    ],
+    "wheel_fl_link": [
+      0.18,
+      0.14,
+      -0.03
+    ],
+    "wheel_fr_link": [
+      0.18,
+      -0.14,
+      -0.03
+    ],
+    "wheel_rl_link": [
+      -0.18,
+      0.14,
+      -0.03
+    ],
+    "wheel_rr_link": [
+      -0.18,
+      -0.14,
+      -0.03
+    ]
+  },
+  "tf_query_semantics": "lookup_transform(target, source, exact simulation Time): maps source coordinates into target coordinates; no Time(0) latest query used."
+}

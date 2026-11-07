@@ -1,0 +1,49 @@
+{
+  "name": "ultralytics",
+  "requested_version": "8.3.221",
+  "started_utc": "2026-10-19T00:28:11.022635+00:00",
+  "verified": true,
+  "version": "8.3.221",
+  "metadata_url": "https://pypi.org/pypi/ultralytics/8.3.221/json",
+  "wheel_metadata": {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "a9b7eb607efb339bb5ff3960f50b878150178ce0397989c28e3b72c04eac4836"
+    },
+    "digests": {
+      "blake2b_256": "e732f57d9508676578e170dcf559c6fc02b4f716a9968948925a9eb1944e8578",
+      "md5": "8f0a60984b0f1806e6303f6388dca058",
+      "sha256": "ee8d3715b1e14d4ad0305c3b1c085ff79901a8cf1aa011988838bd4c61f18b17"
+    },
+    "downloads": -1,
+    "filename": "ultralytics-8.3.221-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "8f0a60984b0f1806e6303f6388dca058",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 1077916,
+    "upload_time": "2025-10-24T09:36:06",
+    "upload_time_iso_8601": "2025-10-24T09:36:06.499804Z",
+    "url": "https://files.pythonhosted.org/packages/e7/32/f57d9508676578e170dcf559c6fc02b4f716a9968948925a9eb1944e8578/ultralytics-8.3.221-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics-8.3.221-py3-none-any.whl",
+  "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics-8.3.221-py3-none-any.whl.20261019T002811601166Z.part",
+  "bytes_received": 1077916,
+  "ranges": [
+    {
+      "start": 1048576,
+      "end": 1077915,
+      "retry": 0
+    },
+    {
+      "start": 0,
+      "end": 1048575,
+      "retry": 0
+    }
+  ],
+  "sha256": "ee8d3715b1e14d4ad0305c3b1c085ff79901a8cf1aa011988838bd4c61f18b17",
+  "elapsed_s": 74.48067749995971
+}

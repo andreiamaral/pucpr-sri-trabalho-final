@@ -1,0 +1,253 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "file": "attempts/20261018T180323Z/scripts/prepare_assets.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180323Z/scripts/reactive_controller.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180323Z/scripts/run_scenarios.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180323Z/scripts/wheel_driver.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180459Z/scripts/prepare_assets.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180459Z/scripts/reactive_controller.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180459Z/scripts/run_scenarios.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180459Z/scripts/wheel_driver.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180722Z/scripts/prepare_assets.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180722Z/scripts/reactive_controller.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180722Z/scripts/run_scenarios.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "attempts/20261018T180722Z/scripts/wheel_driver.py",
+      "matches_executed_snapshot": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/devices/robotis/protos/RobotisLds01.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/TireRubber.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/Pcb.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/RoughPolymer.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/MattePaint.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/BrushedAluminium.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_shape.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/inner_wheel.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/tire.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_support.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/motors.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/cards.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/holders.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/body_floor.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/battery.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/screws.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/bars.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/objects/factory/tools/protos/CapScrew.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/devices/robotis/protos/meshes/turret.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/devices/robotis/protos/meshes/wheel.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/devices/robotis/protos/meshes/belt.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/devices/robotis/protos/meshes/base.obj",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_base_color.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_roughness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_normal.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_occlusion.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/pcb/pcb_base_color.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/pcb/pcb_roughness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/pcb/pcb_metalness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/pcb/pcb_normal.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/pcb/pcb_occlusion.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_roughness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_normal.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_occlusion.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_base_color.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_roughness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/OldSteel.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/ScrewThread.proto",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_normal.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_base_color.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_roughness.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_normal.jpg",
+      "matches_asset_manifest": true
+    },
+    {
+      "file": "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_occlusion.jpg",
+      "matches_asset_manifest": true
+    }
+  ]
+}

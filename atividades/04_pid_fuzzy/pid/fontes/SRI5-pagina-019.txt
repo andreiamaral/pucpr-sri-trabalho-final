@@ -1,0 +1,9 @@
+Atividades!
+1) No Turtlebot3, utiliza o PID para navegar com o robô até 
+uma posição desejada; 
+2) Faça o mesmo com Fuzzy! 
+3) Combine os mundos: Utilize o PID para o controle de 
+Posição, e o Fuzzy para o desvio de obstáculo. Intercale 
+entre os dois controladores, de acordo com a distância 
+que você está do obstáculo, que é identificado pelo 
+sensor LiDAR; 

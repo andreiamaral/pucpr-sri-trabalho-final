@@ -1,0 +1,17 @@
+{
+  "method": "256-bit horizontal difference hash after grayscale LANCZOS resize 17x16. Candidate threshold Hamming<=6 across different splits. Heuristic screening only; not a guarantee against near-duplicate scenes.",
+  "image_count": 1416,
+  "candidate_count": 2,
+  "candidates": [
+    {
+      "a": "datasets/original/images/test/image834.jpg",
+      "b": "datasets/original/images/train/image833.jpg",
+      "hamming_distance_256_bits": 2
+    },
+    {
+      "a": "datasets/original/images/test/image927.jpg",
+      "b": "datasets/original/images/train/image926.jpg",
+      "hamming_distance_256_bits": 6
+    }
+  ]
+}

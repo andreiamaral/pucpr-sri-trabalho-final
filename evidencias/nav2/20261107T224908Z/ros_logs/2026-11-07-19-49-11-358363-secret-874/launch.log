@@ -1,0 +1,45 @@
+1794091751.3616719 [INFO] [launch]: All log files can be found below /mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/evidencias/nav2/20261107T224908Z/ros_logs/2026-11-07-19-49-11-358363-secret-874
+1794091751.3623796 [INFO] [launch]: Default logging verbosity is set to INFO
+1794091751.6629150 [INFO] [map_server-1]: process started with pid [877]
+1794091751.6642489 [INFO] [amcl-2]: process started with pid [878]
+1794091751.6672461 [INFO] [lifecycle_manager-3]: process started with pid [879]
+1794091751.6686196 [INFO] [controller_server-4]: process started with pid [880]
+1794091751.6696951 [INFO] [smoother_server-5]: process started with pid [881]
+1794091751.6705582 [INFO] [planner_server-6]: process started with pid [882]
+1794091751.6725590 [INFO] [route_server-7]: process started with pid [883]
+1794091751.6736686 [INFO] [behavior_server-8]: process started with pid [884]
+1794091751.6746621 [INFO] [bt_navigator-9]: process started with pid [885]
+1794091751.6781089 [INFO] [waypoint_follower-10]: process started with pid [892]
+1794091751.6788280 [INFO] [velocity_smoother-11]: process started with pid [899]
+1794091751.6794064 [INFO] [collision_monitor-12]: process started with pid [902]
+1794091751.6799836 [INFO] [opennav_docking-13]: process started with pid [905]
+1794091751.6805451 [INFO] [lifecycle_manager-14]: process started with pid [906]
+1794091878.7862885 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1794091878.8104458 [INFO] [lifecycle_manager-14]: sending signal 'SIGINT' to process[lifecycle_manager-14]
+1794091878.8124874 [INFO] [opennav_docking-13]: sending signal 'SIGINT' to process[opennav_docking-13]
+1794091878.8166029 [INFO] [collision_monitor-12]: sending signal 'SIGINT' to process[collision_monitor-12]
+1794091878.8200684 [INFO] [velocity_smoother-11]: sending signal 'SIGINT' to process[velocity_smoother-11]
+1794091878.8226388 [INFO] [waypoint_follower-10]: sending signal 'SIGINT' to process[waypoint_follower-10]
+1794091878.8247583 [ERROR] [collision_monitor-12]: process has died [pid 902, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_collision_monitor/collision_monitor --ros-args --log-level info --ros-args -r __node:=collision_monitor -p use_sim_time:=True --params-file /tmp/launch_params_pcmzjr4i -r /tf:=tf -r /tf_static:=tf_static'].
+1794091878.8284330 [INFO] [bt_navigator-9]: sending signal 'SIGINT' to process[bt_navigator-9]
+1794091878.8313024 [ERROR] [velocity_smoother-11]: process has died [pid 899, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_velocity_smoother/velocity_smoother --ros-args --log-level info --ros-args -r __node:=velocity_smoother -p use_sim_time:=True --params-file /tmp/launch_params_pcmzjr4i -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].
+1794091878.8338025 [INFO] [behavior_server-8]: sending signal 'SIGINT' to process[behavior_server-8]
+1794091878.8357694 [INFO] [route_server-7]: sending signal 'SIGINT' to process[route_server-7]
+1794091878.8382914 [INFO] [planner_server-6]: sending signal 'SIGINT' to process[planner_server-6]
+1794091878.8402355 [INFO] [smoother_server-5]: sending signal 'SIGINT' to process[smoother_server-5]
+1794091878.8424070 [INFO] [controller_server-4]: sending signal 'SIGINT' to process[controller_server-4]
+1794091878.8438475 [ERROR] [route_server-7]: process has died [pid 883, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_route/route_server --ros-args --log-level info --ros-args -r __node:=route_server -p use_sim_time:=True --params-file /tmp/launch_params_pcmzjr4i -r /tf:=tf -r /tf_static:=tf_static'].
+1794091878.8460252 [INFO] [lifecycle_manager-3]: sending signal 'SIGINT' to process[lifecycle_manager-3]
+1794091878.8477578 [ERROR] [smoother_server-5]: process has died [pid 881, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_smoother/smoother_server --ros-args --log-level info --ros-args -r __node:=smoother_server -p use_sim_time:=True --params-file /tmp/launch_params_pcmzjr4i -r /tf:=tf -r /tf_static:=tf_static'].
+1794091878.8505445 [INFO] [amcl-2]: sending signal 'SIGINT' to process[amcl-2]
+1794091878.8531203 [INFO] [map_server-1]: sending signal 'SIGINT' to process[map_server-1]
+1794091878.8543251 [ERROR] [lifecycle_manager-3]: process has died [pid 879, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args --log-level info --ros-args -r __node:=lifecycle_manager_localization -p use_sim_time:=True --params-file /tmp/launch_params_v6q90s0d --params-file /tmp/launch_params_h84c4spl'].
+1794091878.8567505 [ERROR] [amcl-2]: process has died [pid 878, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_amcl/amcl --ros-args --log-level info --ros-args -r __node:=amcl -p use_sim_time:=True --params-file /tmp/launch_params_aaqs999u -r /tf:=tf -r /tf_static:=tf_static'].
+1794091878.8596828 [ERROR] [map_server-1]: process has died [pid 877, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_map_server/map_server --ros-args --log-level info --ros-args -r __node:=map_server -p use_sim_time:=True --params-file /tmp/launch_params_aaqs999u --params-file /tmp/launch_params_kcwq0bi7 -r /tf:=tf -r /tf_static:=tf_static'].
+1794091878.9522455 [INFO] [waypoint_follower-10]: process has finished cleanly [pid 892]
+1794091878.9568734 [INFO] [opennav_docking-13]: process has finished cleanly [pid 905]
+1794091878.9594758 [INFO] [behavior_server-8]: process has finished cleanly [pid 884]
+1794091878.9672141 [INFO] [bt_navigator-9]: process has finished cleanly [pid 885]
+1794091878.9686518 [INFO] [lifecycle_manager-14]: process has finished cleanly [pid 906]
+1794091878.9770906 [INFO] [planner_server-6]: process has finished cleanly [pid 882]
+1794091879.0852187 [INFO] [controller_server-4]: process has finished cleanly [pid 880]

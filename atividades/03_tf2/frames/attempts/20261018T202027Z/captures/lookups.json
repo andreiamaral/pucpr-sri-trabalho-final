@@ -1,0 +1,8066 @@
+[
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "world",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "world",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "world",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "world",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.18,
+        0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "world",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.18,
+        -0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      -0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "world",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.18,
+        0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "world",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      -0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.19999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 2.7755575615628914e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.18,
+        0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.18,
+        -0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      -0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.18,
+        0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      -0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_footprint",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_footprint",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_footprint",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.18,
+        0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.18,
+        -0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      -0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.18,
+        0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      -0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "lidar_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.0,
+        0.0,
+        -0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "lidar_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.19999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 2.7755575615628914e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "lidar_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.0,
+        0.0,
+        -0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.18,
+        0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.18,
+        -0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      -0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.18,
+        0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      -0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -0.18,
+        -0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      -0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      -0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        -0.18,
+        -0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      -0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      -0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.0,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.36,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.36,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.36,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.36,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -0.18,
+        0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        -0.18,
+        0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        -0.18,
+        0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        -0.18,
+        0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.18,
+      0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.0,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.36,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.36,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.36,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.36,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.18,
+        -0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      -0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.18,
+        -0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      -0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.18,
+        -0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      -0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.18,
+        -0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      -0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.36,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.36,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.36,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.36,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        0.0,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.18,
+        0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.18,
+        0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.18,
+        0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.18,
+        0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.18,
+      0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.36,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.36,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.36,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.36,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "identity_planar",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 250000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 250000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        0.0,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "world",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        1.0,
+        -0.5,
+        0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      1.0,
+      -0.5,
+      0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "world",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        1.0,
+        -0.5,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      1.0,
+      -0.5,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "world",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        1.0,
+        -0.5,
+        0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      1.0,
+      -0.5,
+      0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "world",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        1.18,
+        -0.36,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      1.18,
+      -0.36,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "world",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        1.18,
+        -0.64,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      1.18,
+      -0.64,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "world",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        0.8200000000000001,
+        -0.36,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.8200000000000001,
+      -0.36,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "world",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        0.8200000000000001,
+        -0.64,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.8200000000000001,
+      -0.64,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -1.0,
+        0.5,
+        -0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -1.0,
+      0.5,
+      -0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.19999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 2.7755575615628914e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.18,
+        0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.18,
+        -0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.18,
+        0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      -0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_footprint",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -1.0,
+        0.5,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -1.0,
+      0.5,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_footprint",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_footprint",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.17999999999999994,
+        0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.17999999999999994,
+        -0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.17999999999999994,
+        0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.17999999999999994,
+        -0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      -0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "lidar_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -1.0,
+        0.5,
+        -0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -1.0,
+      0.5,
+      -0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "lidar_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.19999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 2.7755575615628914e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "lidar_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.0,
+        0.0,
+        -0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.17999999999999994,
+        0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.17999999999999994,
+        -0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.17999999999999994,
+        0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.17999999999999994,
+        -0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      -0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -1.18,
+        0.36,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -1.18,
+      0.36,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      -0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        -0.17999999999999994,
+        -0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      -0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        -0.17999999999999994,
+        -0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      -0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.0,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.3599999999999999,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.3599999999999999,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.3599999999999999,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.3599999999999999,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -1.18,
+        0.64,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -1.18,
+      0.64,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        -0.18,
+        0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        -0.17999999999999994,
+        0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        -0.17999999999999994,
+        0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.0,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.3599999999999999,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.3599999999999999,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.3599999999999999,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.3599999999999999,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -0.8200000000000001,
+        0.36,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.8200000000000001,
+      0.36,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.18,
+        -0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.17999999999999994,
+        -0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.17999999999999994,
+        -0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.3599999999999999,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.3599999999999999,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.3599999999999999,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.3599999999999999,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        0.0,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        -0.8200000000000001,
+        0.64,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.8200000000000001,
+      0.64,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.18,
+        0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.17999999999999994,
+        0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.17999999999999994,
+        0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.3599999999999999,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.3599999999999999,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.3599999999999999,
+        0.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.3599999999999999,
+      0.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "translation",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "returned_stamp": {
+      "sec": 1,
+      "nanosec": 650000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 1,
+          "nanosec": 650000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        0.0,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "world",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        1.0,
+        -0.5,
+        0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      1.0,
+      -0.5,
+      0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "world",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        1.0,
+        -0.5,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      1.0,
+      -0.5,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "world",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        1.0,
+        -0.5,
+        0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      1.0,
+      -0.5,
+      0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "world",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.86,
+        -0.32,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.86,
+      -0.32,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "world",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        1.1400000000000001,
+        -0.32000000000000006,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      1.1400000000000001,
+      -0.32000000000000006,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "world",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        0.86,
+        -0.6799999999999999,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.86,
+      -0.6799999999999999,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "world",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "world"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        1.14,
+        -0.6799999999999999,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      1.14,
+      -0.6799999999999999,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.49999999999999983,
+        1.0,
+        -0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.49999999999999983,
+      1.0,
+      -0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      -0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.19999999999999996
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.18,
+        0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999997,
+      0.14,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 2.7755575615628914e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.18,
+        -0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14000000000000007,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.18,
+        0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.13999999999999996,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        -0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.1799999999999999,
+      -0.13999999999999996,
+      -0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.0007415106216802e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_footprint",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.49999999999999983,
+        1.0,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.49999999999999983,
+      1.0,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      -0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_footprint",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.16
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.16
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_footprint",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.0,
+        0.0,
+        0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.17999999999999994,
+        0.1399999999999999,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999997,
+      0.14,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.1443916996305594e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.17999999999999994,
+        -0.14000000000000012,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14000000000000007,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.17999999999999988,
+        0.14,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.13999999999999996,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "base_footprint",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "base_footprint"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.17999999999999988,
+        -0.1399999999999999,
+        0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.1799999999999999,
+      -0.13999999999999996,
+      0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 6.206335383118183e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "lidar_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.49999999999999983,
+        1.0,
+        -0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.49999999999999983,
+      1.0,
+      -0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      -0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "lidar_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.19999999999999996
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "lidar_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.0,
+        0.0,
+        -0.36
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.0,
+      -0.36
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.17999999999999994,
+        0.1399999999999999,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999997,
+      0.14,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.1443916996305594e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.17999999999999994,
+        -0.14000000000000012,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.14000000000000007,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.17999999999999988,
+        0.14,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.13999999999999996,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "lidar_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "lidar_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.17999999999999988,
+        -0.1399999999999999,
+        -0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.1799999999999999,
+      -0.13999999999999996,
+      -0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 6.206335383118183e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.3199999999999999,
+        0.8600000000000001,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.3199999999999999,
+      0.8600000000000001,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      -0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        -0.18,
+        -0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999997,
+      -0.14,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 2.7755575615628914e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        -0.17999999999999994,
+        -0.1399999999999999,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999997,
+      -0.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.1443916996305594e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        -0.17999999999999994,
+        -0.1399999999999999,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999997,
+      -0.14,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.1443916996305594e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.0,
+        -0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      -0.28000000000000014,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.1102230246251565e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.3599999999999998,
+        1.1102230246251565e-16,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.35999999999999993,
+      -5.551115123125783e-17,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 2.0014830212433605e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fl_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fl_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.3599999999999998,
+        -0.2799999999999998,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.3599999999999999,
+      -0.27999999999999997,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.7554167342883506e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.3199999999999999,
+        1.1400000000000001,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.3199999999999999,
+      1.1400000000000001,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      -0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        -0.18,
+        0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14000000000000007,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        -0.17999999999999994,
+        0.14000000000000012,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14000000000000007,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        -0.17999999999999994,
+        0.14000000000000012,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.17999999999999994,
+      0.14000000000000007,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.0,
+        0.28,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.0,
+      0.28000000000000014,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.1102230246251565e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        -0.3599999999999998,
+        0.28000000000000014,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.3599999999999999,
+      0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.2412670766236366e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_fr_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_fr_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        -0.3599999999999998,
+        2.220446049250313e-16,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -0.3599999999999999,
+      1.6653345369377348e-16,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.6799999999999997,
+        0.86,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.6799999999999997,
+      0.86,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      -0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.18,
+        -0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.13999999999999996,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.17999999999999988,
+        -0.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.13999999999999996,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.17999999999999988,
+        -0.14,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.17999999999999994,
+      -0.13999999999999996,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.3599999999999998,
+        -1.1102230246251565e-16,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.35999999999999993,
+      5.551115123125783e-17,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 2.0014830212433605e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.3599999999999998,
+        -0.28000000000000014,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.3599999999999999,
+      -0.28,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.2412670766236366e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rl_link",
+    "source_frame": "wheel_rr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rl_link"
+      },
+      "child_frame_id": "wheel_rr_link",
+      "translation": [
+        0.0,
+        -0.2799999999999999,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      5.551115123125783e-17,
+      -0.2799999999999999,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "world",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "world",
+      "translation": [
+        0.6799999999999997,
+        1.14,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "expected_translation": [
+      0.6799999999999997,
+      1.14,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      -0.7071067811865475,
+      0.7071067811865476
+    ],
+    "translation_error_m": 0.0,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "base_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "base_link",
+      "translation": [
+        0.18,
+        0.14,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.1799999999999999,
+      0.13999999999999996,
+      0.03
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.0007415106216802e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "base_footprint",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "base_footprint",
+      "translation": [
+        0.17999999999999988,
+        0.1399999999999999,
+        -0.13
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.1799999999999999,
+      0.13999999999999996,
+      -0.13
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 6.206335383118183e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "lidar_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "lidar_link",
+      "translation": [
+        0.17999999999999988,
+        0.1399999999999999,
+        0.22999999999999998
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.1799999999999999,
+      0.13999999999999996,
+      0.22999999999999998
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 6.206335383118183e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_fl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_fl_link",
+      "translation": [
+        0.3599999999999998,
+        0.2799999999999998,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.3599999999999999,
+      0.27999999999999997,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 1.7554167342883506e-16,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_fr_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_fr_link",
+      "translation": [
+        0.3599999999999998,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      0.3599999999999999,
+      -1.6653345369377348e-16,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 7.850462293418876e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  },
+  {
+    "pose_case": "yaw_90",
+    "target_frame": "wheel_rr_link",
+    "source_frame": "wheel_rl_link",
+    "query_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "returned_stamp": {
+      "sec": 2,
+      "nanosec": 50000000
+    },
+    "observed_transform": {
+      "header": {
+        "stamp": {
+          "sec": 2,
+          "nanosec": 50000000
+        },
+        "frame_id": "wheel_rr_link"
+      },
+      "child_frame_id": "wheel_rl_link",
+      "translation": [
+        0.0,
+        0.2799999999999999,
+        0.0
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_translation": [
+      -5.551115123125783e-17,
+      0.2799999999999999,
+      0.0
+    ],
+    "expected_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "translation_error_m": 5.551115123125783e-17,
+    "rotation_error_rad": 0.0,
+    "passed": true
+  }
+]

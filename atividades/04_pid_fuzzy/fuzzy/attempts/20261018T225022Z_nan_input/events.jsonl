@@ -1,0 +1,5 @@
+{"event": "state_change", "monotonic": 87.560112766, "clock_sim_s": 0.12000000000000001, "previous": "WAIT_ODOM", "state": "WARMUP"}
+{"event": "state_change", "monotonic": 88.139795104, "clock_sim_s": 0.7000000000000001, "previous": "WARMUP", "state": "APPROACH"}
+{"event": "injected_nan", "monotonic": 90.597642104, "clock_sim_s": 3.1, "received_stamp_ns": 3100000000, "original_x": 0.28329707999999987, "injected_control_x": "NaN", "injection": "one controller-local x copy; original ROS odometry preserved"}
+{"event": "state_change", "monotonic": 90.598063569, "clock_sim_s": 3.1, "previous": "APPROACH", "state": "INVALID_ODOM"}
+{"event": "terminal", "monotonic": 90.600060565, "clock_sim_s": 3.1, "reason": "INVALID_ODOM", "trigger": {"validation_reason": "nonfinite", "received_stamp_ns": 3100000000}, "last_accepted_odom": {"stamp_ns": 3080000000, "t_sim": 3.08, "x": 0.28060295999999985, "y": 0.0, "yaw": 0.0}}

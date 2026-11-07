@@ -1,0 +1,23 @@
+{
+  "all_passed": true,
+  "checks": {
+    "linear_universe_covered": true,
+    "angular_universe_covered": true,
+    "linear_bounds": true,
+    "angular_bounds": true,
+    "angular_sign": true,
+    "zero_heading_zero_output": true,
+    "linear_monotone_grid": true
+  },
+  "linear_output_extrema": [
+    0.019999999999999997,
+    0.13000138888888885
+  ],
+  "angular_output_extrema": [
+    -0.6530400884389365,
+    0.6530400884389366
+  ],
+  "linear_grid_step": 0.0005,
+  "angular_grid_step": 0.004,
+  "scope": "static inference coverage/sign test, not stability proof"
+}

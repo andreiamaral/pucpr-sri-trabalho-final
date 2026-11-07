@@ -1,0 +1,124 @@
+{
+  "created_utc": "2026-10-19T00:44:20.043842+00:00",
+  "wheels": [
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_2026-10-18/segmented/sympy-1.14.0-py3-none-any.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\sympy-1.14.0-py3-none-any.whl",
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "size_bytes": 6299353,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels\\manifest.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_2026-10-18/segmented/mpmath-1.3.0-py3-none-any.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\mpmath-1.3.0-py3-none-any.whl",
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "size_bytes": 536198,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels\\manifest.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_2026-10-18/segmented/networkx-3.7-py3-none-any.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\networkx-3.7-py3-none-any.whl",
+      "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+      "size_bytes": 2142205,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels\\manifest.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_2026-10-18/segmented/fsspec-2026.9.0-py3-none-any.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\fsspec-2026.9.0-py3-none-any.whl",
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+      "size_bytes": 221738,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels\\manifest.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_2026-10-18/segmented/ultralytics-8.3.221-py3-none-any.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics-8.3.221-py3-none-any.whl",
+      "sha256": "ee8d3715b1e14d4ad0305c3b1c085ff79901a8cf1aa011988838bd4c61f18b17",
+      "size_bytes": 1077916,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels\\manifest.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_2026-10-18/segmented/ultralytics_thop-2.2.2-py3-none-any.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics_thop-2.2.2-py3-none-any.whl",
+      "sha256": "10ef0f4ab45261516008660619fef114cddc2b7c8383d9d3bd76c1e551208ca3",
+      "size_bytes": 32582,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels\\manifest.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_2026-10-18/segmented/polars-2.0.0-py3-none-any.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\polars-2.0.0-py3-none-any.whl",
+      "sha256": "35d62f3541b7a6d4c360a2e2f07fccc0c2bcbd33b0ea51c83a25417a47a3f3ad",
+      "size_bytes": 876611,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels_retry1\\manifest.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_2026-10-18/segmented/polars_runtime_32-2.0.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\polars_runtime_32-2.0.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "0d6ac584ea2b38913784db943879412380d92e28ab9cb88e20a77ba71ba3f911",
+      "size_bytes": 54475036,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels_retry1\\manifest.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_remaining_2026-10-18/nvidia_nvshmem_cu12-3.3.20-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_remaining_2026-10-18\\nvidia_nvshmem_cu12-3.3.20-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "d00f26d3f9b2e3c3065be895e3059d6479ea5c638a3f38c9fec49b1b9dd7c1e5",
+      "size_bytes": 124657145,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\remaining_wheels_official_resumed.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_remaining_2026-10-18/triton-3.5.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_remaining_2026-10-18\\triton-3.5.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "d2c6b915a03888ab931a9fd3e55ba36785e1fe70cbea0b40c6ef93b20fc85232",
+      "size_bytes": 170470207,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\remaining_wheels_official_resumed.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_remaining_2026-10-18/nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_remaining_2026-10-18\\nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "sha256": "81ff63371a7ebd6e6451970684f916be2eab07321b73c9d244dc2b4da7f73b88",
+      "size_bytes": 39254836,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\remaining_wheels_official_resumed.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_remaining_2026-10-18/nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_remaining_2026-10-18\\nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "5b17e2001cc0d751a5bc2c6ec6d26ad95913324a4adb86788c944f8ce9ba441f",
+      "size_bytes": 89954,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\remaining_wheels_official_resumed.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_remaining_2026-10-18/nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_remaining_2026-10-18\\nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "1d069003be650e131b21c932ec3d8969c1715379251f8d23a1860554b1cb24fc",
+      "size_bytes": 1197834,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\remaining_wheels_official_resumed.json"
+    },
+    {
+      "source": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/runtime_downloads_remaining_2026-10-18/opencv_python-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "windows_source": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_remaining_2026-10-18\\opencv_python-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "6b02611523803495003bd87362db3e1d2a0454a6a63025dc6658a9830570aa0d",
+      "size_bytes": 62986597,
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\remaining_wheels_official_resumed.json"
+    }
+  ],
+  "source_evidence": [
+    {
+      "path": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels\\manifest.json",
+      "sha256": "3a1017d4879d984a368ade1df2922722a26a23987687be0b62d482b3691e093f"
+    },
+    {
+      "path": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels_retry1\\manifest.json",
+      "sha256": "98ec67b5c00d77a68c2b418cb388d9683a86f0aacd6ec9740cb1149660ddc0aa"
+    },
+    {
+      "path": "output\\deteccao_objetos_2026-10-18\\resultados\\remaining_wheels_official_resumed.json",
+      "sha256": "d7972533dacf50c231ca94a8b372c9dbe054a88a93898a718283c51a8854400a"
+    }
+  ],
+  "skipped_unverified_records": [
+    {
+      "evidence": "output\\deteccao_objetos_2026-10-18\\resultados\\setup_python_wheels\\manifest.json",
+      "name": "polars",
+      "reason": "not verified; excluded from installation manifest"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "method": "Raw native poses aligned to odom origin; mode colors from recorded controller steps.",
+  "sources_sha256": {
+    "resultados/selected_runs.json": "0bdb864b1ba302b1546312517ecf5aabe648850b1dac77e5146c332f0ba5b309",
+    "attempts/20261018T230750Z_free/scenario.json": "13402b31081631b8828b87f41ba6648c41bc92056e6bf6785105aec3a73d5797",
+    "attempts/20261018T230750Z_free/odom_origin.json": "161fc48ed59278811468146eaaded52f38f0b9e89ee44ae29d890571b5e28e3a",
+    "attempts/20261018T230750Z_free/truth_native.jsonl": "58501f848e820bea7bcb59170f2e465bdd893edfd71307e0c5264f6d989f6ede",
+    "attempts/20261018T230750Z_free/hybrid_steps.jsonl": "b33f5f686404751d05fee1ce3760178bc5e379cf1e80dea64d428f11fe9c8d12",
+    "attempts/20261018T230750Z_free/commands.jsonl": "726b0064c582f687930b8f44080bcabc2200d75f35f4426bcaaf974b5cb7d7e7",
+    "attempts/20261018T230750Z_free/events.jsonl": "c6b6a27dfecb3b3dd07248c524fd27d82e7e0769b11f5d2a94b7f72f605e95f0",
+    "attempts/20261018T230750Z_free/controller_summary.json": "979f2dca34fde7aa76d85c521050527df76b438a7dcac1450eb6e5f43784c681",
+    "attempts/20261018T230815Z_avoid_left/scenario.json": "edefbbeb49161b805aa05b3c5651ee0ad876385be4ea373400d36e4f9b8d6917",
+    "attempts/20261018T230815Z_avoid_left/odom_origin.json": "26f8b6718729f48364d4a58b14511ca8a4c560aa8040f1f147d4f16b53955c5b",
+    "attempts/20261018T230815Z_avoid_left/truth_native.jsonl": "e9a6bbfb27a0213b654f5eee4feb2f6fbd47692e2fe9daddf018601ac995188e",
+    "attempts/20261018T230815Z_avoid_left/hybrid_steps.jsonl": "aafbcfc44f5ca0acd07bac84af6ce3f42e89f838f9014d4b6e13125a175e474f",
+    "attempts/20261018T230815Z_avoid_left/commands.jsonl": "91a9798aee7fee60fc133bb20d6d33d40a499c31c99bbfb0ee29a0e7a263a769",
+    "attempts/20261018T230815Z_avoid_left/events.jsonl": "670ac9ff30906998c33d0f59b462fbf9d58c5047a8f733241982b4d3c3b4e49f",
+    "attempts/20261018T230815Z_avoid_left/controller_summary.json": "61f7386e48f4083cae849e3e9be013cdb7195bf8528ff3ac3614fe4d3c03d85d",
+    "attempts/20261018T230859Z_avoid_right/scenario.json": "61caf9b1f268ccf25db04af5adec75b023f351c3395b229d2c338e5573ea5e23",
+    "attempts/20261018T230859Z_avoid_right/odom_origin.json": "f3dc8e8a8f877e370ffe596b797dad95085f4dd336cb4acb890e47ba1cbe22be",
+    "attempts/20261018T230859Z_avoid_right/truth_native.jsonl": "f08919b7a9f79e55e75715c098708046b2be08957dd5523f99571dd4d6e78a9e",
+    "attempts/20261018T230859Z_avoid_right/hybrid_steps.jsonl": "d1c8c029146cc248d3bd56d0b565b1aee05301a49435b7de5d6d72df9c2dbc5e",
+    "attempts/20261018T230859Z_avoid_right/commands.jsonl": "3008e8aca77e2c3cfb2bed10841c2c16860902767b4fdb17f23b9a384940b4b6",
+    "attempts/20261018T230859Z_avoid_right/events.jsonl": "e28311453fef25cb0ccaa421e26874fd91e361ca2516a322500aa105d68f022b",
+    "attempts/20261018T230859Z_avoid_right/controller_summary.json": "2a09f42842ec64ac69c424fc64aad1f22b297f158c17f9bfd9d0d5110a138bf4",
+    "attempts/20261018T230944Z_scan_loss/scenario.json": "9b8deef030dfda6046e8df2c9054ac32ad2430807d7066408cefcb93ddc6b742",
+    "attempts/20261018T230944Z_scan_loss/odom_origin.json": "4ad9579fc89fa637a34c45ec093c3a98608d9bb555cebf6c507b1a05ee5e28d9",
+    "attempts/20261018T230944Z_scan_loss/truth_native.jsonl": "97f5d6fcc0daa3ddcc3b471ba12bba118a8a3449e10efb729ae7d056f159850b",
+    "attempts/20261018T230944Z_scan_loss/hybrid_steps.jsonl": "8f17248ce651cdca176bc3b33bab3a4f4273e4fcadd71a3e99f75d2dd8d2b6f5",
+    "attempts/20261018T230944Z_scan_loss/commands.jsonl": "94b2001327b3b257acde242f17b606e874fd7f770f55841154acc70630367ed2",
+    "attempts/20261018T230944Z_scan_loss/events.jsonl": "3b8e9a9888557b1b009f7ce0c00339d5da90130430a1e6f792c78899337849f5",
+    "attempts/20261018T230944Z_scan_loss/controller_summary.json": "468f3fb948aef8bef32b32aae0266c6a992b05619d155dd782ca5dbd3ce92820",
+    "attempts/20261018T230952Z_odom_loss/scenario.json": "785f9a014750a82ff1778408adbfdf065cf543d10685e2ea21e90f4915e5732d",
+    "attempts/20261018T230952Z_odom_loss/odom_origin.json": "13cf9bcaddd8199cffdacd4ae341e5d7479f0d841d5464a860b1737d6a81fe5e",
+    "attempts/20261018T230952Z_odom_loss/truth_native.jsonl": "05acac4de160a25b3a33e87245857096044c4886ad5e52afb01673608bbe89d3",
+    "attempts/20261018T230952Z_odom_loss/hybrid_steps.jsonl": "e6b93b8cc7154427cfe047ad9f48fd2475937609b1e15e78b7cfd5e63dc9a5d1",
+    "attempts/20261018T230952Z_odom_loss/commands.jsonl": "d536b8d8058b4af7959463ae7fb0a137c0db39d20f56cb93cce3598df1b8a72d",
+    "attempts/20261018T230952Z_odom_loss/events.jsonl": "723e634a68072ae8cff24f7e8f310d7e3488963f5e6c03b397ba158066fd7e5a",
+    "attempts/20261018T230952Z_odom_loss/controller_summary.json": "367f39b13315d3f39b917d36aa11d5380c7722e3f5b07a2a09edd6f2a4dfb8fe",
+    "attempts/20261018T231001Z_short_timeout/scenario.json": "daa9d0e6a7b7ea98fd3d88714111b37cdfc5937bb95c5f32312c70f58041a67a",
+    "attempts/20261018T231001Z_short_timeout/odom_origin.json": "8e5b7f8b0e59996a801e8013f1065e7f2f440c6b2b7215f1138a53f58acee51a",
+    "attempts/20261018T231001Z_short_timeout/truth_native.jsonl": "93ba1297d4472fb17f28aade530dd432e66cc24fe64c163c1791c06316c89ef1",
+    "attempts/20261018T231001Z_short_timeout/hybrid_steps.jsonl": "53e629a593851d1de90dccc2c23a67146f3200f9dc15f2535403bd43a22a8661",
+    "attempts/20261018T231001Z_short_timeout/commands.jsonl": "041ea7c46e0cac45f6f394504c3985d6b6ea166437a56ceb96b8ff9a4564ad14",
+    "attempts/20261018T231001Z_short_timeout/events.jsonl": "9c9543d0739b1ffcd33e1b295f2580ad497c84e301c739fea585c172f9ea041c",
+    "attempts/20261018T231001Z_short_timeout/controller_summary.json": "2e5daef92cf5afd980d9a45d8272b7b674157aa3d024b43133afd7ca783af6c3",
+    "plot_hibrido.py": "2c756054791792bbf4a971f1a640db0b76fe272a6ea0e538a311139b48622f69"
+  },
+  "outputs": [
+    {
+      "path": "resultados/trajetorias_hibridas.png",
+      "sha256": "201cb44207ee7782fc15b7a4d5a4ceceea6a3192a197b34b3f480a080ff7a0ea"
+    },
+    {
+      "path": "resultados/trajetorias_hibridas.svg",
+      "sha256": "2d7aa94c494b03e20abe35b58573c7251d8ec203537a013b2a9cc7f4f51ad172"
+    },
+    {
+      "path": "resultados/percepcao_e_estados.png",
+      "sha256": "3eba8457454e80662ba933f37bbe80ee44c5d6615a33393edc757dfe66c35678"
+    },
+    {
+      "path": "resultados/percepcao_e_estados.svg",
+      "sha256": "6accfd108652f9147d38c4987e8414eb2e0e04d7f18ffecb30611fd90175ba5c"
+    },
+    {
+      "path": "resultados/paradas_hibridas.png",
+      "sha256": "0913bc123bb8e86ce86e5c0fc252c45bc82559ad303247bbc479ce1007c252fc"
+    },
+    {
+      "path": "resultados/paradas_hibridas.svg",
+      "sha256": "16fe5743a3e32295e256f3334e12124cc4e29ee719f56699dbfb1474ac4b8f6a"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+[WARN] [1792364996.103872363] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1792364996.104355199] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1792364996.152234229] [TurtleBot3Burger]: Controller successfully connected to robot in Webots simulation.

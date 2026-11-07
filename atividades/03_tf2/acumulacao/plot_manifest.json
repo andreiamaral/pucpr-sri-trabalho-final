@@ -1,0 +1,166 @@
+{
+  "selected_run": "attempts/20261018T203622Z",
+  "subtitle": "TurtleBot3 Burger · Webots / ROS 2 Jazzy · 363 varreduras transformadas",
+  "points": {
+    "path": "resultados/points_odom.csv",
+    "sha256": "6f0072461885fa34931336b70edf1189f912951b1ac6256e3dff2fb847f2fd28",
+    "columns": {
+      "t": "t_sim",
+      "x_local": "x_lidar",
+      "y_local": "y_lidar",
+      "x_odom": "x_odom",
+      "y_odom": "y_odom",
+      "x_truth": "x_truth",
+      "y_truth": "y_truth"
+    }
+  },
+  "trajectory": {
+    "path": "resultados/trajectory.csv",
+    "sha256": "efe4effa0a1d75918d929f02b565ef5002f864789330e702ef620a38e478285b",
+    "columns": {
+      "t": "t_sim",
+      "x_odom": "odom_x",
+      "y_odom": "odom_y",
+      "x_truth": "truth_x",
+      "y_truth": "truth_y"
+    }
+  },
+  "geometry_polygons": [
+    {
+      "name": "wall_back",
+      "xy": [
+        [
+          -1.5999962895446533,
+          -1.5499999596346863
+        ],
+        [
+          -1.4999962895446532,
+          -1.549999962638025
+        ],
+        [
+          -1.4999961513910727,
+          3.050000037361973
+        ],
+        [
+          -1.5999961513910728,
+          3.050000040365312
+        ]
+      ]
+    },
+    {
+      "name": "wall_front",
+      "xy": [
+        [
+          4.000003710455345,
+          -1.5500001278216538
+        ],
+        [
+          4.100003710455344,
+          -1.5500001308249924
+        ],
+        [
+          4.1000038486089245,
+          3.0499998691750054
+        ],
+        [
+          4.000003848608925,
+          3.049999872178344
+        ]
+      ]
+    },
+    {
+      "name": "wall_bottom",
+      "xy": [
+        [
+          -1.5999962910463226,
+          -1.5999999596346866
+        ],
+        [
+          4.1000037089536745,
+          -1.6000001308249927
+        ],
+        [
+          4.100003711957013,
+          -1.5000001308249926
+        ],
+        [
+          -1.5999962880429839,
+          -1.4999999596346865
+        ]
+      ]
+    },
+    {
+      "name": "wall_top",
+      "xy": [
+        [
+          -1.5999961528927422,
+          3.000000040365312
+        ],
+        [
+          4.1000038471072555,
+          2.9999998691750056
+        ],
+        [
+          4.100003850110594,
+          3.0999998691750053
+        ],
+        [
+          -1.5999961498894035,
+          3.1000000403653116
+        ]
+      ]
+    },
+    {
+      "name": "box_front",
+      "xy": [
+        [
+          1.1000037479970797,
+          -0.300000040724832
+        ],
+        [
+          1.5000037479970794,
+          -0.3000000527381868
+        ],
+        [
+          1.5000037660171115,
+          0.29999994726181295
+        ],
+        [
+          1.1000037660171118,
+          0.29999995927516776
+        ]
+      ]
+    },
+    {
+      "name": "side_barrier",
+      "xy": [
+        [
+          3.7359837250804987e-06,
+          -0.700000007688106
+        ],
+        [
+          1.4000037359837243,
+          -0.7000000497348479
+        ],
+        [
+          1.4000037449937406,
+          -0.4000000497348481
+        ],
+        [
+          3.7449937411958715e-06,
+          -0.40000000768810623
+        ]
+      ]
+    }
+  ],
+  "geometry_frame": "world rotated and translated by the recorded initial XY/yaw alignment, for evaluation only",
+  "geometry_source_sha256": "ed89958922d1fdf66455466b1766a9d5e3dcf87d0fcd72f62d90a0942ceea747",
+  "origin_source_sha256": "e2eb7422d72a3638c912e906f75992b1e0159547ce04c8ae58a20a380964a20a",
+  "local_control_sensor_offset_xyz": [
+    -0.03,
+    0.0,
+    0.173
+  ],
+  "local_control_definition": "Same measured rays, with base fixed at odom origin for all scans; only the actual sensor mounting is retained. No motion compensation.",
+  "display_policy": "All valid points are plotted. No spatial thinning or invented surface filling."
+}

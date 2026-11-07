@@ -1,0 +1,12 @@
+Controle Fuzzy
+
+Como um "Cérebro" Fuzzy Funciona
+
+Um controlador lógico fuzzy (FLC) tem três etapas principais:
+ Fuzzificação: Converte números exatos (ex: erro = 2.5 metros) em 
+conceitos fuzzy (ex: "70% PERTO" e "30% MÉDIO").
+ Máquina de Inferência (Regras): Usa uma base de regras "SE-ENTÃO" 
+para tomar decisões.
+ Defuzzificação: Converte a conclusão fuzzy (ex: "vá um pouco RÁPIDO") 
+de volta para um número exato (ex: velocidade = 1.2 m/s) que o robô possa 
+usar.

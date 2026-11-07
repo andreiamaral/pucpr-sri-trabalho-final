@@ -1,0 +1,33 @@
+Vamos praticar
+●
+relativos a base_link
+– base_footprint
+●
+Translação: [0, 0, -0,16] m
+●
+Rotação: [0, 0, 0]
+– lidar_link
+●
+Translação: [0, 0, +0,20] m
+●
+Rotação: [0, 0, 0]
+– wheel_fl_link (roda dianteira esquerda)
+●
+Translação: [+0,18, +0,14, -0,03] m
+●
+Rotação: [0, 0, 0]
+– wheel_fr_link (roda dianteira direita)
+●
+Translação: [+0,18, -0,14, -0,03] m
+●
+Rotação: [0, 0, 0]
+– wheel_rl_link (roda traseira esquerda)
+●
+Translação: [-0,18, +0,14, -0,03] m
+●
+Rotação: [0, 0, 0]
+– wheel_rr_link (roda traseira direita)
+●
+Translação: [-0,18, -0,14, -0,03] m
+●
+Rotação: [0, 0, 0]

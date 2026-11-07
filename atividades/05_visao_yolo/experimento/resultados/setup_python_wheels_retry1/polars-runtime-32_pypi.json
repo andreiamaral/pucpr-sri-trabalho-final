@@ -1,0 +1,292 @@
+{
+  "info": {
+    "author": null,
+    "author_email": "Ritchie Vink <ritchie46@gmail.com>",
+    "bugtrack_url": null,
+    "classifiers": [
+      "Development Status :: 5 - Production/Stable",
+      "Environment :: Console",
+      "Intended Audience :: Science/Research",
+      "License :: OSI Approved :: MIT License",
+      "Operating System :: OS Independent",
+      "Programming Language :: Python",
+      "Programming Language :: Python :: 3",
+      "Programming Language :: Python :: 3 :: Only",
+      "Programming Language :: Python :: 3.10",
+      "Programming Language :: Python :: 3.11",
+      "Programming Language :: Python :: 3.12",
+      "Programming Language :: Python :: 3.13",
+      "Programming Language :: Rust",
+      "Topic :: Scientific/Engineering",
+      "Typing :: Typed"
+    ],
+    "description": "# Polars Runtime\n\nPackages that contain the binary shared libraries that back the polars python package. Not meant for\ngeneral consumption and just meant as dependencies for the polars main package.\n\n",
+    "description_content_type": "text/markdown; charset=UTF-8; variant=GFM",
+    "docs_url": null,
+    "download_url": null,
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "dynamic": null,
+    "home_page": null,
+    "keywords": "dataframe, arrow, out-of-core",
+    "license": null,
+    "license_expression": null,
+    "license_files": [
+      "LICENSE"
+    ],
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "polars-runtime-32",
+    "package_url": "https://pypi.org/project/polars-runtime-32/",
+    "platform": null,
+    "project_url": "https://pypi.org/project/polars-runtime-32/",
+    "project_urls": {
+      "Changelog": "https://github.com/pola-rs/polars/releases",
+      "Documentation": "https://docs.pola.rs/api/python/stable/reference/index.html",
+      "Homepage": "https://www.pola.rs/",
+      "Repository": "https://github.com/pola-rs/polars"
+    },
+    "provides_extra": null,
+    "release_url": "https://pypi.org/project/polars-runtime-32/2.0.0/",
+    "requires_dist": null,
+    "requires_python": ">=3.10",
+    "summary": "Blazingly fast DataFrame library",
+    "version": "2.0.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 41877838,
+  "ownership": {
+    "organization": null,
+    "roles": [
+      {
+        "role": "Owner",
+        "user": "carnarez"
+      },
+      {
+        "role": "Owner",
+        "user": "ritchie46"
+      }
+    ]
+  },
+  "urls": [
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "752e36216fbfd76949b5056290c7b8e66e065381cc8da014311caae6210aef83"
+      },
+      "digests": {
+        "blake2b_256": "8288d35dec6c8928dfbaa1cccf9b626a1067da906e792c92d9f994ca825ab2b5",
+        "md5": "88332e9e1927601ab0a139da2ddbca29",
+        "sha256": "ffb7ac6cf4e8c4a652df1951e3c3840c7c23a033603d5a9efd422fa8dd699d82"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0-cp310-abi3-macosx_10_12_x86_64.whl",
+      "has_sig": false,
+      "md5_digest": "88332e9e1927601ab0a139da2ddbca29",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp310",
+      "requires_python": ">=3.10",
+      "size": 52494314,
+      "upload_time": "2026-10-06T11:44:07",
+      "upload_time_iso_8601": "2026-10-06T11:44:07.768691Z",
+      "url": "https://files.pythonhosted.org/packages/82/88/d35dec6c8928dfbaa1cccf9b626a1067da906e792c92d9f994ca825ab2b5/polars_runtime_32-2.0.0-cp310-abi3-macosx_10_12_x86_64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "752e36216fbfd76949b5056290c7b8e66e065381cc8da014311caae6210aef83"
+      },
+      "digests": {
+        "blake2b_256": "5ffd2237bf53ffaff47cdf1edc6c10587a7a6444d4951150eeb08d84f3493ff8",
+        "md5": "0dac81e15657e60b87a2dc479cd8df43",
+        "sha256": "7012d8a0201bd95638545ce8f256c0efe2c5cab0f806eb043021dddde5a9498b"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0-cp310-abi3-macosx_11_0_arm64.whl",
+      "has_sig": false,
+      "md5_digest": "0dac81e15657e60b87a2dc479cd8df43",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp310",
+      "requires_python": ">=3.10",
+      "size": 47930083,
+      "upload_time": "2026-10-06T11:44:11",
+      "upload_time_iso_8601": "2026-10-06T11:44:11.592507Z",
+      "url": "https://files.pythonhosted.org/packages/5f/fd/2237bf53ffaff47cdf1edc6c10587a7a6444d4951150eeb08d84f3493ff8/polars_runtime_32-2.0.0-cp310-abi3-macosx_11_0_arm64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "752e36216fbfd76949b5056290c7b8e66e065381cc8da014311caae6210aef83"
+      },
+      "digests": {
+        "blake2b_256": "0d0d85e3ed90417996fc09770be91b39979074fe2978fc15b431bf8a9459760d",
+        "md5": "76cccd4ec6435b6a9374eba2ab9ce516",
+        "sha256": "8b85bb42e6009acc9629afcc70a83473fd468694d6a30ffb0ab376c8dd1a0a17"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+      "has_sig": false,
+      "md5_digest": "76cccd4ec6435b6a9374eba2ab9ce516",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp310",
+      "requires_python": ">=3.10",
+      "size": 50417889,
+      "upload_time": "2026-10-06T11:50:20",
+      "upload_time_iso_8601": "2026-10-06T11:50:20.774694Z",
+      "url": "https://files.pythonhosted.org/packages/0d/0d/85e3ed90417996fc09770be91b39979074fe2978fc15b431bf8a9459760d/polars_runtime_32-2.0.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "752e36216fbfd76949b5056290c7b8e66e065381cc8da014311caae6210aef83"
+      },
+      "digests": {
+        "blake2b_256": "8388e9fecfd49159da92f54ff2445883577a0f1bc195da53ecc9535c458d55dd",
+        "md5": "1071af9cd8540f6353f93ea87a7cec4f",
+        "sha256": "0d6ac584ea2b38913784db943879412380d92e28ab9cb88e20a77ba71ba3f911"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "has_sig": false,
+      "md5_digest": "1071af9cd8540f6353f93ea87a7cec4f",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp310",
+      "requires_python": ">=3.10",
+      "size": 54475036,
+      "upload_time": "2026-10-06T11:50:24",
+      "upload_time_iso_8601": "2026-10-06T11:50:24.411704Z",
+      "url": "https://files.pythonhosted.org/packages/83/88/e9fecfd49159da92f54ff2445883577a0f1bc195da53ecc9535c458d55dd/polars_runtime_32-2.0.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "752e36216fbfd76949b5056290c7b8e66e065381cc8da014311caae6210aef83"
+      },
+      "digests": {
+        "blake2b_256": "48adb2abf732697b21467aaaeaac0f3bf7eee0d89c59ce8125f1ed41b28a2d97",
+        "md5": "f8b6010d5b9fcc568d57755d489665ab",
+        "sha256": "a6bf5e260e0a6f00d0f9181438fe9e45776df8c66cee9cba16e3675cc3888488"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0-cp310-abi3-musllinux_1_2_aarch64.whl",
+      "has_sig": false,
+      "md5_digest": "f8b6010d5b9fcc568d57755d489665ab",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp310",
+      "requires_python": ">=3.10",
+      "size": 50579474,
+      "upload_time": "2026-10-06T11:50:28",
+      "upload_time_iso_8601": "2026-10-06T11:50:28.377652Z",
+      "url": "https://files.pythonhosted.org/packages/48/ad/b2abf732697b21467aaaeaac0f3bf7eee0d89c59ce8125f1ed41b28a2d97/polars_runtime_32-2.0.0-cp310-abi3-musllinux_1_2_aarch64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "752e36216fbfd76949b5056290c7b8e66e065381cc8da014311caae6210aef83"
+      },
+      "digests": {
+        "blake2b_256": "7f05304deee59a95865e1b5e9ec7b066069b49093b81b768f473d9d3b165c686",
+        "md5": "b1a6b8e0b0efc7af8ef5c13202d869f0",
+        "sha256": "55c26eef325b6840584d91aac232e9cf3ac19e1b904594b9b54131be1edeab4d"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0-cp310-abi3-musllinux_1_2_x86_64.whl",
+      "has_sig": false,
+      "md5_digest": "b1a6b8e0b0efc7af8ef5c13202d869f0",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp310",
+      "requires_python": ">=3.10",
+      "size": 54413293,
+      "upload_time": "2026-10-06T11:50:31",
+      "upload_time_iso_8601": "2026-10-06T11:50:31.828845Z",
+      "url": "https://files.pythonhosted.org/packages/7f/05/304deee59a95865e1b5e9ec7b066069b49093b81b768f473d9d3b165c686/polars_runtime_32-2.0.0-cp310-abi3-musllinux_1_2_x86_64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "68428bc67ea2bc3fd080401db31d75cf0906f9c623fb40b52b1b674de1ca18da"
+      },
+      "digests": {
+        "blake2b_256": "61598c9fd7199f7c4eb1b64e640306a946a2e4a46337b3bbb33b840972c7d84b",
+        "md5": "16464f80d2d8b57042918fc8c357a252",
+        "sha256": "7da1caf3c7b4f397fb213c984013a0c755557619a2d511899a1ff74392484078"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0-cp310-abi3-win_amd64.whl",
+      "has_sig": false,
+      "md5_digest": "16464f80d2d8b57042918fc8c357a252",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp310",
+      "requires_python": ">=3.10",
+      "size": 54229989,
+      "upload_time": "2026-10-06T11:50:35",
+      "upload_time_iso_8601": "2026-10-06T11:50:35.206617Z",
+      "url": "https://files.pythonhosted.org/packages/61/59/8c9fd7199f7c4eb1b64e640306a946a2e4a46337b3bbb33b840972c7d84b/polars_runtime_32-2.0.0-cp310-abi3-win_amd64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "68428bc67ea2bc3fd080401db31d75cf0906f9c623fb40b52b1b674de1ca18da"
+      },
+      "digests": {
+        "blake2b_256": "e29343608026f38aa6ed4d22da8597706a61682ee403caef0021ce8e6dc73227",
+        "md5": "982c8694eee7bfd1a9c0ad064734f8ae",
+        "sha256": "c30ba698c8904048df4a9bc3d6c5033cc2d0a7cbb0e13f4fd2de5a1947b61994"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0-cp310-abi3-win_arm64.whl",
+      "has_sig": false,
+      "md5_digest": "982c8694eee7bfd1a9c0ad064734f8ae",
+      "packagetype": "bdist_wheel",
+      "python_version": "cp310",
+      "requires_python": ">=3.10",
+      "size": 48730655,
+      "upload_time": "2026-10-06T11:50:38",
+      "upload_time_iso_8601": "2026-10-06T11:50:38.756974Z",
+      "url": "https://files.pythonhosted.org/packages/e2/93/43608026f38aa6ed4d22da8597706a61682ee403caef0021ce8e6dc73227/polars_runtime_32-2.0.0-cp310-abi3-win_arm64.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": false,
+      "digests": {
+        "blake2b_256": "34addbb6f6d7070867951532bcfe5e6a648d8777b416b18cddabc07030404e8c",
+        "md5": "ad1dde62b00b225513655cf53418211c",
+        "sha256": "b5f9afcc742b4a67eabd2c680ff0f12eb02ede9b4bf807bffabd6dbb9a58d5c7"
+      },
+      "downloads": -1,
+      "filename": "polars_runtime_32-2.0.0.tar.gz",
+      "has_sig": false,
+      "md5_digest": "ad1dde62b00b225513655cf53418211c",
+      "packagetype": "sdist",
+      "python_version": "source",
+      "requires_python": ">=3.10",
+      "size": 3591339,
+      "upload_time": "2026-10-06T11:51:31",
+      "upload_time_iso_8601": "2026-10-06T11:51:31.076784Z",
+      "url": "https://files.pythonhosted.org/packages/34/ad/dbb6f6d7070867951532bcfe5e6a648d8777b416b18cddabc07030404e8c/polars_runtime_32-2.0.0.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

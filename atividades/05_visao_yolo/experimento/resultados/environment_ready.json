@@ -1,0 +1,73 @@
+{
+  "label": "isolated_wsl_cuda",
+  "checked_utc": "2026-10-19T00:44:55.628182+00:00",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv/bin/python",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "ultralytics": "8.3.221",
+    "numpy": "1.26.4",
+    "opencv-python": "4.11.0.86",
+    "pillow": "10.2.0",
+    "onnxruntime-directml": null,
+    "onnxruntime-gpu": null,
+    "rclpy": null
+  },
+  "module_available": {
+    "torch": true,
+    "torchvision": true,
+    "ultralytics": true,
+    "numpy": true,
+    "cv2": true,
+    "rclpy": false
+  },
+  "disk": {
+    "total": 979824013312,
+    "used": 722519642112,
+    "free": 257304371200
+  },
+  "nvidia_smi": {
+    "command": [
+      "/usr/lib/wsl/lib/nvidia-smi",
+      "--query-gpu=name,driver_version,memory.total,memory.free,compute_cap",
+      "--format=csv,noheader"
+    ],
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 5080 Laptop GPU, 616.92, 16303 MiB, 16003 MiB, 12.0\n",
+    "stderr": ""
+  },
+  "torch": {
+    "version": "2.9.1+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "compiled_architectures": [
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ],
+    "devices": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+        "compute_capability": [
+          12,
+          0
+        ],
+        "total_memory": 17066033152
+      }
+    ],
+    "cuda_smoke": {
+      "operation": "256x256 float32 A @ A.T",
+      "device": "cuda:0",
+      "finite": true,
+      "elapsed_s": 6.128521967999859,
+      "allocated_bytes": 9043968
+    }
+  }
+}

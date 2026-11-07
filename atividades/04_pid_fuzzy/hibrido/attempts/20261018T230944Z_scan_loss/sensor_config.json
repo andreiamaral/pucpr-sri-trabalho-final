@@ -1,0 +1,32 @@
+{
+  "adapter": "native Webots getRangeImage -> ROS LaserScan; no geometry-generated ranges",
+  "enable_sim_ns": 0,
+  "basic_time_step_ms": 20,
+  "sampling_period_ms": 100,
+  "horizontal_resolution": 360,
+  "number_of_layers": 1,
+  "field_of_view_rad": 6.28318,
+  "range_min_m": 0.12,
+  "range_max_m": 3.5,
+  "time_increment_s": 0,
+  "scan_time_s": 0.1,
+  "angular_geometry": "native Webots fixed LiDAR pixel centers: increment=-FOV/N; min=FOV/2+increment/2",
+  "angular_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/src/webots/nodes/WbLidar.cpp",
+  "base_to_lidar_xyz": [
+    -0.03,
+    0.0,
+    0.173
+  ],
+  "base_to_lidar_quaternion_xyzw": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "wheel_radius_m": 0.033,
+  "wheel_separation_nominal_m": 0.16,
+  "wheel_separation_effective_m": 0.17792000000000002,
+  "odometry_source": "measured wheel PositionSensors; exact differential-drive arc integration",
+  "odometry_covariance": "not estimated; ROS arrays remain zero placeholders",
+  "noise": 0
+}

@@ -1,0 +1,10 @@
+LiDAR
+ Onde Encontrar os Dados no ROS 2
+ Câmera:
+ /camera/image_raw: O fluxo de imagens brutas.
+ /camera/camera_info: As informações de calibração.
+ Visualização no RViz2: Use o display do tipo Image.
+ LIDAR:
+ /scan: O tópico padrão para dados de um LIDAR 2D.
+ Visualização no RViz2: Use o display do tipo LaserScan. Ele desenha automaticamente os pontos 
+no local correto ao redor do robô.

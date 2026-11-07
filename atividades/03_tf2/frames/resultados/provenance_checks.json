@@ -1,0 +1,70 @@
+{
+  "checked_utc": "2026-10-18T20:20:43.997748+00:00",
+  "checks": [
+    {
+      "name": "world_snapshot_hash",
+      "passed": true
+    },
+    {
+      "name": "script_snapshot_build_world.py",
+      "passed": true
+    },
+    {
+      "name": "script_snapshot_run_experiment.py",
+      "passed": true
+    },
+    {
+      "name": "script_snapshot_tf_experiment.py",
+      "passed": true
+    },
+    {
+      "name": "script_snapshot_verify_artifacts.py",
+      "passed": true
+    },
+    {
+      "name": "selected_result_copy_summary.json",
+      "passed": true
+    },
+    {
+      "name": "selected_result_copy_poses_testadas.json",
+      "passed": true
+    },
+    {
+      "name": "selected_result_copy_lookups.json",
+      "passed": true
+    },
+    {
+      "name": "selected_result_copy_lookups.csv",
+      "passed": true
+    },
+    {
+      "name": "selected_result_copy_late_static_subscriber.json",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "files_sha256": {
+    "attempts/20261018T202027Z/captures/clock.jsonl": "3e48e2ec11563591ed9a839b4f236b01aacd7dde282e74a363ee7e3aa8cef8c3",
+    "attempts/20261018T202027Z/captures/identity_planar_set_pose.log": "46eeeedc969f106320d874ff0cb0c5c1ea169952665865f64b8f5318d626c8a3",
+    "attempts/20261018T202027Z/captures/late_static_subscriber.json": "d44e76a8e4bd7d8d26b6e85515cf489386777e1de56dfb16488dcd56e7af9830",
+    "attempts/20261018T202027Z/captures/lookups.csv": "d92dfefaa49ca1e9cc6c829e4f5cd9c57d4195662146805ececee639361d3fe5",
+    "attempts/20261018T202027Z/captures/lookups.json": "326cafc2dc5f9202b2574c31deb9721b2bde2f72b95edf6f644521329a68eada",
+    "attempts/20261018T202027Z/captures/observed_poses.jsonl": "4deef940fd7f266d6ddc279deae4ae098d1675bdc5ecf47f8df26f2d2e4a1e41",
+    "attempts/20261018T202027Z/captures/poses_testadas.json": "a5daf5cd08efd0a33bca425bbe96fca7db3d929067bb1937a815ac98a7b5e395",
+    "attempts/20261018T202027Z/captures/summary.json": "f419db2f987d114c09b5e7ce12e4d81f4cb83cc0ebbe220b31e30a15ebed6e90",
+    "attempts/20261018T202027Z/captures/tf_messages.jsonl": "51220ad8eb1d8b6559f14287eb57a62d4533dbc9f7b3830596785cd9282f4b3a",
+    "attempts/20261018T202027Z/captures/tf_static_messages.jsonl": "f9a5ecbb747f964ed410d730da4bd99274a6a0a9e351d5c7a79ba3fcbcd45d7f",
+    "attempts/20261018T202027Z/captures/translation_set_pose.log": "46eeeedc969f106320d874ff0cb0c5c1ea169952665865f64b8f5318d626c8a3",
+    "attempts/20261018T202027Z/captures/yaw_90_set_pose.log": "46eeeedc969f106320d874ff0cb0c5c1ea169952665865f64b8f5318d626c8a3",
+    "attempts/20261018T202027Z/execution.json": "bf0687acad6a370758a424a6a002adf94f675dd22af00f7aa81aa1b8c8452e21",
+    "attempts/20261018T202027Z/tf_demo.sdf": "c32924f8da41e894579b9c99fedf60700b0bf0fc6c217a297dbfe744227c658a",
+    "attempts/20261018T202027Z/scripts/build_world.py": "83c2d2d06cd5fed36b01026d3ed686e169c1fe39c1ebdd2fcbccb1916d57d5cd",
+    "attempts/20261018T202027Z/scripts/run_experiment.py": "313805cf9a7198e5499d188d5cbf888c7d62c20978544243f23cc83df9fa6dff",
+    "attempts/20261018T202027Z/scripts/tf_experiment.py": "a8a3e3ba3014dc640894b888cdc40e502127f528e69337b41baef5207c6ec9f7",
+    "attempts/20261018T202027Z/scripts/verify_artifacts.py": "67c8d08710b03cce2e87461c47661fa538514cf04d52f2021eff4f95ac3ac839"
+  },
+  "versions": {
+    "gazebo_sim": "8.15.0",
+    "ros_packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-ros-gz-bridge\t1.0.24-1noble.20260920.234644\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "all_passed": true,
+  "failure": null,
+  "started_at_utc": "2026-11-07T22:52:46.392230+00:00",
+  "config": {
+    "frame": "map",
+    "initial_pose": [
+      -1.5,
+      -1.5,
+      0.0
+    ],
+    "goals": [
+      [
+        1.5,
+        -1.5,
+        0.0
+      ],
+      [
+        1.5,
+        1.5,
+        1.5707963267948966
+      ],
+      [
+        -1.5,
+        1.5,
+        3.141592653589793
+      ],
+      [
+        -1.5,
+        -1.5,
+        -1.5707963267948966
+      ]
+    ],
+    "arrival_tolerance_m": 0.22,
+    "pose_max_age_wall_s": 1.0,
+    "startup_timeout_wall_s": 120.0,
+    "goal_timeout_wall_s": 180.0
+  },
+  "goals": [
+    {
+      "index": 0,
+      "target": [
+        1.5,
+        -1.5,
+        0.0
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        1.3931717348279773,
+        -1.516929751662156,
+        0.09114156087586256
+      ],
+      "distance_m": 0.10816142903552206,
+      "pose_fresh": true,
+      "wall_duration_s": 11.443276833000255,
+      "sim_s": 18.156,
+      "truth_world": null,
+      "truth_distance_m": null
+    },
+    {
+      "index": 1,
+      "target": [
+        1.5,
+        1.5,
+        1.5707963267948966
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        1.5315942396452116,
+        1.3897641207421612,
+        1.5693894712492462
+      ],
+      "distance_m": 0.11467408187776296,
+      "pose_fresh": true,
+      "wall_duration_s": 16.761193026,
+      "sim_s": 34.936,
+      "truth_world": null,
+      "truth_distance_m": null
+    },
+    {
+      "index": 2,
+      "target": [
+        -1.5,
+        1.5,
+        3.141592653589793
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        -1.3905952934759191,
+        1.5259423882058554,
+        -2.989347738997204
+      ],
+      "distance_m": 0.11243841565694335,
+      "pose_fresh": true,
+      "wall_duration_s": 18.574228526999832,
+      "sim_s": 53.366,
+      "truth_world": null,
+      "truth_distance_m": null
+    },
+    {
+      "index": 3,
+      "target": [
+        -1.5,
+        -1.5,
+        -1.5707963267948966
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        -1.5382300577326908,
+        -1.4880712063157715,
+        -1.426406179250003
+      ],
+      "distance_m": 0.040047889245324333,
+      "pose_fresh": true,
+      "wall_duration_s": 20.64739280499998,
+      "sim_s": 73.842,
+      "truth_world": null,
+      "truth_distance_m": null
+    }
+  ],
+  "odom_samples": 1137,
+  "truth_samples": 0,
+  "tf_lookups_unavailable": 0,
+  "scope": "Gazebo/ROS 2/Nav2; odometry transformed to map at acquisition timestamp; no physical hardware."
+}

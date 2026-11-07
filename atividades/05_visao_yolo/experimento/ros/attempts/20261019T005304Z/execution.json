@@ -1,0 +1,178 @@
+{
+  "started_utc": "2026-10-19T00:53:04.832834+00:00",
+  "ros_domain_id": 202,
+  "commands": [
+    {
+      "role": "observer",
+      "argv": [
+        "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv/bin/python",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/replay_nodes.py",
+        "observer",
+        "--root",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18",
+        "--out",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/attempts/20261019T005304Z",
+        "--selection",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/selection.json",
+        "--model",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/models/fine_tuned_best.pt"
+      ],
+      "pid": 657
+    },
+    {
+      "role": "detector",
+      "argv": [
+        "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv/bin/python",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/replay_nodes.py",
+        "detector",
+        "--root",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18",
+        "--out",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/attempts/20261019T005304Z",
+        "--selection",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/selection.json",
+        "--model",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/models/fine_tuned_best.pt"
+      ],
+      "pid": 658
+    },
+    {
+      "role": "publisher",
+      "argv": [
+        "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv/bin/python",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/replay_nodes.py",
+        "publisher",
+        "--root",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18",
+        "--out",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/attempts/20261019T005304Z",
+        "--selection",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/ros/selection.json",
+        "--model",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/models/fine_tuned_best.pt"
+      ],
+      "pid": 659
+    }
+  ],
+  "source_sha256": {
+    "run_replay.py": "539d8d1dd231aaf8684f1063058bb6051272ad8aca2837ca1ac5d7b5c6e4b97e",
+    "replay_nodes.py": "18b4903ea7af9392a78aa9b4274e5c54dcc1f7a5900d7e8b305c6c0da58ced81",
+    "selection.json": "ab19239a5d342000bcf6e9c4acc7ebeb38a51edfefd7ee9a3ba921b9e01de3e2",
+    "model": "68770796523e4048db953e429b666ceada66f6363c4293d56a0f82cf8ca58456"
+  },
+  "verification": {
+    "all_passed": true,
+    "check_count": 12,
+    "checks": [
+      {
+        "name": "published_expected_frames",
+        "passed": true
+      },
+      {
+        "name": "received_expected_frames",
+        "passed": true
+      },
+      {
+        "name": "detections_and_annotation_for_each_valid_frame",
+        "passed": true
+      },
+      {
+        "name": "all_status_received",
+        "passed": true
+      },
+      {
+        "name": "detector_executed_on_cuda",
+        "passed": true
+      },
+      {
+        "name": "unique_published_stamps",
+        "passed": true
+      },
+      {
+        "name": "received_pixels_identical",
+        "passed": true
+      },
+      {
+        "name": "valid_inputs_inferred_and_delivered",
+        "passed": true
+      },
+      {
+        "name": "headers_and_sizes_preserved",
+        "passed": true
+      },
+      {
+        "name": "boxes_classes_scores_valid",
+        "passed": true
+      },
+      {
+        "name": "invalid_encoding_rejected_without_detections",
+        "passed": true
+      },
+      {
+        "name": "no_duplicate_delivery_records",
+        "passed": true
+      }
+    ],
+    "valid_images": 12,
+    "invalid_messages": 1,
+    "detection_count": 78,
+    "model_sha256": "68770796523e4048db953e429b666ceada66f6363c4293d56a0f82cf8ca58456",
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "device": "cuda:0",
+    "classes": {
+      "0": "helmet",
+      "1": "gloves",
+      "2": "vest",
+      "3": "boots",
+      "4": "goggles",
+      "5": "none",
+      "6": "Person",
+      "7": "no_helmet",
+      "8": "no_goggle",
+      "9": "no_gloves",
+      "10": "no_boots"
+    },
+    "inference_parameters": {
+      "imgsz": 416,
+      "confidence": 0.25,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "rect": false,
+      "half": false
+    },
+    "predict_synchronized_wall_s": {
+      "min": 0.008741734999603068,
+      "max": 0.013303317999998399,
+      "mean": 0.011042842416751833
+    },
+    "source_sha256": {
+      "published.json": "6dd18ac303fa6b7046d7052185326ed7cc62b018c14dbab83b438d69de742920",
+      "observed.json": "d5536f3aa2218b6377fbaff31ff9c137ea93e7180a75f70919b49430dba2e53a",
+      "detector.jsonl": "bdedde5d537968cf8c215b35b5c03cb5a04b18feaa970134aab82f55d4a4387e",
+      "publisher.jsonl": "c8010a761f483ff9d343cb113057f6e0ff73c96fee260c44c72f12019b8b9b3c",
+      "observer.jsonl": "b14be4c49e2c78881c1331b0d9b66ed9d7b631773298385bdb3bdf408a9e7066"
+    },
+    "scope": "Twelve deterministic held-out dataset images replayed through actual ROS 2 topics; fresh GPU inference in detector process. One additional invalid-encoding message. No physical camera, tracking, 3D pose, safety deployment or robot motion."
+  },
+  "cleanup": [
+    {
+      "role": "observer",
+      "pgid": 657,
+      "exit_code": 0,
+      "process_group_absent": true
+    },
+    {
+      "role": "detector",
+      "pgid": 658,
+      "exit_code": 0,
+      "process_group_absent": true
+    },
+    {
+      "role": "publisher",
+      "pgid": 659,
+      "exit_code": 0,
+      "process_group_absent": true
+    }
+  ],
+  "finished_utc": "2026-10-19T00:53:15.666170+00:00"
+}

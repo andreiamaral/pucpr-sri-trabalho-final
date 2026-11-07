@@ -1,0 +1,119 @@
+[
+  {
+    "event": "state_change",
+    "from": "WAIT_SCAN",
+    "to": "WARMUP",
+    "t_sim": 0.1,
+    "wall_elapsed": 3.918685848000001,
+    "sectors": {
+      "front": 0.9647997617721558,
+      "left": 3.0001111030578613,
+      "right": 0.4012398421764374
+    },
+    "scan_age": 0.010086690000001397
+  },
+  {
+    "event": "state_change",
+    "from": "WARMUP",
+    "to": "ADVANCE",
+    "t_sim": 0.66,
+    "wall_elapsed": 4.468590551,
+    "sectors": {
+      "front": 0.9647951722145081,
+      "left": 3.000113010406494,
+      "right": 0.40123802423477173
+    },
+    "scan_age": 0.0754286559999997
+  },
+  {
+    "event": "state_change",
+    "from": "ADVANCE",
+    "to": "TURN_LEFT",
+    "t_sim": 4.34,
+    "wall_elapsed": 8.218365281,
+    "sectors": {
+      "front": 0.588101863861084,
+      "left": 3.000149965286255,
+      "right": 0.3999772369861603
+    },
+    "scan_age": 0.03702603800000048
+  },
+  {
+    "event": "state_change",
+    "from": "TURN_LEFT",
+    "to": "ADVANCE",
+    "t_sim": 6.04,
+    "wall_elapsed": 9.968522381000001,
+    "sectors": {
+      "front": 3.0911238193511963,
+      "left": 2.1302754878997803,
+      "right": 0.45870083570480347
+    },
+    "scan_age": 0.047934993000001924
+  },
+  {
+    "event": "state_change",
+    "from": "ADVANCE",
+    "to": "TURN_RIGHT",
+    "t_sim": 25.52,
+    "wall_elapsed": 29.91843635,
+    "sectors": {
+      "front": 0.5992298126220703,
+      "left": 0.5860860347747803,
+      "right": 1.3469759225845337
+    },
+    "scan_age": 0.018921177999999372
+  },
+  {
+    "event": "state_change",
+    "from": "TURN_RIGHT",
+    "to": "ADVANCE",
+    "t_sim": 26.740000000000002,
+    "wall_elapsed": 31.168415984999996,
+    "sectors": {
+      "front": 0.8547451496124268,
+      "left": 0.5691735148429871,
+      "right": 1.9171810150146484
+    },
+    "scan_age": 0.04270454599999596
+  },
+  {
+    "event": "state_change",
+    "from": "ADVANCE",
+    "to": "TURN_RIGHT",
+    "t_sim": 31.400000000000002,
+    "wall_elapsed": 35.968519612,
+    "sectors": {
+      "front": 0.5937724709510803,
+      "left": 0.37969088554382324,
+      "right": 1.241682767868042
+    },
+    "scan_age": 0.018562071000005176
+  },
+  {
+    "event": "state_change",
+    "from": "TURN_RIGHT",
+    "to": "ADVANCE",
+    "t_sim": 31.900000000000002,
+    "wall_elapsed": 36.468478677,
+    "sectors": {
+      "front": 0.897933840751648,
+      "left": 0.3699873089790344,
+      "right": 1.383987307548523
+    },
+    "scan_age": 0.0014567820000053189
+  },
+  {
+    "event": "state_change",
+    "from": "ADVANCE",
+    "to": "FINISHED",
+    "t_sim": 35.06,
+    "wall_elapsed": 39.718518624,
+    "sectors": {
+      "front": 0.7339054942131042,
+      "left": 0.3765058219432831,
+      "right": 0.8599828481674194
+    },
+    "scan_age": 0.06905117200000177
+  }
+]

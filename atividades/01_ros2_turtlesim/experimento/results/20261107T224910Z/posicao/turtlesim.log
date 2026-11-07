@@ -1,0 +1,5 @@
+[WARN] [1794091766.370240310] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1794091766.371042437] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1794091766.391095723] [aula02_759_posicao.turtlesim]: Starting turtlesim with node name /aula02_759_posicao/turtlesim
+[INFO] [1794091766.395398650] [aula02_759_posicao.turtlesim]: Spawning turtle [turtle1] at x=[5.544445], y=[5.544445], theta=[0.000000]
+[INFO] [1794091774.564342766] [rclcpp]: signal_handler(SIGINT/SIGTERM)

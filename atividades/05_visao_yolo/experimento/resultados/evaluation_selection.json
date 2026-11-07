@@ -1,0 +1,6 @@
+{
+  "attempt": "attempts/20261019T005228Z_evaluate",
+  "weights_sha256": "68770796523e4048db953e429b666ceada66f6363c4293d56a0f82cf8ca58456",
+  "predictions_path": "attempts/20261019T005228Z_evaluate/predictions_test.jsonl",
+  "native_metrics_path": "attempts/20261019T005228Z_evaluate/native_test_metrics.json"
+}

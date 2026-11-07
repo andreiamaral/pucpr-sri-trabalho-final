@@ -1,0 +1,4 @@
+{"event": "state_change", "monotonic": 79.997548325, "clock_sim_s": 0.1, "previous": "WAIT_ODOM", "state": "WARMUP"}
+{"event": "state_change", "monotonic": 80.597635814, "clock_sim_s": 0.7000000000000001, "previous": "WARMUP", "state": "APPROACH"}
+{"event": "state_change", "monotonic": 82.017794837, "clock_sim_s": 2.1, "previous": "APPROACH", "state": "TIMEOUT"}
+{"event": "terminal", "monotonic": 82.018017961, "clock_sim_s": 2.1, "reason": "TIMEOUT", "trigger": null, "last_accepted_odom": {"stamp_ns": 2100000000, "t_sim": 2.1, "x": 0.15584448, "y": 0.0, "yaw": 0.0}}

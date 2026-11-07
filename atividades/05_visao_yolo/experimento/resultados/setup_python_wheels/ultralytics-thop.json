@@ -1,0 +1,44 @@
+{
+  "name": "ultralytics-thop",
+  "requested_version": null,
+  "started_utc": "2026-10-19T00:29:25.503689+00:00",
+  "verified": true,
+  "version": "2.2.2",
+  "metadata_url": "https://pypi.org/pypi/ultralytics-thop/json",
+  "wheel_metadata": {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "3ab718bbf2f4dd9ff7ca72f5be1fc521a47559a9cff77b03aeebf36e526feb0b"
+    },
+    "digests": {
+      "blake2b_256": "e7530141f38ee122fc25b234ad1318e0c87050f3dfa84158f8dd46cd0c90da1a",
+      "md5": "90a0023f182e0e7c8c255b604d46dac1",
+      "sha256": "10ef0f4ab45261516008660619fef114cddc2b7c8383d9d3bd76c1e551208ca3"
+    },
+    "downloads": -1,
+    "filename": "ultralytics_thop-2.2.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "90a0023f182e0e7c8c255b604d46dac1",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 32582,
+    "upload_time": "2026-10-01T09:34:57",
+    "upload_time_iso_8601": "2026-10-01T09:34:57.074911Z",
+    "url": "https://files.pythonhosted.org/packages/e7/53/0141f38ee122fc25b234ad1318e0c87050f3dfa84158f8dd46cd0c90da1a/ultralytics_thop-2.2.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics_thop-2.2.2-py3-none-any.whl",
+  "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics_thop-2.2.2-py3-none-any.whl.20261019T002926373134Z.part",
+  "bytes_received": 32582,
+  "ranges": [
+    {
+      "start": 0,
+      "end": 32581,
+      "retry": 0
+    }
+  ],
+  "sha256": "10ef0f4ab45261516008660619fef114cddc2b7c8383d9d3bd76c1e551208ca3",
+  "elapsed_s": 1.207285700016655
+}

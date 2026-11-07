@@ -1,0 +1,15 @@
+{
+  "adapter": "Webots native wheel PositionSensors -> encoder odometry; LiDAR disabled",
+  "basic_time_step_ms": 20,
+  "wheel_radius_m": 0.033,
+  "wheel_separation_nominal_m": 0.16,
+  "wheel_separation_effective_m": 0.17792000000000002,
+  "wheel_separation_multiplier": 1.112,
+  "odometry_source": "measured wheel PositionSensors; exact differential-drive arc integration",
+  "odometry_covariance": "not estimated; ROS arrays remain zero placeholders",
+  "base_to_lidar_xyz": [
+    -0.03,
+    0.0,
+    0.173
+  ]
+}

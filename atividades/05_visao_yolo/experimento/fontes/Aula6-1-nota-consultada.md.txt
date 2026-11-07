@@ -1,0 +1,175 @@
+---
+tipo: nota-de-aula
+disciplina: Sistemas Robóticos Inteligentes
+aula: "6-1"
+fonte_video: "Aula PPGIa - 6-1.mp4"
+duracao: "01:20:38"
+consulta: 2026-10-12
+cobertura_audio: "áudio integralmente processado por transcrição automática; texto integralmente lido"
+cobertura_visual: "amostrada; 81 quadros regulares inspecionados pelo agente responsável, 203 cenas por mudança consultadas em 11 folhas e 3 quadros ampliados nesta síntese"
+tags: [mestrado, robotica, ROS2, visao-computacional, YOLO, MediaPipe]
+---
+
+# Aula 6-1 — Visão computacional, YOLO e MediaPipe no ROS
+
+## Propósito
+
+Apresentar ferramentas de percepção que podem alimentar ações de um robô móvel ou manipulador: detecção e segmentação com YOLO/Ultralytics, publicação dos resultados em ROS 2 e extração de landmarks com MediaPipe. A exposição é introdutória e aplicada; não pretende cobrir profundamente a teoria de visão computacional.
+
+O fio condutor é transformar imagens em **informação utilizável por um nó de controle**. A imagem desenhada no RViz ajuda a depurar, mas para seguir uma pessoa, localizar uma peça ou responder a um gesto interessam classes, caixas, IDs, máscaras e pontos publicados pelo detector.
+
+## Quatro tarefas de percepção
+
+| Tarefa | Saída/ideia apresentada |
+|---|---|
+| Classificação | Dizer qual classe aparece na imagem, por exemplo gato ou cachorro |
+| Classificação com localização | Associar a classe à posição de um objeto por uma caixa |
+| Detecção de objetos | Identificar múltiplos objetos e suas caixas delimitadoras |
+| Segmentação de instâncias | Delimitar os pixels de cada objeto, além da caixa envolvente |
+
+Uma **bounding box** inclui pixels do objeto e também pixels de fundo. A máscara de segmentação permite separar mais precisamente a região atribuída ao objeto. A palavra “semântica” aparece na fala para o reconhecimento com máscaras; os exemplos YOLO apresentados são tratados nesta nota como segmentação de objetos/instâncias, preservando a distinção indicada no slide inicial.
+
+## Aplicações e limite da localização pela imagem
+
+- **Segurança:** pessoas em áreas proibidas, operações de risco, contagem de veículos e estimativa de movimento no trânsito.
+- **Indústria:** pessoas/equipamentos em áreas perigosas, presença de EPI, localização e contagem de equipamentos e inspeção visual de peças com riscos/defeitos.
+- **Agro:** localizar frutos, distinguir condições de maturação, perceber doenças de planta e apoiar colheita autônoma.
+- **Robótica:** reconhecer rua/calçada, carros e outros elementos para navegação; localizar peças para montagem/manipulação; permitir que o robô interprete o ambiente e escolha ações.
+
+A aula discute a dificuldade de extrair distância métrica confiável de uma única imagem RGB. O docente relata experiências pouco satisfatórias com visão monocular, discute referências de tamanho conhecido, compara com visão estéreo e propõe combinar câmera com LiDAR 3D ou RGB-D/RealSense. Essas afirmações refletem a discussão e experiência relatadas, sem serem uma revisão do estado atual de estimativa monocular de profundidade.
+
+**Distinção essencial para o estudo:** as coordenadas da bounding box estão na imagem; não são, por si, uma distância ou posição 3D do objeto. Para relacionar percepção com o mundo robótico, é preciso outra fonte de geometria e a relação entre os referenciais. A associação imagem–profundidade é retomada na demonstração de segmentação.
+
+## Pipeline clássico e modelos profundos
+
+### Visão clássica
+
+O slide organiza o fluxo: imagem → pré-processamento → extração de características → classificador → rótulo. Aparecem **HAAR, HOG, SIFT e SURF** como características e **SVM, Random Forest e ANN** como classificadores. A fala descreve a imagem RGB como matriz de pixels com canais de cor e menciona filtros/convoluções no pré-processamento.
+
+### R-CNN e Selective Search
+
+- Propor regiões de interesse na imagem; a figura do slide indica aproximadamente duas mil propostas.
+- Recortar/redimensionar (*warp*) cada região e extrair características por CNN.
+- Classificar as características com SVM e refinar a caixa delimitadora.
+- **Selective Search:** partir de uma segmentação, agrupar regiões parecidas iterativamente e gerar hipóteses de objetos. As figuras mostram o mosaico de regiões, fusões e posterior uso das propostas; a aula distingue essa geração de regiões do treinamento supervisionado dos rótulos/classificador.
+
+O slide de famílias também lista uma variante grafada **R-FCNN**; ela é mencionada sem aprofundamento, e a nota não expande essa sigla para outra arquitetura por suposição.
+
+### SSD
+
+O SSD (*Single Shot Detection*, grafia do material) é apresentado como detector que reúne identificação e caixas em um modelo profundo, sem o pipeline separado de propostas/classificador do exemplo R-CNN. A figura mostra mapas de características em diferentes escalas e cabeças de predição; “ResNet” aparece no slide. A discussão histórica enfatiza o custo de treinamento e a possibilidade de reaproveitar modelos treinados para adaptação a objetos novos.
+
+### YOLO
+
+- Nome expandido como **You Only Look Once**; a aula enfatiza uma rede que processa a imagem para produzir caixas, classes e confiança.
+- Explicação visual: dividir a imagem em regiões/grid, prever candidatos e filtrar resultados conforme a confiança. Isso é a intuição histórica apresentada; não se infere que todas as versões atuais compartilhem exatamente o mesmo mecanismo.
+- O material associa YOLOv1 a 2015 e a Joseph Redmon/Ali Farhadi; apresenta a evolução até YOLOv2/YOLO-9000, v3, v4/v5 e comparações posteriores. A fala contém datas/grafias instáveis; a linha do tempo foi normalizada pelo slide, sem converter a aula em uma história exaustiva das versões.
+- Diferentes versões podem ser propostas por grupos diferentes. Variantes **N, S, M, L e X** são discutidas como opções com diferentes custos de processamento/memória e desempenho; os exemplos históricos “normal” e “Tiny” entram na comparação com aplicações embarcadas.
+- A escolha do modelo depende do hardware e da resposta desejada. A aula compara CPU e GPU e mostra uma GPU NVIDIA na execução local; não estabelece um benchmark reproduzível para outros dispositivos.
+
+## Ultralytics e inferência em Python
+
+A Ultralytics é apresentada como biblioteca/framework que facilita instalação, obtenção de modelos e inferência, reunindo YOLO e outras ferramentas. São mencionados SAM/SAM2, MobileSAM, FastSAM e YOLO-NAS, sem execução detalhada de cada alternativa. Há comparação com o processo antigo de configurar/compilar Darknet e dependências.
+
+O trecho de inferência conferido na tela é:
+
+```python
+from ultralytics import YOLO
+
+model = YOLO('yolo12n.pt')
+results = model.predict('images.jpeg')
+results[0].show()
+```
+
+A demonstração usa uma foto com cachorros: o modelo produz caixas, rótulo `dog` e escores de confiança. Os caminhos de arquivo são ajustados ao diretório de execução quando a primeira tentativa não encontra a imagem. Em seguida, o docente altera a variante e compara visualmente os resultados; isso não é uma avaliação sistemática da acurácia.
+
+Os pesos usados já reconhecem o conjunto de classes de detecção associado ao **COCO**, descrito como 80 classes. O site/artigo do COCO é aberto para contextualizar o dataset; classes como pessoa, bicicleta, carro e avião são citadas. O número 80 se refere às classes usadas pelo detector demonstrado, não a toda possível tarefa/anotação do ecossistema COCO.
+
+## Entrada e saída no ROS 2
+
+1. Um driver de câmera, com **v4l2** citado como opção, publica a webcam em um tópico de imagem.
+2. Um pacote Python de integração ROS–Ultralytics assina a imagem, aplica o modelo escolhido e republica a imagem anotada.
+3. O RViz mostra simultaneamente a imagem original e a imagem com detecções.
+4. Outro tópico fornece os dados do resultado em **JSON serializado em uma mensagem String**, opção escolhida no exemplo para evitar distribuir/compilar mensagens customizadas com os alunos.
+5. Um assinante pode interpretar esse JSON e acionar o comportamento do robô.
+
+A demonstração ao vivo reconhece pessoa e cadeira; um objeto de mão fora das classes adequadas ilustra a limitação do detector padrão. O pacote e seu launch são ajustados conforme o modelo, com problemas de caminhos/download e necessidade de considerar build/source do workspace. A aula menciona disponibilizar esses workspaces no repositório do laboratório; a fala não comprova que todos já estavam publicados, e esta nota não cria um link não verificado.
+
+### Dados que interessam à ação do robô
+
+- Índice/nome da classe.
+- Escore de confiança.
+- Coordenadas da caixa, explicadas como duas extremidades na imagem.
+- ID de rastreamento, quando o modo de tracking está ativo.
+- Máscara e outras informações do resultado: imagem original, shape e tempo de inferência são explorados na documentação/prints.
+
+O docente propõe usar o centro da caixa para acompanhar uma pessoa. Uma formalização direta dessa ideia, **acrescentada apenas como notação de estudo**, é:
+
+$$u_c=\frac{u_{min}+u_{max}}{2},\qquad v_c=\frac{v_{min}+v_{max}}{2}.$$
+
+Ela fornece um centro em pixels; não converte o resultado em distância física. A aula não entrega neste vídeo um controlador completo de seguimento de pessoa.
+
+### Rastreamento entre frames
+
+A discussão separa a detecção de cada frame da associação temporal: para seguir uma pessoa específica ou evitar recontagem, interessa saber se uma detecção corresponde à mesma entidade nos frames seguintes. O modo de tracking do exemplo fornece IDs persistentes durante a sessão; sem associação temporal, a ordem/ID das detecções pode mudar. A fala apresenta isso como uma facilidade das ferramentas recentes. A nota evita tratar persistência de ID como garantia absoluta diante de oclusão, saída da cena ou reinício; não houve ensaio controlado dessas condições.
+
+## Segmentação e combinação com profundidade
+
+O docente tenta carregar uma variante `-seg`, encontra incompatibilidades no nome/obtenção do modelo e recorre a um modelo de segmentação disponível da família YOLO11. Após o ajuste, a pessoa aparece com uma máscara colorida no RViz, além da caixa.
+
+O resultado fornece os pixels atribuídos ao objeto. Essa saída interessa à fusão com uma nuvem de pontos/LiDAR 3D ou câmera RGB-D: selecionar a região visual correspondente ao objeto pode ajudar a extrair a geometria do próprio objeto e reduzir inclusão de fundo. A aula apresenta o princípio; não mostra um pipeline completo de calibração/fusão e não entrega coordenadas métricas validadas.
+
+A segmentação exige mais processamento do que o exemplo simples de caixas. Os percentuais de uso da GPU e relatos de notebooks antigos são observações locais, não requisitos universais de hardware. Também aparece YOLO Pose para estimativa de esqueleto; sua discussão é breve.
+
+## MediaPipe: landmarks, gestos e visualização
+
+- Biblioteca apresentada como ferramenta do Google para percepção leve, com exemplos executando na CPU local.
+- Opções citadas: segmentação, reconhecimento de gestos, face e pontos de referência, mão, corpo/esqueleto e solução **Holistic**, que reúne informações de diferentes partes do corpo.
+- A documentação e exemplos Python/Colab são explorados. A aula mostra uma solução própria integrada ao ROS e visualização das estruturas das mãos no RViz.
+- Cada **landmark** possui significado que deve ser consultado na documentação, permitindo escolher pontos dos dedos, rosto etc. São comentados IDs dos pontos da mão, como o dedo indicador até o ponto 8 e o polegar até o 4.
+- O pacote publica landmarks e marcadores/linhas; a demonstração muda o *fixed frame* do RViz para o referencial apropriado e adiciona os dados para mostrar a configuração 3D dos dedos.
+- Abrir/fechar a mão ou dobrar um dedo altera os pontos observados; a própria demonstração inclui perdas/imprecisões dependendo da posição/proximidade da câmera.
+
+São propostas aplicações de interface por gestos: uma mão indicar velocidade, outra posição/direção de um drone; o robô/manipulador imitar posição da mão/dedos. A distância entre dois landmarks é descrita como sinal de controle. A notação compacta dessa ideia, **formulação de estudo do exemplo**, é:
+
+$$d(p_i,p_j)=\sqrt{\sum_k(p_{i,k}-p_{j,k})^2}.$$
+
+As coordenadas relativas/inferidas dos landmarks ajudam a descrever a pose, mas não foram calibradas nesta aula como distância métrica ao robô. A fala faz essa ressalva ao discutir “noção de profundidade” da mão. Não houve voo, comando de drone ou execução de manipulador nesta consulta.
+
+## Exercícios e encaminhamentos
+
+- Exercício conduzido: retomar o tutorial de assinante ROS 2, mudar o tópico/tipo para ler a String de resultados e imprimir as informações do detector; entender classe, confiança e caixa na saída.
+- Ideias de projeto: seguimento de pessoa usando detecção/tracking; localizar objeto específico; controlar ações por landmarks/gestos; combinar máscaras com sensores de profundidade.
+- Encaminhamento anunciado: disponibilizar códigos/workspaces de YOLO e MediaPipe e, após o intervalo, treinar detector de objeto customizado. Esse treino está na [[Aula6-2 - Treinamento YOLO e dataset Roboflow]].
+- Não se identifica aqui uma entrega formal com prazo/rubrica, e não se registra atividade concluída pelo usuário.
+
+## Linha do tempo aproximada
+
+| Tempo | Conteúdo |
+|---|---|
+| 00:02–03:23 | Propósito e classificação/localização/detecção/segmentação |
+| 03:24–07:27 | Segurança, indústria, agro e robótica |
+| 07:27–11:46 | Profundidade monocular, estéreo, RealSense/RGB-D e LiDAR |
+| 11:46–13:56 | Imagem/pixels e pipeline clássico |
+| 13:56–18:16 | Deep learning, R-CNN e Selective Search |
+| 18:16–20:13 | SSD, treinamento e adaptação |
+| 20:13–27:01 | YOLO, evolução, variantes e Ultralytics |
+| 27:04–32:57 | Código Python, cachorros, confiança, COCO e comparação de variantes |
+| 32:57–39:29 | Integração ROS, webcam/RViz, saídas utilizáveis |
+| 39:29–44:42 | JSON, tracking e IDs entre frames |
+| 44:42–55:38 | Modelos `-seg`, ajustes de carregamento e máscaras no ROS |
+| 56:07–01:06:49 | Assinante ROS, interpretação de resultados e centro da caixa |
+| 01:06:49–01:13:00 | MediaPipe, Holistic, CPU e landmarks |
+| 01:13:00–01:19:22 | Gestos, aplicação em drone/manipulador e marcadores 3D no RViz |
+| 01:19:22–01:20:38 | Códigos anunciados, intervalo e próximo objetivo: treino customizado |
+
+## Fontes, cobertura e limitações
+
+- Vídeo local: `integracao_mestrado/videos/media/Aula PPGIa - 6-1.mp4`; duração 4838,016 s. Original preservado no ZIP registrado em `inventory.json`.
+- Transcrição bruta: `transcripts/Aula_PPGIa_-_6-1.json` e `.md`, status `complete`; **145/145 segmentos integralmente lidos**, em blocos 0–39, 40–79, 80–119 e 120–144. O bloco 80–119 foi relido isoladamente para evitar perda por truncamento da resposta de ferramenta.
+- Áudio integralmente processado pelo OpenAI Whisper base multilingual / faster-whisper / CTranslate2 int8 CPU, com VAD. Não houve escuta/revisão palavra por palavra; a transcrição automática inclui erros técnicos e repetições e foi preservada sem mudanças silenciosas.
+- Visuais: 81 quadros regulares a cada 60 s, nas sete folhas previamente inspecionadas pelo agente responsável; nesta síntese, todas as **11 folhas com 203 cenas por mudança** foram consultadas e os quadros 1635, 2595 e 4515 s ampliados. O detector de mudanças observa amostras a cada 2 s: é cobertura visual amostrada, não cada frame do vídeo.
+- Texto integral de apoio: **SRI6, 21 páginas**. Diagramas/slides/código vistos nos contatos ajudaram a normalizar termos como bounding box, Selective Search, Ultralytics, RViz, tracking e MediaPipe.
+- Referências apresentadas: [slides de visão do CS231n](http://cs231n.stanford.edu/slides/winter1516_lecture8.pdf), [Ultralytics YOLO12](https://docs.ultralytics.com/pt/models/yolo12/), site/artigo COCO, documentação de MediaPipe e tutoriais ROS 2 de publisher/subscriber. São referências mostradas na aula, sem declaração de verificação externa atual nesta nota.
+
+Limitações: `quality_review.json` assinala quatro segmentos por critérios automáticos de confiança/repetição; isso não significa que os demais estejam livres de erros. Os escores de confiança são saídas do detector, sem estudo de calibração probabilística na aula; demonstrações de tracking, detecção e gestos não são garantias de desempenho em cenários novos. Datas históricas, nomes de variantes e profundidade têm trechos de fala imprecisos, explicitamente normalizados ou qualificados na síntese. Não foram executados exemplos, baixados modelos ou treinados novos detectores para esta consulta.

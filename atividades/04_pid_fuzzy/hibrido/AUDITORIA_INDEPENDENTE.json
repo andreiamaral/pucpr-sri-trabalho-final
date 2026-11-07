@@ -1,0 +1,2190 @@
+{
+  "all_passed": true,
+  "check_count": 242,
+  "failed_count": 0,
+  "checks": [
+    {
+      "name": "six_predeclared_scenarios",
+      "passed": true
+    },
+    {
+      "name": "official_assets_hashes",
+      "passed": true
+    },
+    {
+      "name": "reference_body_geometry_applies_to_same_PROTOs",
+      "passed": true
+    },
+    {
+      "name": "body_radial_bounds_recalculated",
+      "passed": true
+    },
+    {
+      "name": "calibration_source_hash",
+      "passed": true
+    },
+    {
+      "name": "official_calibration_values",
+      "passed": true
+    },
+    {
+      "name": "free: predeclared_configuration",
+      "passed": true
+    },
+    {
+      "name": "free: declaration_precedes_execution",
+      "passed": true
+    },
+    {
+      "name": "free: process_terminal",
+      "passed": true
+    },
+    {
+      "name": "free: snapshot_and_world_hashes",
+      "passed": true
+    },
+    {
+      "name": "free: native_model_geometry_matches_scenario",
+      "passed": true
+    },
+    {
+      "name": "free: observed_sensors_no_teleport_or_truth_feedback",
+      "passed": true
+    },
+    {
+      "name": "free: native_time_regular_unique",
+      "passed": true
+    },
+    {
+      "name": "free: origin_calibration_frames",
+      "passed": true
+    },
+    {
+      "name": "free: ros_truth_encoder_match_native",
+      "passed": true
+    },
+    {
+      "name": "free: encoder_midpoint_sinc_recalculation",
+      "passed": true
+    },
+    {
+      "name": "free: ROS_odom_TF_recalculated",
+      "passed": true
+    },
+    {
+      "name": "free: static_lidar_extrinsic",
+      "passed": true
+    },
+    {
+      "name": "free: native_acquisition_phase_unique",
+      "passed": true
+    },
+    {
+      "name": "free: scans_unique_from_real_acquisitions",
+      "passed": true
+    },
+    {
+      "name": "free: no_internal_scan_capture_gap",
+      "passed": true
+    },
+    {
+      "name": "free: metadata_native_fixed_snapshot",
+      "passed": true
+    },
+    {
+      "name": "free: scan_sectors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "free: steps_accepted_inputs_unique_and_dt",
+      "passed": true
+    },
+    {
+      "name": "free: pose_goal_errors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "free: corridor_and_sector_evidence_recalculated",
+      "passed": true
+    },
+    {
+      "name": "free: mode_switch_hysteresis_gate_reset_recalculated",
+      "passed": true
+    },
+    {
+      "name": "free: PID_all_components_recalculated",
+      "passed": true
+    },
+    {
+      "name": "free: Fuzzy_all_memberships_rules_moments_outputs_recalculated",
+      "passed": true
+    },
+    {
+      "name": "free: sensor_ages_within_watchdog",
+      "passed": true
+    },
+    {
+      "name": "free: no_artificial_avoidance_without_obstacles",
+      "passed": true
+    },
+    {
+      "name": "free: computed_commands_published",
+      "passed": true
+    },
+    {
+      "name": "free: finite_bounded_commands",
+      "passed": true
+    },
+    {
+      "name": "free: applied_twist_to_wheels_and_limits",
+      "passed": true
+    },
+    {
+      "name": "free: driver_applies_only_published_twists_or_zero",
+      "passed": true
+    },
+    {
+      "name": "free: physical_motion_without_pose_jumps",
+      "passed": true
+    },
+    {
+      "name": "free: circle_contains_observed_tilted_body",
+      "passed": true
+    },
+    {
+      "name": "free: raw_contacts_classified_no_obstacle_contact",
+      "passed": true
+    },
+    {
+      "name": "free: terminal_zero_and_hold",
+      "passed": true
+    },
+    {
+      "name": "free: physical_stop_final_half_second",
+      "passed": true
+    },
+    {
+      "name": "free: zero_application_and_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "free: sustained_odometry_arrival",
+      "passed": true
+    },
+    {
+      "name": "free: physical_arrival_diagnostic",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: predeclared_configuration",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: declaration_precedes_execution",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: process_terminal",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: snapshot_and_world_hashes",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: native_model_geometry_matches_scenario",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: observed_sensors_no_teleport_or_truth_feedback",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: native_time_regular_unique",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: origin_calibration_frames",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: ros_truth_encoder_match_native",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: encoder_midpoint_sinc_recalculation",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: ROS_odom_TF_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: static_lidar_extrinsic",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: native_acquisition_phase_unique",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: scans_unique_from_real_acquisitions",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: no_internal_scan_capture_gap",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: metadata_native_fixed_snapshot",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: scan_sectors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: steps_accepted_inputs_unique_and_dt",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: pose_goal_errors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: corridor_and_sector_evidence_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: mode_switch_hysteresis_gate_reset_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: PID_all_components_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: Fuzzy_all_memberships_rules_moments_outputs_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: sensor_ages_within_watchdog",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: required_PID_AVOID_PID_and_sensor_causality",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: computed_commands_published",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: finite_bounded_commands",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: applied_twist_to_wheels_and_limits",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: driver_applies_only_published_twists_or_zero",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: physical_motion_without_pose_jumps",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: circle_contains_observed_tilted_body",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: raw_contacts_classified_no_obstacle_contact",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: diagnostic_body_clearance",
+      "passed": true,
+      "detail": {
+        "minimum_m": 0.08391442147686182
+      }
+    },
+    {
+      "name": "avoid_left: terminal_zero_and_hold",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: physical_stop_final_half_second",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: zero_application_and_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: sustained_odometry_arrival",
+      "passed": true
+    },
+    {
+      "name": "avoid_left: physical_arrival_diagnostic",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: predeclared_configuration",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: declaration_precedes_execution",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: process_terminal",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: snapshot_and_world_hashes",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: native_model_geometry_matches_scenario",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: observed_sensors_no_teleport_or_truth_feedback",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: native_time_regular_unique",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: origin_calibration_frames",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: ros_truth_encoder_match_native",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: encoder_midpoint_sinc_recalculation",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: ROS_odom_TF_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: static_lidar_extrinsic",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: native_acquisition_phase_unique",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: scans_unique_from_real_acquisitions",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: no_internal_scan_capture_gap",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: metadata_native_fixed_snapshot",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: scan_sectors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: steps_accepted_inputs_unique_and_dt",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: pose_goal_errors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: corridor_and_sector_evidence_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: mode_switch_hysteresis_gate_reset_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: PID_all_components_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: Fuzzy_all_memberships_rules_moments_outputs_recalculated",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: sensor_ages_within_watchdog",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: required_PID_AVOID_PID_and_sensor_causality",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: computed_commands_published",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: finite_bounded_commands",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: applied_twist_to_wheels_and_limits",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: driver_applies_only_published_twists_or_zero",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: physical_motion_without_pose_jumps",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: circle_contains_observed_tilted_body",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: raw_contacts_classified_no_obstacle_contact",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: diagnostic_body_clearance",
+      "passed": true,
+      "detail": {
+        "minimum_m": 0.09021425202398009
+      }
+    },
+    {
+      "name": "avoid_right: terminal_zero_and_hold",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: physical_stop_final_half_second",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: zero_application_and_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: sustained_odometry_arrival",
+      "passed": true
+    },
+    {
+      "name": "avoid_right: physical_arrival_diagnostic",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: predeclared_configuration",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: declaration_precedes_execution",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: process_terminal",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: snapshot_and_world_hashes",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: native_model_geometry_matches_scenario",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: observed_sensors_no_teleport_or_truth_feedback",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: native_time_regular_unique",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: origin_calibration_frames",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: ros_truth_encoder_match_native",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: encoder_midpoint_sinc_recalculation",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: ROS_odom_TF_recalculated",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: static_lidar_extrinsic",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: native_acquisition_phase_unique",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: scans_unique_from_real_acquisitions",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: no_internal_scan_capture_gap",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: metadata_native_fixed_snapshot",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: scan_sectors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: steps_accepted_inputs_unique_and_dt",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: pose_goal_errors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: corridor_and_sector_evidence_recalculated",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: mode_switch_hysteresis_gate_reset_recalculated",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: PID_all_components_recalculated",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: Fuzzy_all_memberships_rules_moments_outputs_recalculated",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: sensor_ages_within_watchdog",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: no_artificial_avoidance_without_obstacles",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: computed_commands_published",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: finite_bounded_commands",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: applied_twist_to_wheels_and_limits",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: driver_applies_only_published_twists_or_zero",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: physical_motion_without_pose_jumps",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: circle_contains_observed_tilted_body",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: raw_contacts_classified_no_obstacle_contact",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: terminal_zero_and_hold",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: physical_stop_final_half_second",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: zero_application_and_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: loss_injected_original_publisher_continues",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: watchdog_condition_true",
+      "passed": true
+    },
+    {
+      "name": "scan_loss: watchdog_trigger_consistent",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: predeclared_configuration",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: declaration_precedes_execution",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: process_terminal",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: snapshot_and_world_hashes",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: native_model_geometry_matches_scenario",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: observed_sensors_no_teleport_or_truth_feedback",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: native_time_regular_unique",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: origin_calibration_frames",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: ros_truth_encoder_match_native",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: encoder_midpoint_sinc_recalculation",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: ROS_odom_TF_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: static_lidar_extrinsic",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: native_acquisition_phase_unique",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: scans_unique_from_real_acquisitions",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: no_internal_scan_capture_gap",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: metadata_native_fixed_snapshot",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: scan_sectors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: steps_accepted_inputs_unique_and_dt",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: pose_goal_errors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: corridor_and_sector_evidence_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: mode_switch_hysteresis_gate_reset_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: PID_all_components_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: Fuzzy_all_memberships_rules_moments_outputs_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: sensor_ages_within_watchdog",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: no_artificial_avoidance_without_obstacles",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: computed_commands_published",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: finite_bounded_commands",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: applied_twist_to_wheels_and_limits",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: driver_applies_only_published_twists_or_zero",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: physical_motion_without_pose_jumps",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: circle_contains_observed_tilted_body",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: raw_contacts_classified_no_obstacle_contact",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: terminal_zero_and_hold",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: physical_stop_final_half_second",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: zero_application_and_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: loss_injected_original_publisher_continues",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: watchdog_condition_true",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: watchdog_trigger_consistent",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: predeclared_configuration",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: declaration_precedes_execution",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: process_terminal",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: snapshot_and_world_hashes",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: native_model_geometry_matches_scenario",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: observed_sensors_no_teleport_or_truth_feedback",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: native_time_regular_unique",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: origin_calibration_frames",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: ros_truth_encoder_match_native",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: encoder_midpoint_sinc_recalculation",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: ROS_odom_TF_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: static_lidar_extrinsic",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: native_acquisition_phase_unique",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: scans_unique_from_real_acquisitions",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: no_internal_scan_capture_gap",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: metadata_native_fixed_snapshot",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: scan_sectors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: steps_accepted_inputs_unique_and_dt",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: pose_goal_errors_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: corridor_and_sector_evidence_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: mode_switch_hysteresis_gate_reset_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: PID_all_components_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: Fuzzy_all_memberships_rules_moments_outputs_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: sensor_ages_within_watchdog",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: no_artificial_avoidance_without_obstacles",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: computed_commands_published",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: finite_bounded_commands",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: applied_twist_to_wheels_and_limits",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: driver_applies_only_published_twists_or_zero",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: physical_motion_without_pose_jumps",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: circle_contains_observed_tilted_body",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: raw_contacts_classified_no_obstacle_contact",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: terminal_zero_and_hold",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: physical_stop_final_half_second",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: zero_application_and_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: timeout_prespecified_no_false_arrival",
+      "passed": true
+    },
+    {
+      "name": "same_controller_and_driver_across_scenarios",
+      "passed": true
+    },
+    {
+      "name": "P_I_D_terms_nonzero_in_observed_control",
+      "passed": true
+    },
+    {
+      "name": "all_four_Fuzzy_rules_observed_in_both_channels",
+      "passed": true
+    },
+    {
+      "name": "fuzzy_domain_knots_and_interval_midpoints_covered",
+      "passed": true
+    },
+    {
+      "name": "fuzzy_output_limits_and_all_rules_reachable",
+      "passed": true
+    },
+    {
+      "name": "relative_steering_sign_matches_wall_following",
+      "passed": true
+    },
+    {
+      "name": "executor_frozen_attempt_hashes_match_current_files",
+      "passed": true
+    },
+    {
+      "name": "executor_derived_hashes_match_current_files",
+      "passed": true
+    },
+    {
+      "name": "recorded_postrun_cleanup_has_no_remaining_groups",
+      "passed": true
+    },
+    {
+      "name": "plot_source_hashes",
+      "passed": true
+    },
+    {
+      "name": "plot_output_hashes",
+      "passed": true
+    }
+  ],
+  "counts": {
+    "free": {
+      "native_encoders": 969,
+      "native_truth": 969,
+      "odometry_received": 958,
+      "scans_received": 192,
+      "scans_accepted": 192,
+      "native_acquisitions": 193,
+      "hybrid_steps": 837,
+      "PID_steps": 813,
+      "AVOID_steps": 0,
+      "commands": 1166,
+      "raw_contact_points": 4845
+    },
+    "avoid_left": {
+      "native_encoders": 1982,
+      "native_truth": 1982,
+      "odometry_received": 1964,
+      "scans_received": 393,
+      "scans_accepted": 393,
+      "native_acquisitions": 396,
+      "hybrid_steps": 1799,
+      "PID_steps": 838,
+      "AVOID_steps": 938,
+      "commands": 2142,
+      "raw_contact_points": 9910
+    },
+    "avoid_right": {
+      "native_encoders": 1983,
+      "native_truth": 1983,
+      "odometry_received": 1973,
+      "scans_received": 395,
+      "scans_accepted": 395,
+      "native_acquisitions": 396,
+      "hybrid_steps": 1805,
+      "PID_steps": 825,
+      "AVOID_steps": 954,
+      "commands": 2153,
+      "raw_contact_points": 9915
+    },
+    "scan_loss": {
+      "native_encoders": 240,
+      "native_truth": 240,
+      "odometry_received": 225,
+      "scans_received": 45,
+      "scans_accepted": 30,
+      "native_acquisitions": 48,
+      "hybrid_steps": 129,
+      "PID_steps": 129,
+      "AVOID_steps": 0,
+      "commands": 366,
+      "raw_contact_points": 1200
+    },
+    "odom_loss": {
+      "native_encoders": 247,
+      "native_truth": 247,
+      "odometry_received": 235,
+      "scans_received": 47,
+      "scans_accepted": 47,
+      "native_acquisitions": 49,
+      "hybrid_steps": 117,
+      "PID_steps": 117,
+      "AVOID_steps": 0,
+      "commands": 380,
+      "raw_contact_points": 1235
+    },
+    "short_timeout": {
+      "native_encoders": 171,
+      "native_truth": 171,
+      "odometry_received": 161,
+      "scans_received": 32,
+      "scans_accepted": 32,
+      "native_acquisitions": 34,
+      "hybrid_steps": 68,
+      "PID_steps": 68,
+      "AVOID_steps": 0,
+      "commands": 299,
+      "raw_contact_points": 855
+    }
+  },
+  "metrics": {
+    "free": {
+      "terminal": "ARRIVED",
+      "final_odom_error_m": 0.03414816000000753,
+      "final_truth_error_m": 0.03318016316851833,
+      "final_truth_xy_aligned": [
+        2.366820323216432,
+        -0.00017965641503712925
+      ],
+      "truth_path_m": 2.366820962441419,
+      "truth_yaw_travel_rad": 7.832107271577016e-05,
+      "control_to_terminal_s": 17.34,
+      "maximum_physical_step_m": 0.003000117400495811,
+      "max_encoder_recalculation_error": 0.0,
+      "max_PID_recalculation_error": 2.220446049250313e-16,
+      "max_Fuzzy_recalculation_error": 0.0,
+      "encoder_truth_xy_difference_m": {
+        "count": 969,
+        "min": 0.0,
+        "max": 0.0011011922627272186,
+        "mean": 0.0005200772072431489,
+        "median": 0.00047310016504275475,
+        "p95": 0.0010074408632066755
+      },
+      "minimum_body_clearance_m": null,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [],
+      "rule_activation_counts": {
+        "linear": {},
+        "angular": {}
+      },
+      "distinct_fuzzy_activation_vectors": 0,
+      "distinct_fuzzy_commands": 0,
+      "scan_pose_stamp_delta_s": {
+        "count": 837,
+        "min": 0.0,
+        "max": 0.1,
+        "mean": 0.04195937873357228,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 837,
+        "min": 0.0,
+        "max": 0.10000000000000142,
+        "mean": 0.042532855436081235,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000007
+      },
+      "settling_duration_s": 0.5,
+      "max_wheel_rate_rad_s": 4.545454545454545,
+      "terminal_to_zero_command_wall_s": 0.0005467939999981297,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 18.02,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "received_clock_to_stable_half_second_s": 0.0,
+        "physical_path_after_terminal_received_clock_m": 9.350742583861875e-10,
+        "final_half_second_max_xy_speed_m_s": 8.475938033959744e-11,
+        "final_half_second_max_wz_rad_s": 3.50442596147236e-14
+      },
+      "failure": {},
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          19300000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 813,
+        "SETTLING": 24
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": []
+    },
+    "avoid_left": {
+      "terminal": "ARRIVED",
+      "final_odom_error_m": 0.03314362860086833,
+      "final_truth_error_m": 0.03444114929593551,
+      "final_truth_xy_aligned": [
+        2.3666800719205643,
+        0.00871637296162553
+      ],
+      "truth_path_m": 3.4165364426854614,
+      "truth_yaw_travel_rad": 4.457223248034499,
+      "control_to_terminal_s": 37.440000000000005,
+      "maximum_physical_step_m": 0.003000776364841085,
+      "max_encoder_recalculation_error": 4.440892098500626e-16,
+      "max_PID_recalculation_error": 1.1213252548714081e-14,
+      "max_Fuzzy_recalculation_error": 8.326672684688674e-16,
+      "encoder_truth_xy_difference_m": {
+        "count": 1982,
+        "min": 0.0,
+        "max": 0.008552312136422017,
+        "mean": 0.0025324187622433954,
+        "median": 0.0009966634212896868,
+        "p95": 0.008552039944182249
+      },
+      "minimum_body_clearance_m": 0.08391442147686182,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [
+        {
+          "event": "mode_change",
+          "monotonic": 37.422342615,
+          "clock_sim_s": 3.1,
+          "previous": "PID",
+          "mode": "AVOID",
+          "t_sim": 3.1,
+          "reason": "front_and_blocked_corridor",
+          "scan_id": "scan_00030",
+          "scan_stamp_ns": 3100000000,
+          "turn_sign": 1,
+          "metrics": {
+            "front": 0.6461042761802673,
+            "left": 3.5,
+            "right": 0.524995744228363,
+            "corridor": {
+              "clear": false,
+              "range_covers_goal": true,
+              "half_width_m": 0.2,
+              "blocked_indices": [
+                163,
+                164,
+                165,
+                166,
+                167,
+                168,
+                169,
+                170,
+                171,
+                172,
+                173,
+                174,
+                175,
+                176,
+                177,
+                178,
+                179,
+                180,
+                181,
+                182,
+                183,
+                184,
+                185,
+                186,
+                187,
+                188,
+                189,
+                190,
+                191,
+                192,
+                193,
+                194,
+                195,
+                196
+              ],
+              "minimum_lateral_m": 0.0056382307982629325
+            }
+          },
+          "pid_reset": true
+        },
+        {
+          "event": "mode_change",
+          "monotonic": 57.402424711,
+          "clock_sim_s": 22.66,
+          "previous": "AVOID",
+          "mode": "PID",
+          "t_sim": 22.66,
+          "reason": "front_clear_and_goal_corridor_clear",
+          "scan_id": "scan_00225",
+          "scan_stamp_ns": 22600000000,
+          "turn_sign": 1,
+          "metrics": {
+            "front": 3.5,
+            "left": 3.5,
+            "right": 0.6746994256973267,
+            "corridor": {
+              "clear": true,
+              "range_covers_goal": true,
+              "half_width_m": 0.2,
+              "blocked_indices": [],
+              "minimum_lateral_m": 0.21667739334404304
+            },
+            "clear_duration_s": 0.41999999999999815,
+            "avoid_duration_s": 19.56
+          },
+          "pid_reset": true
+        }
+      ],
+      "rule_activation_counts": {
+        "linear": {
+          "0": 208,
+          "2": 938,
+          "3": 633,
+          "1": 234
+        },
+        "angular": {
+          "0": 208,
+          "2": 938,
+          "3": 633,
+          "1": 234
+        }
+      },
+      "distinct_fuzzy_activation_vectors": 196,
+      "distinct_fuzzy_commands": 196,
+      "scan_pose_stamp_delta_s": {
+        "count": 1799,
+        "min": 0.0,
+        "max": 0.1,
+        "mean": 0.04309060589216231,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 1799,
+        "min": 0.0,
+        "max": 0.10000000000000142,
+        "mean": 0.04330183435241799,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000185
+      },
+      "settling_duration_s": 0.5,
+      "max_wheel_rate_rad_s": 5.418281167959131,
+      "terminal_to_zero_command_wall_s": 0.0004474039999990964,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 38.120000000000005,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "received_clock_to_stable_half_second_s": 0.0,
+        "physical_path_after_terminal_received_clock_m": 1.58158625863951e-09,
+        "final_half_second_max_xy_speed_m_s": 1.9662233555867652e-11,
+        "final_half_second_max_wz_rad_s": 6.884013130015841e-12
+      },
+      "failure": {},
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          39400000000,
+          39500000000,
+          39600000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 777,
+        "AVOID_FUZZY": 938,
+        "PID_ALIGN": 61,
+        "SETTLING": 23
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": [
+        {
+          "start_sim_s": 3.1,
+          "end_sim_s": 22.66,
+          "truth_path_m": 1.1654476097752766
+        }
+      ]
+    },
+    "avoid_right": {
+      "terminal": "ARRIVED",
+      "final_odom_error_m": 0.0334548603855905,
+      "final_truth_error_m": 0.034875964487886116,
+      "final_truth_xy_aligned": [
+        2.36642487979525,
+        -0.00943632355299866
+      ],
+      "truth_path_m": 3.426771732943448,
+      "truth_yaw_travel_rad": 4.465261331409247,
+      "control_to_terminal_s": 37.64,
+      "maximum_physical_step_m": 0.0030007844401048625,
+      "max_encoder_recalculation_error": 1.1102230246251565e-16,
+      "max_PID_recalculation_error": 1.1213252548714081e-14,
+      "max_Fuzzy_recalculation_error": 1.1657341758564144e-15,
+      "encoder_truth_xy_difference_m": {
+        "count": 1983,
+        "min": 0.0,
+        "max": 0.00825995688373098,
+        "mean": 0.0024992989290248953,
+        "median": 0.0011802622745072868,
+        "p95": 0.008237172784974203
+      },
+      "minimum_body_clearance_m": 0.09021425202398009,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [
+        {
+          "event": "mode_change",
+          "monotonic": 81.748892328,
+          "clock_sim_s": 3.1,
+          "previous": "PID",
+          "mode": "AVOID",
+          "t_sim": 3.1,
+          "reason": "front_and_blocked_corridor",
+          "scan_id": "scan_00030",
+          "scan_stamp_ns": 3100000000,
+          "turn_sign": -1,
+          "metrics": {
+            "front": 0.6461042761802673,
+            "left": 0.5250427722930908,
+            "right": 3.5,
+            "corridor": {
+              "clear": false,
+              "range_covers_goal": true,
+              "half_width_m": 0.2,
+              "blocked_indices": [
+                163,
+                164,
+                165,
+                166,
+                167,
+                168,
+                169,
+                170,
+                171,
+                172,
+                173,
+                174,
+                175,
+                176,
+                177,
+                178,
+                179,
+                180,
+                181,
+                182,
+                183,
+                184,
+                185,
+                186,
+                187,
+                188,
+                189,
+                190,
+                191,
+                192,
+                193,
+                194,
+                195,
+                196
+              ],
+              "minimum_lateral_m": 0.0056382307982629325
+            }
+          },
+          "pid_reset": true
+        },
+        {
+          "event": "mode_change",
+          "monotonic": 102.109032897,
+          "clock_sim_s": 23.020000000000003,
+          "previous": "AVOID",
+          "mode": "PID",
+          "t_sim": 23.020000000000003,
+          "reason": "front_clear_and_goal_corridor_clear",
+          "scan_id": "scan_00229",
+          "scan_stamp_ns": 23000000000,
+          "turn_sign": -1,
+          "metrics": {
+            "front": 3.5,
+            "left": 0.6810272932052612,
+            "right": 3.5,
+            "corridor": {
+              "clear": true,
+              "range_covers_goal": true,
+              "half_width_m": 0.2,
+              "blocked_indices": [],
+              "minimum_lateral_m": 0.21519188125888983
+            },
+            "clear_duration_s": 0.40000000000000213,
+            "avoid_duration_s": 19.92
+          },
+          "pid_reset": true
+        }
+      ],
+      "rule_activation_counts": {
+        "linear": {
+          "0": 213,
+          "2": 954,
+          "3": 648,
+          "1": 234
+        },
+        "angular": {
+          "0": 213,
+          "2": 954,
+          "3": 648,
+          "1": 234
+        }
+      },
+      "distinct_fuzzy_activation_vectors": 200,
+      "distinct_fuzzy_commands": 200,
+      "scan_pose_stamp_delta_s": {
+        "count": 1805,
+        "min": 0.0,
+        "max": 0.1,
+        "mean": 0.04290304709141274,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 1805,
+        "min": 0.0,
+        "max": 0.10000000000000142,
+        "mean": 0.043401662049861456,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000185
+      },
+      "settling_duration_s": 0.5,
+      "max_wheel_rate_rad_s": 5.443002237398719,
+      "terminal_to_zero_command_wall_s": 0.00022983400000953225,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 38.32,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "received_clock_to_stable_half_second_s": 0.0,
+        "physical_path_after_terminal_received_clock_m": 1.7368635133765286e-09,
+        "final_half_second_max_xy_speed_m_s": 1.2599203275921757e-10,
+        "final_half_second_max_wz_rad_s": 4.857228887188199e-11
+      },
+      "failure": {},
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          39600000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 767,
+        "AVOID_FUZZY": 954,
+        "PID_ALIGN": 58,
+        "SETTLING": 26
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": [
+        {
+          "start_sim_s": 3.1,
+          "end_sim_s": 23.020000000000003,
+          "truth_path_m": 1.180480894653661
+        }
+      ]
+    },
+    "scan_loss": {
+      "terminal": "SCAN_STALE",
+      "final_odom_error_m": 2.0041716,
+      "final_truth_error_m": 2.0040639386839776,
+      "final_truth_xy_aligned": [
+        0.3959360615397912,
+        -2.9948212006406464e-05
+      ],
+      "truth_path_m": 0.3959375486916077,
+      "truth_yaw_travel_rad": 0.0001497690038698707,
+      "control_to_terminal_s": 2.66,
+      "maximum_physical_step_m": 0.003000117339061663,
+      "max_encoder_recalculation_error": 0.0,
+      "max_PID_recalculation_error": 2.220446049250313e-16,
+      "max_Fuzzy_recalculation_error": 0.0,
+      "encoder_truth_xy_difference_m": {
+        "count": 240,
+        "min": 0.0,
+        "max": 0.0006432907481260928,
+        "mean": 0.00027450955544166926,
+        "median": 0.0002984446489906625,
+        "p95": 0.0005759475371232163
+      },
+      "minimum_body_clearance_m": null,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [],
+      "rule_activation_counts": {
+        "linear": {},
+        "angular": {}
+      },
+      "distinct_fuzzy_activation_vectors": 0,
+      "distinct_fuzzy_commands": 0,
+      "scan_pose_stamp_delta_s": {
+        "count": 129,
+        "min": 0.0,
+        "max": 0.32,
+        "mean": 0.059224806201550385,
+        "median": 0.04,
+        "p95": 0.1919999999999999
+      },
+      "scan_clock_age_s": {
+        "count": 129,
+        "min": 0.0,
+        "max": 0.3200000000000003,
+        "mean": 0.06077519379844963,
+        "median": 0.05999999999999961,
+        "p95": 0.19200000000000006
+      },
+      "settling_duration_s": 0.0,
+      "max_wheel_rate_rad_s": 4.545454545454545,
+      "terminal_to_zero_command_wall_s": 0.0005324480000012954,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 3.3400000000000003,
+        "received_clock_to_first_applied_zero_s": 0.02,
+        "received_clock_to_stable_half_second_s": 0.06,
+        "physical_path_after_terminal_received_clock_m": 0.0035107500506968525,
+        "final_half_second_max_xy_speed_m_s": 2.897128567838137e-08,
+        "final_half_second_max_wz_rad_s": 1.556946602176676e-11
+      },
+      "failure": {
+        "injection_last_clock_s": 3.1,
+        "injection_message_stamp_s": 3.1,
+        "last_accepted_stamp_s": 3.0,
+        "wall_age_at_terminal_s": 0.3587646320000033,
+        "sim_age_at_terminal_s": 0.3400000000000003,
+        "last_accepted_to_zero_command_wall_s": 0.3592970800000046,
+        "trigger": {
+          "clock": "monotonic_wall",
+          "age_s": 0.35828089800000384
+        }
+      },
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          4600000000,
+          4700000000,
+          4800000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 129
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": []
+    },
+    "odom_loss": {
+      "terminal": "ODOM_STALE",
+      "final_odom_error_m": 1.9683190799999999,
+      "final_truth_error_m": 1.9680639360679324,
+      "final_truth_xy_aligned": [
+        0.43193606420344,
+        -3.268266125618027e-05
+      ],
+      "truth_path_m": 0.43193755145881996,
+      "truth_yaw_travel_rad": 0.00014979427232297837,
+      "control_to_terminal_s": 2.88,
+      "maximum_physical_step_m": 0.0030001174004958145,
+      "max_encoder_recalculation_error": 0.0,
+      "max_PID_recalculation_error": 2.220446049250313e-16,
+      "max_Fuzzy_recalculation_error": 0.0,
+      "encoder_truth_xy_difference_m": {
+        "count": 247,
+        "min": 0.0,
+        "max": 0.0006432880020942397,
+        "mean": 0.00031859165506465943,
+        "median": 0.0003047769376093312,
+        "p95": 0.0005752126824117573
+      },
+      "minimum_body_clearance_m": null,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [],
+      "rule_activation_counts": {
+        "linear": {},
+        "angular": {}
+      },
+      "distinct_fuzzy_activation_vectors": 0,
+      "distinct_fuzzy_commands": 0,
+      "scan_pose_stamp_delta_s": {
+        "count": 117,
+        "min": 0.0,
+        "max": 0.1,
+        "mean": 0.04290598290598291,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 117,
+        "min": 0.0,
+        "max": 0.10000000000000009,
+        "mean": 0.04358974358974359,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000007
+      },
+      "settling_duration_s": 0.0,
+      "max_wheel_rate_rad_s": 4.545454545454545,
+      "terminal_to_zero_command_wall_s": 0.0005404869999949824,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 3.56,
+        "received_clock_to_first_applied_zero_s": 0.02,
+        "received_clock_to_stable_half_second_s": 0.06,
+        "physical_path_after_terminal_received_clock_m": 0.0035107500506588287,
+        "final_half_second_max_xy_speed_m_s": 7.164428011658593e-08,
+        "final_half_second_max_wz_rad_s": 1.0115164269453761e-11
+      },
+      "failure": {
+        "injection_last_clock_s": 3.06,
+        "injection_message_stamp_s": 3.08,
+        "last_accepted_stamp_s": 3.06,
+        "wall_age_at_terminal_s": 0.5194299480000097,
+        "sim_age_at_terminal_s": 0.5,
+        "last_accepted_to_zero_command_wall_s": 0.5199704350000047,
+        "trigger": {
+          "clock": "monotonic_wall",
+          "age_s": 0.5190481710000086
+        }
+      },
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          4800000000,
+          4900000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 117
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": []
+    },
+    "short_timeout": {
+      "terminal": "TIMEOUT",
+      "final_odom_error_m": 2.7900658799999998,
+      "final_truth_error_m": 2.790063931730326,
+      "final_truth_xy_aligned": [
+        0.20993606831454967,
+        -1.5824431490064344e-05
+      ],
+      "truth_path_m": 0.20993755492953095,
+      "truth_yaw_travel_rad": 0.00014958539936937854,
+      "control_to_terminal_s": 1.4,
+      "maximum_physical_step_m": 0.003000117477372088,
+      "max_encoder_recalculation_error": 0.0,
+      "max_PID_recalculation_error": 4.440892098500626e-16,
+      "max_Fuzzy_recalculation_error": 0.0,
+      "encoder_truth_xy_difference_m": {
+        "count": 171,
+        "min": 0.0,
+        "max": 0.0006432845587727377,
+        "mean": 0.00021165396325198148,
+        "median": 1.5947050591928113e-05,
+        "p95": 0.0005896580981220637
+      },
+      "minimum_body_clearance_m": null,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [],
+      "rule_activation_counts": {
+        "linear": {},
+        "angular": {}
+      },
+      "distinct_fuzzy_activation_vectors": 0,
+      "distinct_fuzzy_commands": 0,
+      "scan_pose_stamp_delta_s": {
+        "count": 68,
+        "min": 0.0,
+        "max": 0.08,
+        "mean": 0.04058823529411765,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 68,
+        "min": 0.0,
+        "max": 0.08000000000000007,
+        "mean": 0.04205882352941177,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000007
+      },
+      "settling_duration_s": 0.0,
+      "max_wheel_rate_rad_s": 4.545454545454545,
+      "terminal_to_zero_command_wall_s": 0.0006071109999936652,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 2.06,
+        "received_clock_to_first_applied_zero_s": 0.02,
+        "received_clock_to_stable_half_second_s": 0.06,
+        "physical_path_after_terminal_received_clock_m": 0.003510750050931382,
+        "final_half_second_max_xy_speed_m_s": 8.984315280992593e-08,
+        "final_half_second_max_wz_rad_s": 2.5488700770388543e-11
+      },
+      "failure": {
+        "elapsed_sim_s": 2.0
+      },
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          3300000000,
+          3400000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 68
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": []
+    }
+  },
+  "selected_runs": {
+    "free": "attempts/20261018T230750Z_free",
+    "avoid_left": "attempts/20261018T230815Z_avoid_left",
+    "avoid_right": "attempts/20261018T230859Z_avoid_right",
+    "scan_loss": "attempts/20261018T230944Z_scan_loss",
+    "odom_loss": "attempts/20261018T230952Z_odom_loss",
+    "short_timeout": "attempts/20261018T231001Z_short_timeout"
+  },
+  "source_sha256": {
+    "attempts/20261018T230750Z_free/clock.jsonl": "cebed91fc324982a742b959a3dc0fb7d7e39a2496320a944d8f76545baa1a18c",
+    "attempts/20261018T230750Z_free/commands.jsonl": "726b0064c582f687930b8f44080bcabc2200d75f35f4426bcaaf974b5cb7d7e7",
+    "attempts/20261018T230750Z_free/controller_summary.json": "979f2dca34fde7aa76d85c521050527df76b438a7dcac1450eb6e5f43784c681",
+    "attempts/20261018T230750Z_free/encoders_native.jsonl": "ce1b2cf8f51e8475f933f0a8e3d5c09ba4801be7d5ee3aa3dc8dff87f770f761",
+    "attempts/20261018T230750Z_free/encoders_ros.jsonl": "7a075a1e49a9c3ec3ef46970ffa672598c273b04916cb8a30506fb64cf546489",
+    "attempts/20261018T230750Z_free/events.jsonl": "c6b6a27dfecb3b3dd07248c524fd27d82e7e0769b11f5d2a94b7f72f605e95f0",
+    "attempts/20261018T230750Z_free/execution.json": "f1701346609717a70e58b1124aacf980493debd0173423abec76784cb1b4d0a5",
+    "attempts/20261018T230750Z_free/geometry.json": "b31d6b8a5963759ab480520979c2111e90e106f57cc7157b27adb622bd10714e",
+    "attempts/20261018T230750Z_free/hybrid_steps.jsonl": "b33f5f686404751d05fee1ce3760178bc5e379cf1e80dea64d428f11fe9c8d12",
+    "attempts/20261018T230750Z_free/odom.jsonl": "30a3bdfd837933a5499290a3cc73d575ce9ef18fe399a37da45b670f86cca7fa",
+    "attempts/20261018T230750Z_free/odom_origin.json": "161fc48ed59278811468146eaaded52f38f0b9e89ee44ae29d890571b5e28e3a",
+    "attempts/20261018T230750Z_free/robot.urdf": "2a19c802af80221733384bc5411b0a0e33ca06567a1ec2529fd06d535c7e3106",
+    "attempts/20261018T230750Z_free/scans.jsonl": "93386ae6ad5d86fed7f16964b056d50c578a3fa3e4525a1b0a0745449df6d45c",
+    "attempts/20261018T230750Z_free/scenario.json": "13402b31081631b8828b87f41ba6648c41bc92056e6bf6785105aec3a73d5797",
+    "attempts/20261018T230750Z_free/scenario.wbt": "d0d36628d8853102e2bea8fff229136dee3c73923c94081ffa832f1a68aa6b1c",
+    "attempts/20261018T230750Z_free/sensor_acquisitions.jsonl": "6e81bdac667ef15250b5fa8f0aef21993d6966fcaca95c702fad4abebca060b2",
+    "attempts/20261018T230750Z_free/sensor_config.json": "be4b9ed81664bdcfe18a380294d46b211cefb99f9138de135ac72a48d6f5b138",
+    "attempts/20261018T230750Z_free/tf.jsonl": "bba965178c6285cb36a10030506c453bb77ac73c76c8a55fb468aa3058af65e4",
+    "attempts/20261018T230750Z_free/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T230750Z_free/truth_native.jsonl": "58501f848e820bea7bcb59170f2e465bdd893edfd71307e0c5264f6d989f6ede",
+    "attempts/20261018T230750Z_free/truth_ros.jsonl": "7d0e5615e32c70d058aeec75c4171e7c7c74bfe4d6f91c0c9af46647026a8588",
+    "attempts/20261018T230750Z_free/scripts/avoid_engine.py": "44fad51800556fdff8450352ef77cb02a4c5df2416b1b4abcda00d588deb488e",
+    "attempts/20261018T230750Z_free/scripts/check_avoid_contract.py": "b77976f339478105403fdf040b8a7002550a2c67d869d5e163a0e30617fc1495",
+    "attempts/20261018T230750Z_free/scripts/hybrid_controller.py": "462f0ce9a3917997c7c38528ee814e2d8c7d8a19ce0f37047ea65f2bf36d367c",
+    "attempts/20261018T230750Z_free/scripts/hybrid_driver.py": "00aaceba65259f06d81c52372421d502b31fc7e15e6201aedb8fb996907fd357",
+    "attempts/20261018T230750Z_free/scripts/pid_core.py": "682ed3830f87ae4a0965e4040a8cb1953d4fd6b2a192e8b08f4f68a7591bec5d",
+    "attempts/20261018T230750Z_free/scripts/prepare_sources.py": "3b855b8bdb6e1495203fba2d48207c0782b90ef321e43612aa4fdf2ab425c662",
+    "attempts/20261018T230750Z_free/scripts/run_hybrid.py": "b728a4642c3c96d197d033d1a7ac2ff7200bd5aef3a8da09321dea196e994cf0",
+    "attempts/20261018T230815Z_avoid_left/clock.jsonl": "d16f4d12d46610b0aa01207c17b5d40ca18047e5d48e9fe890104fc33172e009",
+    "attempts/20261018T230815Z_avoid_left/commands.jsonl": "91a9798aee7fee60fc133bb20d6d33d40a499c31c99bbfb0ee29a0e7a263a769",
+    "attempts/20261018T230815Z_avoid_left/controller_summary.json": "61f7386e48f4083cae849e3e9be013cdb7195bf8528ff3ac3614fe4d3c03d85d",
+    "attempts/20261018T230815Z_avoid_left/encoders_native.jsonl": "aafaf0d0247b21379ce675c8795269f4ca4fde6711514fc42a6461c68f90afa5",
+    "attempts/20261018T230815Z_avoid_left/encoders_ros.jsonl": "80f0837e40d6598b015d803495a49edc22f61f9a2b4cc57ec6b42c31aad6c89e",
+    "attempts/20261018T230815Z_avoid_left/events.jsonl": "670ac9ff30906998c33d0f59b462fbf9d58c5047a8f733241982b4d3c3b4e49f",
+    "attempts/20261018T230815Z_avoid_left/execution.json": "ea121845b448f4370fc7e2b481085389c4c33259619e482c5265d361b8ba4621",
+    "attempts/20261018T230815Z_avoid_left/geometry.json": "3d7e201b468811f5865078e27affc3cad6ed3a68c48ad30d26e3d6e57a5926d0",
+    "attempts/20261018T230815Z_avoid_left/hybrid_steps.jsonl": "aafbcfc44f5ca0acd07bac84af6ce3f42e89f838f9014d4b6e13125a175e474f",
+    "attempts/20261018T230815Z_avoid_left/odom.jsonl": "c977401bcd0b3f8ecd1e41ed1e63704667890ee5060e62ed96ca98364056c7b4",
+    "attempts/20261018T230815Z_avoid_left/odom_origin.json": "26f8b6718729f48364d4a58b14511ca8a4c560aa8040f1f147d4f16b53955c5b",
+    "attempts/20261018T230815Z_avoid_left/robot.urdf": "2a19c802af80221733384bc5411b0a0e33ca06567a1ec2529fd06d535c7e3106",
+    "attempts/20261018T230815Z_avoid_left/scans.jsonl": "cd1b5282085f7798ecb64925cca68477cdad75e5b7bfcb8f8c3ee55fe19bf702",
+    "attempts/20261018T230815Z_avoid_left/scenario.json": "edefbbeb49161b805aa05b3c5651ee0ad876385be4ea373400d36e4f9b8d6917",
+    "attempts/20261018T230815Z_avoid_left/scenario.wbt": "eccd2db4682b63a0b8d3d51bd52363bb884d1b2e2e45bbbff5c48a7a1808c122",
+    "attempts/20261018T230815Z_avoid_left/sensor_acquisitions.jsonl": "69f491ae8771f31789f8f4381c27d05fd8d255df9e59a4a1e41e00392ded8198",
+    "attempts/20261018T230815Z_avoid_left/sensor_config.json": "be4b9ed81664bdcfe18a380294d46b211cefb99f9138de135ac72a48d6f5b138",
+    "attempts/20261018T230815Z_avoid_left/tf.jsonl": "24ce91721800be2665deeedb712d1ac752be4754653d8ca6951818d205b93d3e",
+    "attempts/20261018T230815Z_avoid_left/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T230815Z_avoid_left/truth_native.jsonl": "e9a6bbfb27a0213b654f5eee4feb2f6fbd47692e2fe9daddf018601ac995188e",
+    "attempts/20261018T230815Z_avoid_left/truth_ros.jsonl": "843aa5df338f4d3e3839253e4090e11dfff8f73201e8ab8fc07408ba9c2b38f6",
+    "attempts/20261018T230815Z_avoid_left/scripts/avoid_engine.py": "44fad51800556fdff8450352ef77cb02a4c5df2416b1b4abcda00d588deb488e",
+    "attempts/20261018T230815Z_avoid_left/scripts/check_avoid_contract.py": "b77976f339478105403fdf040b8a7002550a2c67d869d5e163a0e30617fc1495",
+    "attempts/20261018T230815Z_avoid_left/scripts/hybrid_controller.py": "462f0ce9a3917997c7c38528ee814e2d8c7d8a19ce0f37047ea65f2bf36d367c",
+    "attempts/20261018T230815Z_avoid_left/scripts/hybrid_driver.py": "00aaceba65259f06d81c52372421d502b31fc7e15e6201aedb8fb996907fd357",
+    "attempts/20261018T230815Z_avoid_left/scripts/pid_core.py": "682ed3830f87ae4a0965e4040a8cb1953d4fd6b2a192e8b08f4f68a7591bec5d",
+    "attempts/20261018T230815Z_avoid_left/scripts/prepare_sources.py": "3b855b8bdb6e1495203fba2d48207c0782b90ef321e43612aa4fdf2ab425c662",
+    "attempts/20261018T230815Z_avoid_left/scripts/run_hybrid.py": "b728a4642c3c96d197d033d1a7ac2ff7200bd5aef3a8da09321dea196e994cf0",
+    "attempts/20261018T230859Z_avoid_right/clock.jsonl": "23c53670784a44fd8ea89403645b3169ea9017a2e31f4c1fc399d1f9087bad06",
+    "attempts/20261018T230859Z_avoid_right/commands.jsonl": "3008e8aca77e2c3cfb2bed10841c2c16860902767b4fdb17f23b9a384940b4b6",
+    "attempts/20261018T230859Z_avoid_right/controller_summary.json": "2a09f42842ec64ac69c424fc64aad1f22b297f158c17f9bfd9d0d5110a138bf4",
+    "attempts/20261018T230859Z_avoid_right/encoders_native.jsonl": "9bb9c43c4f7e0fa075019521ccaefac36f2ff097de541924b2e1c53e3f24f059",
+    "attempts/20261018T230859Z_avoid_right/encoders_ros.jsonl": "4c342722475241f4aa055351c4558b057e4468b37ce281b76b94fbd553adfa33",
+    "attempts/20261018T230859Z_avoid_right/events.jsonl": "e28311453fef25cb0ccaa421e26874fd91e361ca2516a322500aa105d68f022b",
+    "attempts/20261018T230859Z_avoid_right/execution.json": "305cf097296d02b9b0c05aa3adff4bc2027922ec1a4fb80d0b2e576e189653e1",
+    "attempts/20261018T230859Z_avoid_right/geometry.json": "892fd06ec9ab4ff1093e861961d89b589c095d79efc7f1457752af26daeee3d1",
+    "attempts/20261018T230859Z_avoid_right/hybrid_steps.jsonl": "d1c8c029146cc248d3bd56d0b565b1aee05301a49435b7de5d6d72df9c2dbc5e",
+    "attempts/20261018T230859Z_avoid_right/odom.jsonl": "3da3ca64c3562ec0a4c680c6d5c72525af1ca65b20393c45502575d6fa32bccb",
+    "attempts/20261018T230859Z_avoid_right/odom_origin.json": "f3dc8e8a8f877e370ffe596b797dad95085f4dd336cb4acb890e47ba1cbe22be",
+    "attempts/20261018T230859Z_avoid_right/robot.urdf": "2a19c802af80221733384bc5411b0a0e33ca06567a1ec2529fd06d535c7e3106",
+    "attempts/20261018T230859Z_avoid_right/scans.jsonl": "b1d9383f69170160d8e3dd94f750f62a7d3b8faae76c71dada49a7af0e5f9ca4",
+    "attempts/20261018T230859Z_avoid_right/scenario.json": "61caf9b1f268ccf25db04af5adec75b023f351c3395b229d2c338e5573ea5e23",
+    "attempts/20261018T230859Z_avoid_right/scenario.wbt": "6ecc0813228454dd994f3ff8ee830ad927734e334ac3490a47db6660f778e350",
+    "attempts/20261018T230859Z_avoid_right/sensor_acquisitions.jsonl": "69f491ae8771f31789f8f4381c27d05fd8d255df9e59a4a1e41e00392ded8198",
+    "attempts/20261018T230859Z_avoid_right/sensor_config.json": "be4b9ed81664bdcfe18a380294d46b211cefb99f9138de135ac72a48d6f5b138",
+    "attempts/20261018T230859Z_avoid_right/tf.jsonl": "f5c4855157a383fa20eae57c2e772a5da696b54f62b0a7835e40e6e2f296d21e",
+    "attempts/20261018T230859Z_avoid_right/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T230859Z_avoid_right/truth_native.jsonl": "f08919b7a9f79e55e75715c098708046b2be08957dd5523f99571dd4d6e78a9e",
+    "attempts/20261018T230859Z_avoid_right/truth_ros.jsonl": "7b40ae342d2003e3ab125b4543bf0c7395762e30d54147f7330462aa4cfbfec2",
+    "attempts/20261018T230859Z_avoid_right/scripts/avoid_engine.py": "44fad51800556fdff8450352ef77cb02a4c5df2416b1b4abcda00d588deb488e",
+    "attempts/20261018T230859Z_avoid_right/scripts/check_avoid_contract.py": "b77976f339478105403fdf040b8a7002550a2c67d869d5e163a0e30617fc1495",
+    "attempts/20261018T230859Z_avoid_right/scripts/hybrid_controller.py": "462f0ce9a3917997c7c38528ee814e2d8c7d8a19ce0f37047ea65f2bf36d367c",
+    "attempts/20261018T230859Z_avoid_right/scripts/hybrid_driver.py": "00aaceba65259f06d81c52372421d502b31fc7e15e6201aedb8fb996907fd357",
+    "attempts/20261018T230859Z_avoid_right/scripts/pid_core.py": "682ed3830f87ae4a0965e4040a8cb1953d4fd6b2a192e8b08f4f68a7591bec5d",
+    "attempts/20261018T230859Z_avoid_right/scripts/prepare_sources.py": "3b855b8bdb6e1495203fba2d48207c0782b90ef321e43612aa4fdf2ab425c662",
+    "attempts/20261018T230859Z_avoid_right/scripts/run_hybrid.py": "b728a4642c3c96d197d033d1a7ac2ff7200bd5aef3a8da09321dea196e994cf0",
+    "attempts/20261018T230944Z_scan_loss/clock.jsonl": "c908bbf8bd05b3c7334c08dc4b357fc945e93d946eae33b7c2eab42ed4064dfe",
+    "attempts/20261018T230944Z_scan_loss/commands.jsonl": "94b2001327b3b257acde242f17b606e874fd7f770f55841154acc70630367ed2",
+    "attempts/20261018T230944Z_scan_loss/controller_summary.json": "468f3fb948aef8bef32b32aae0266c6a992b05619d155dd782ca5dbd3ce92820",
+    "attempts/20261018T230944Z_scan_loss/encoders_native.jsonl": "a7996b3d31656063a04d27516cc2375156bb7fafa26147bfd1674765c271a0f8",
+    "attempts/20261018T230944Z_scan_loss/encoders_ros.jsonl": "836421061481902aa932a69b7ab33389828ce7a629ba0dca814707cb96b9cd92",
+    "attempts/20261018T230944Z_scan_loss/events.jsonl": "3b8e9a9888557b1b009f7ce0c00339d5da90130430a1e6f792c78899337849f5",
+    "attempts/20261018T230944Z_scan_loss/execution.json": "81afd812929966de73648d9f8a060d6639e32e3b3553045a3cae13c195961503",
+    "attempts/20261018T230944Z_scan_loss/geometry.json": "b31d6b8a5963759ab480520979c2111e90e106f57cc7157b27adb622bd10714e",
+    "attempts/20261018T230944Z_scan_loss/hybrid_steps.jsonl": "8f17248ce651cdca176bc3b33bab3a4f4273e4fcadd71a3e99f75d2dd8d2b6f5",
+    "attempts/20261018T230944Z_scan_loss/odom.jsonl": "9e20979a5a4a663bc174f5df211edb21ff064066d3b899212ad610d633cd6a73",
+    "attempts/20261018T230944Z_scan_loss/odom_origin.json": "4ad9579fc89fa637a34c45ec093c3a98608d9bb555cebf6c507b1a05ee5e28d9",
+    "attempts/20261018T230944Z_scan_loss/robot.urdf": "2a19c802af80221733384bc5411b0a0e33ca06567a1ec2529fd06d535c7e3106",
+    "attempts/20261018T230944Z_scan_loss/scans.jsonl": "4478f2d485078e2ae86ed198149ef1b2ecf2051134f778cd52e963650de24e19",
+    "attempts/20261018T230944Z_scan_loss/scenario.json": "9b8deef030dfda6046e8df2c9054ac32ad2430807d7066408cefcb93ddc6b742",
+    "attempts/20261018T230944Z_scan_loss/scenario.wbt": "d0d36628d8853102e2bea8fff229136dee3c73923c94081ffa832f1a68aa6b1c",
+    "attempts/20261018T230944Z_scan_loss/sensor_acquisitions.jsonl": "6ac1b8e840bfd54e91a2256e492350acf39899aebc6925cea95156202239e75d",
+    "attempts/20261018T230944Z_scan_loss/sensor_config.json": "be4b9ed81664bdcfe18a380294d46b211cefb99f9138de135ac72a48d6f5b138",
+    "attempts/20261018T230944Z_scan_loss/tf.jsonl": "e0e79f0728748f6a8024d659bb05b33d275a06330453d942d6472e10a769e491",
+    "attempts/20261018T230944Z_scan_loss/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T230944Z_scan_loss/truth_native.jsonl": "97f5d6fcc0daa3ddcc3b471ba12bba118a8a3449e10efb729ae7d056f159850b",
+    "attempts/20261018T230944Z_scan_loss/truth_ros.jsonl": "9f8d9eb90e6845ba61c25c516ec45d22a927f61547b6fcb59d4bde830a12fdf4",
+    "attempts/20261018T230944Z_scan_loss/scripts/avoid_engine.py": "44fad51800556fdff8450352ef77cb02a4c5df2416b1b4abcda00d588deb488e",
+    "attempts/20261018T230944Z_scan_loss/scripts/check_avoid_contract.py": "b77976f339478105403fdf040b8a7002550a2c67d869d5e163a0e30617fc1495",
+    "attempts/20261018T230944Z_scan_loss/scripts/hybrid_controller.py": "462f0ce9a3917997c7c38528ee814e2d8c7d8a19ce0f37047ea65f2bf36d367c",
+    "attempts/20261018T230944Z_scan_loss/scripts/hybrid_driver.py": "00aaceba65259f06d81c52372421d502b31fc7e15e6201aedb8fb996907fd357",
+    "attempts/20261018T230944Z_scan_loss/scripts/pid_core.py": "682ed3830f87ae4a0965e4040a8cb1953d4fd6b2a192e8b08f4f68a7591bec5d",
+    "attempts/20261018T230944Z_scan_loss/scripts/prepare_sources.py": "3b855b8bdb6e1495203fba2d48207c0782b90ef321e43612aa4fdf2ab425c662",
+    "attempts/20261018T230944Z_scan_loss/scripts/run_hybrid.py": "b728a4642c3c96d197d033d1a7ac2ff7200bd5aef3a8da09321dea196e994cf0",
+    "attempts/20261018T230944Z_scan_loss/scripts/summarize_hybrid.py": "75b56c0fa2656a69f7ee85d6db1e14565b05bd6b9a632d04ff315d366896e6c6",
+    "attempts/20261018T230952Z_odom_loss/clock.jsonl": "e47c9c62f554718d33b4c326431e647866d20bcb210213a9b71bf3321a9af411",
+    "attempts/20261018T230952Z_odom_loss/commands.jsonl": "d536b8d8058b4af7959463ae7fb0a137c0db39d20f56cb93cce3598df1b8a72d",
+    "attempts/20261018T230952Z_odom_loss/controller_summary.json": "367f39b13315d3f39b917d36aa11d5380c7722e3f5b07a2a09edd6f2a4dfb8fe",
+    "attempts/20261018T230952Z_odom_loss/encoders_native.jsonl": "8690fc5fe3215dc62554f0bd4c9003c77fa952ef76bc7d9d91ab8867d225a776",
+    "attempts/20261018T230952Z_odom_loss/encoders_ros.jsonl": "be04ced5b03bbb17515439b82dfe9f5273a2f5f2c37f5ceb079a94d9e9ae433c",
+    "attempts/20261018T230952Z_odom_loss/events.jsonl": "723e634a68072ae8cff24f7e8f310d7e3488963f5e6c03b397ba158066fd7e5a",
+    "attempts/20261018T230952Z_odom_loss/execution.json": "4e28e505595f6c03cae7958c6ce7f8b4d7e387c7a7ce81b5f8760375b1e898b3",
+    "attempts/20261018T230952Z_odom_loss/geometry.json": "b31d6b8a5963759ab480520979c2111e90e106f57cc7157b27adb622bd10714e",
+    "attempts/20261018T230952Z_odom_loss/hybrid_steps.jsonl": "e6b93b8cc7154427cfe047ad9f48fd2475937609b1e15e78b7cfd5e63dc9a5d1",
+    "attempts/20261018T230952Z_odom_loss/odom.jsonl": "fad8a09f8965127b7e719196955827e12ab39abf1488d0a46c6d46f6f8555897",
+    "attempts/20261018T230952Z_odom_loss/odom_origin.json": "13cf9bcaddd8199cffdacd4ae341e5d7479f0d841d5464a860b1737d6a81fe5e",
+    "attempts/20261018T230952Z_odom_loss/robot.urdf": "2a19c802af80221733384bc5411b0a0e33ca06567a1ec2529fd06d535c7e3106",
+    "attempts/20261018T230952Z_odom_loss/scans.jsonl": "44073c35dee0f43ec4708c7946f5e336c89977a165f8a1f0a34b8096f4742865",
+    "attempts/20261018T230952Z_odom_loss/scenario.json": "785f9a014750a82ff1778408adbfdf065cf543d10685e2ea21e90f4915e5732d",
+    "attempts/20261018T230952Z_odom_loss/scenario.wbt": "d0d36628d8853102e2bea8fff229136dee3c73923c94081ffa832f1a68aa6b1c",
+    "attempts/20261018T230952Z_odom_loss/sensor_acquisitions.jsonl": "bd2551b871915104b4e292f528a78b3a9e8616172dc8d79f640a350fd3e0261c",
+    "attempts/20261018T230952Z_odom_loss/sensor_config.json": "be4b9ed81664bdcfe18a380294d46b211cefb99f9138de135ac72a48d6f5b138",
+    "attempts/20261018T230952Z_odom_loss/tf.jsonl": "95ffcbae9a019ae90d032a2c762576dfb205a2daeb2306d7b57984df9db728c9",
+    "attempts/20261018T230952Z_odom_loss/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T230952Z_odom_loss/truth_native.jsonl": "05acac4de160a25b3a33e87245857096044c4886ad5e52afb01673608bbe89d3",
+    "attempts/20261018T230952Z_odom_loss/truth_ros.jsonl": "610ce0db5527ed2f25ddcd25a2df226fe7d0f94e44b995c6c140cc004e757336",
+    "attempts/20261018T230952Z_odom_loss/scripts/avoid_engine.py": "44fad51800556fdff8450352ef77cb02a4c5df2416b1b4abcda00d588deb488e",
+    "attempts/20261018T230952Z_odom_loss/scripts/check_avoid_contract.py": "b77976f339478105403fdf040b8a7002550a2c67d869d5e163a0e30617fc1495",
+    "attempts/20261018T230952Z_odom_loss/scripts/hybrid_controller.py": "462f0ce9a3917997c7c38528ee814e2d8c7d8a19ce0f37047ea65f2bf36d367c",
+    "attempts/20261018T230952Z_odom_loss/scripts/hybrid_driver.py": "00aaceba65259f06d81c52372421d502b31fc7e15e6201aedb8fb996907fd357",
+    "attempts/20261018T230952Z_odom_loss/scripts/pid_core.py": "682ed3830f87ae4a0965e4040a8cb1953d4fd6b2a192e8b08f4f68a7591bec5d",
+    "attempts/20261018T230952Z_odom_loss/scripts/prepare_sources.py": "3b855b8bdb6e1495203fba2d48207c0782b90ef321e43612aa4fdf2ab425c662",
+    "attempts/20261018T230952Z_odom_loss/scripts/run_hybrid.py": "b728a4642c3c96d197d033d1a7ac2ff7200bd5aef3a8da09321dea196e994cf0",
+    "attempts/20261018T230952Z_odom_loss/scripts/summarize_hybrid.py": "75b56c0fa2656a69f7ee85d6db1e14565b05bd6b9a632d04ff315d366896e6c6",
+    "attempts/20261018T231001Z_short_timeout/clock.jsonl": "0b73258aac5e86bdbcdfeac723dd468cc993d15975cc395e81a4a11a037dbb57",
+    "attempts/20261018T231001Z_short_timeout/commands.jsonl": "041ea7c46e0cac45f6f394504c3985d6b6ea166437a56ceb96b8ff9a4564ad14",
+    "attempts/20261018T231001Z_short_timeout/controller_summary.json": "2e5daef92cf5afd980d9a45d8272b7b674157aa3d024b43133afd7ca783af6c3",
+    "attempts/20261018T231001Z_short_timeout/encoders_native.jsonl": "998325d9513ec3313c45ffa84c185e9af0567e967ae21330cf54d979bdaca876",
+    "attempts/20261018T231001Z_short_timeout/encoders_ros.jsonl": "1d89a2db383eeccd9855997c2da7aeb3cd02c0441b0c8f0a7b2218013bcff932",
+    "attempts/20261018T231001Z_short_timeout/events.jsonl": "9c9543d0739b1ffcd33e1b295f2580ad497c84e301c739fea585c172f9ea041c",
+    "attempts/20261018T231001Z_short_timeout/execution.json": "d5c22c4fcff53e7b9c4a4aa6b15873ebf0b61113bf97ada57607eb2e73beb1b4",
+    "attempts/20261018T231001Z_short_timeout/geometry.json": "b31d6b8a5963759ab480520979c2111e90e106f57cc7157b27adb622bd10714e",
+    "attempts/20261018T231001Z_short_timeout/hybrid_steps.jsonl": "53e629a593851d1de90dccc2c23a67146f3200f9dc15f2535403bd43a22a8661",
+    "attempts/20261018T231001Z_short_timeout/odom.jsonl": "7767c2f0ec25e5295e05df3243d63f747593d3f21a0d26a7232b1ed0eaca7500",
+    "attempts/20261018T231001Z_short_timeout/odom_origin.json": "8e5b7f8b0e59996a801e8013f1065e7f2f440c6b2b7215f1138a53f58acee51a",
+    "attempts/20261018T231001Z_short_timeout/robot.urdf": "2a19c802af80221733384bc5411b0a0e33ca06567a1ec2529fd06d535c7e3106",
+    "attempts/20261018T231001Z_short_timeout/scans.jsonl": "6246cc53ba3611ea54f23920984d52374e7899829f915a44b43332c502bf9494",
+    "attempts/20261018T231001Z_short_timeout/scenario.json": "daa9d0e6a7b7ea98fd3d88714111b37cdfc5937bb95c5f32312c70f58041a67a",
+    "attempts/20261018T231001Z_short_timeout/scenario.wbt": "d0d36628d8853102e2bea8fff229136dee3c73923c94081ffa832f1a68aa6b1c",
+    "attempts/20261018T231001Z_short_timeout/sensor_acquisitions.jsonl": "dafb90b91e5e187cbafce18f6e688df007fb8a9867fe09af55dad0748c102fe6",
+    "attempts/20261018T231001Z_short_timeout/sensor_config.json": "be4b9ed81664bdcfe18a380294d46b211cefb99f9138de135ac72a48d6f5b138",
+    "attempts/20261018T231001Z_short_timeout/tf.jsonl": "3ae0a1fb7d0ac5e3b2c980ed2e554c6ccd1acc44e4e8d987f19fa894db561348",
+    "attempts/20261018T231001Z_short_timeout/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T231001Z_short_timeout/truth_native.jsonl": "93ba1297d4472fb17f28aade530dd432e66cc24fe64c163c1791c06316c89ef1",
+    "attempts/20261018T231001Z_short_timeout/truth_ros.jsonl": "c349847a3ba69dd156c44798f719500cae06823f33df437d646d86bb363a9b59",
+    "attempts/20261018T231001Z_short_timeout/scripts/avoid_engine.py": "44fad51800556fdff8450352ef77cb02a4c5df2416b1b4abcda00d588deb488e",
+    "attempts/20261018T231001Z_short_timeout/scripts/check_avoid_contract.py": "b77976f339478105403fdf040b8a7002550a2c67d869d5e163a0e30617fc1495",
+    "attempts/20261018T231001Z_short_timeout/scripts/hybrid_controller.py": "462f0ce9a3917997c7c38528ee814e2d8c7d8a19ce0f37047ea65f2bf36d367c",
+    "attempts/20261018T231001Z_short_timeout/scripts/hybrid_driver.py": "00aaceba65259f06d81c52372421d502b31fc7e15e6201aedb8fb996907fd357",
+    "attempts/20261018T231001Z_short_timeout/scripts/pid_core.py": "682ed3830f87ae4a0965e4040a8cb1953d4fd6b2a192e8b08f4f68a7591bec5d",
+    "attempts/20261018T231001Z_short_timeout/scripts/prepare_sources.py": "3b855b8bdb6e1495203fba2d48207c0782b90ef321e43612aa4fdf2ab425c662",
+    "attempts/20261018T231001Z_short_timeout/scripts/run_hybrid.py": "b728a4642c3c96d197d033d1a7ac2ff7200bd5aef3a8da09321dea196e994cf0",
+    "attempts/20261018T231001Z_short_timeout/scripts/summarize_hybrid.py": "75b56c0fa2656a69f7ee85d6db1e14565b05bd6b9a632d04ff315d366896e6c6",
+    "attempts/20261018T230750Z_free/controller.log": "f0934be42b53d8d2350c9f1307bad96ae5986f49dbd6fc583afb1b70e0e0992e",
+    "attempts/20261018T230750Z_free/driver.log": "8b6644cb2813880a7d99b527926f539f70b916e99e3374d71cdfff4bd01f2171",
+    "attempts/20261018T230750Z_free/ros_logs/driver_748_1792364874588.log": "3b40bc30398dd2e0a5cdb1115d72895b080d8be3e53ba47a9f5614965fc770f3",
+    "attempts/20261018T230750Z_free/ros_logs/python3_683_1792364871212.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T230750Z_free/webots.log": "6c3f11ba3b4e369c605177cbff2c7e7887ca1f1edb9c7c476c677f83e4455b9b",
+    "attempts/20261018T230815Z_avoid_left/controller.log": "d4046806d89655c650e062e83dc3f813a89c36266c241fd1a7d7fe1b0c9959b0",
+    "attempts/20261018T230815Z_avoid_left/driver.log": "177ba47526f43960edb2342689fd85684feb7d2a3631b764fcad31332be637d4",
+    "attempts/20261018T230815Z_avoid_left/ros_logs/driver_869_1792364898299.log": "e951ce00f10678794006d8f32b67d5727469fbc13ebaadd277d0416f252cbd1b",
+    "attempts/20261018T230815Z_avoid_left/ros_logs/python3_805_1792364895970.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T230815Z_avoid_left/webots.log": "6c3f11ba3b4e369c605177cbff2c7e7887ca1f1edb9c7c476c677f83e4455b9b",
+    "attempts/20261018T230859Z_avoid_right/controller.log": "032533c5434b46b89d9996f8ae28b7f62a6c0298d7da54e96980e7792ff7e2e9",
+    "attempts/20261018T230859Z_avoid_right/driver.log": "0a849e472f5b143fad5ce3a58f36482af4105e15c263d81e46beb1b951c42b75",
+    "attempts/20261018T230859Z_avoid_right/ros_logs/driver_987_1792364942637.log": "5813044bf1c9f38c1acfd2f94cc09fb377becd3c8bba77efb48633beb1a5bf1e",
+    "attempts/20261018T230859Z_avoid_right/ros_logs/python3_924_1792364940288.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T230859Z_avoid_right/webots.log": "6c3f11ba3b4e369c605177cbff2c7e7887ca1f1edb9c7c476c677f83e4455b9b",
+    "attempts/20261018T230944Z_scan_loss/controller.log": "962b7442948a9eafd41bffa0d29632ada048c51737fd9a6200788fc4de5e787d",
+    "attempts/20261018T230944Z_scan_loss/driver.log": "f30090ef7f73cc82106433d607619ef04c515e94f7eb228949911f560b619df5",
+    "attempts/20261018T230944Z_scan_loss/ros_logs/driver_1105_1792364987006.log": "1194d314121cd491cb2b82463762d7b9bb0c06f3c4e28ba9f55aa65eacec7790",
+    "attempts/20261018T230944Z_scan_loss/ros_logs/python3_1040_1792364984666.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T230944Z_scan_loss/webots.log": "6c3f11ba3b4e369c605177cbff2c7e7887ca1f1edb9c7c476c677f83e4455b9b",
+    "attempts/20261018T230952Z_odom_loss/controller.log": "f1bd90650e163db596cf0cdba13be054e18561250a1a233780316a51ad3e46a5",
+    "attempts/20261018T230952Z_odom_loss/driver.log": "8210ff462ed59b98dfbc85b567019b85b4fa0cb67e23b3df152e5e35c5f65d9e",
+    "attempts/20261018T230952Z_odom_loss/ros_logs/driver_1220_1792364995754.log": "96ab2521cb42077a906aba65b22b8453fe1a497e5b17522a30842e31b83b5289",
+    "attempts/20261018T230952Z_odom_loss/ros_logs/python3_1155_1792364993383.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T230952Z_odom_loss/webots.log": "6c3f11ba3b4e369c605177cbff2c7e7887ca1f1edb9c7c476c677f83e4455b9b",
+    "attempts/20261018T231001Z_short_timeout/controller.log": "078ccbc29723d59463786bff7fb8d76f45c3e989a3fd91d9101c5d1d7226a80b",
+    "attempts/20261018T231001Z_short_timeout/driver.log": "ba17ecf21ce0b9241f98316556f73c91bb07791f4adfe37c571bf477e8412121",
+    "attempts/20261018T231001Z_short_timeout/ros_logs/driver_1336_1792365004672.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T231001Z_short_timeout/ros_logs/python3_1272_1792365002344.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T231001Z_short_timeout/webots.log": "6c3f11ba3b4e369c605177cbff2c7e7887ca1f1edb9c7c476c677f83e4455b9b",
+    "resultados/avoid_left/summary.json": "c9081a770ba5568629c2d2ead99e038d78dd80f7a84a5be9a26c5db7a2da4c2a",
+    "resultados/avoid_left/telemetry.csv": "f41cd111f791b9a8998f739bd3fbc12253ca23880dbc1c9ff9697f20ed9939e5",
+    "resultados/avoid_left/trajectory.csv": "430e1af5cb800dcc6034d9614f14a04ef241fe85cd4725d629097519a12b7f4e",
+    "resultados/avoid_right/summary.json": "4c909cfe977246dc49af1223abe9bb2a57f3b1dc48441643e83d2a45d778b892",
+    "resultados/avoid_right/telemetry.csv": "452f290b49d5b3338f31dfd55bc277486d78e8d647cfc8e1a72c48722f8bf251",
+    "resultados/avoid_right/trajectory.csv": "081e96f9c117093056fe0db3c8913df60ae1630f32fc7d762e4614e607a95e32",
+    "resultados/free/summary.json": "44bdfdeebfc21e847b710fc53a073c4669153a10fba105f33064ddee9c735606",
+    "resultados/free/telemetry.csv": "fd660c9a418d102accb0dc42ed5819780c3c53fccef0253a37bff0acd4168d32",
+    "resultados/free/trajectory.csv": "d92aebd8691fa9803833a1045e25a109d4950c11a7e2ee7c1e724f1b48be1e3c",
+    "resultados/inference_contract_checks.json": "97f9b2b48b92348651ed35284d5e378ca39ba04d9d292e496c3f9509ae2d2076",
+    "resultados/odom_loss/summary.json": "94c9ce302d0b21d94b1f2657bfbef7640d44325201935e5bcb65111e423677a7",
+    "resultados/odom_loss/telemetry.csv": "93a284b14ebe84bd4c051a9653e1ca0ce74a38e7c4e54a0cc30cb445591a3c68",
+    "resultados/odom_loss/trajectory.csv": "08554c39b2fa571dbefe587e5e9017954af1f35576d20853bd721039de988ee4",
+    "resultados/predeclared_protocol.json": "577d4a904f97f380c672d94f10b65ad833be435177f4684489ea9069c506f4ec",
+    "resultados/scan_loss/summary.json": "ec4319538380db5593cbf4c66948ebfc8b583fa44a1dc103d0cfd3a0e39d00aa",
+    "resultados/scan_loss/telemetry.csv": "99ef2c83404b7b70f3e84b7012fb3b89e5d29ede59907d2cf7840a3ba1d0fb10",
+    "resultados/scan_loss/trajectory.csv": "cc34da973d96a54597655ccbd852f9cc2bb60cc3ca8440bf83b16c6ea288db07",
+    "resultados/short_timeout/summary.json": "9f7dd7ad293a535c7cf6e4c0c97a33cc46c250b954e699e2ea5f2ed12c422bb2",
+    "resultados/short_timeout/telemetry.csv": "c33db361250a906428f719fc8bf2a03bcf77505ce4e05ec78a9eaa0ce88bef5b",
+    "resultados/short_timeout/trajectory.csv": "d362c8168e6f9d04c52a8f151db0592eaad3903a07f100eb2fbb8711d76f2df1",
+    "resultados/summary.json": "6cad256b2415ef9e4140dbdbc2660dd2b64b508f5fb84d5595cafa519d05e919",
+    "scripts/summarize_hybrid.py": "eadc930e4cc1877d5361a4a2af9d064ef44c61156be821691298ac3ff08c118e",
+    "scripts/verify_hybrid_artifacts.py": "f3025346d85d6d34b726d6134c05b4fdfaff78efd37f5b16c5219593bc120afc",
+    "resultados/process_cleanup.json": "7f5f3d1291da958d0edabeaf965737468bb94badc97c66e7d45b6f20d8b03bb5",
+    "resultados/trajetorias_hibridas.png": "201cb44207ee7782fc15b7a4d5a4ceceea6a3192a197b34b3f480a080ff7a0ea",
+    "resultados/trajetorias_hibridas.svg": "2d7aa94c494b03e20abe35b58573c7251d8ec203537a013b2a9cc7f4f51ad172",
+    "resultados/percepcao_e_estados.png": "3eba8457454e80662ba933f37bbe80ee44c5d6615a33393edc757dfe66c35678",
+    "resultados/percepcao_e_estados.svg": "6accfd108652f9147d38c4987e8414eb2e0e04d7f18ffecb30611fd90175ba5c",
+    "resultados/paradas_hibridas.png": "0913bc123bb8e86ce86e5c0fc252c45bc82559ad303247bbc479ce1007c252fc",
+    "resultados/paradas_hibridas.svg": "16fe5743a3e32295e256f3334e12124cc4e29ee719f56699dbfb1474ac4b8f6a",
+    "plot_manifest.json": "17bc45b3436fdb245dca813da9c7077015dca23b26b3e387f9754c174c5132c4",
+    "plot_hibrido.py": "2c756054791792bbf4a971f1a640db0b76fe272a6ea0e538a311139b48622f69",
+    "assets/manifest.json": "d07727252d848d049a1e8f3f233328901aaa3d0333c2a46f6a8ca67d2419cfc3",
+    "assets/odometry_parameter_source.json": "8afebe1caf0d505dcb7054f842892e74c4a2cec4c85180a4c86433c092596f1f",
+    "assets/ros2control_source.yml": "a03a1082e4ccd6b6a3bd358c7f228ce5cb467e781f34c780b9b5ee9b44c7a457",
+    "assets/source_derivation.json": "fd48029467ed6d379d177f1c953762f0e8b5feaf01a363ffe67b85f4c91e5206",
+    "assets/webots/projects/appearances/protos/BrushedAluminium.proto": "d2a2cd1c15c69d62ae9add8ff79f413ae5177c12a981dcaeb8002a11cc04d4ad",
+    "assets/webots/projects/appearances/protos/BrushedAluminium.proto.source": "d2a2cd1c15c69d62ae9add8ff79f413ae5177c12a981dcaeb8002a11cc04d4ad",
+    "assets/webots/projects/appearances/protos/MattePaint.proto": "65911291cb96c9dfd9e43cd216fd4622fc077333c980f1a742c55859f4b51000",
+    "assets/webots/projects/appearances/protos/MattePaint.proto.source": "65911291cb96c9dfd9e43cd216fd4622fc077333c980f1a742c55859f4b51000",
+    "assets/webots/projects/appearances/protos/OldSteel.proto": "1e1b15289f8c4171284074f4c48c4ed269b4961a4a09bb4d1b1c1b345c311be8",
+    "assets/webots/projects/appearances/protos/OldSteel.proto.source": "1e1b15289f8c4171284074f4c48c4ed269b4961a4a09bb4d1b1c1b345c311be8",
+    "assets/webots/projects/appearances/protos/Pcb.proto": "31a12b1b730dd258640f49d94215949f0b696ae5b4bb5e516d2f49354acbe765",
+    "assets/webots/projects/appearances/protos/Pcb.proto.source": "31a12b1b730dd258640f49d94215949f0b696ae5b4bb5e516d2f49354acbe765",
+    "assets/webots/projects/appearances/protos/RoughPolymer.proto": "e0046e944d7c4f97fb8f750987225aa026587b5c2313969a7cf09a0612bfd2ae",
+    "assets/webots/projects/appearances/protos/RoughPolymer.proto.source": "e0046e944d7c4f97fb8f750987225aa026587b5c2313969a7cf09a0612bfd2ae",
+    "assets/webots/projects/appearances/protos/ScrewThread.proto": "987e0d56e586f6ddc0b2f618b4698b56f44516238dd0cdeabd4a0347d3bf2505",
+    "assets/webots/projects/appearances/protos/ScrewThread.proto.source": "987e0d56e586f6ddc0b2f618b4698b56f44516238dd0cdeabd4a0347d3bf2505",
+    "assets/webots/projects/appearances/protos/TireRubber.proto": "44d494d487f2099338327349e03b6bb35da00936d6217ce306ab1e94c3e82222",
+    "assets/webots/projects/appearances/protos/TireRubber.proto.source": "44d494d487f2099338327349e03b6bb35da00936d6217ce306ab1e94c3e82222",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg": "02ac2298bf255e55b66e90f329fa3437b4460982bf14277640cbf17307c478f1",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg.source": "02ac2298bf255e55b66e90f329fa3437b4460982bf14277640cbf17307c478f1",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg": "e184e5b17cce514c5afa9efacd020d07f69da6caf20670220b2d46747e8c2e6d",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg.source": "e184e5b17cce514c5afa9efacd020d07f69da6caf20670220b2d46747e8c2e6d",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg": "b5bc119049432c574651c0a90b3431fc7ab9abc5688e34d31a77ae89d53fdb16",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg.source": "b5bc119049432c574651c0a90b3431fc7ab9abc5688e34d31a77ae89d53fdb16",
+    "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_base_color.jpg": "c2364d95b565f27664f09cd06878497e86d8a5a147c43ca1636fbf3a81f2c305",
+    "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_base_color.jpg.source": "c2364d95b565f27664f09cd06878497e86d8a5a147c43ca1636fbf3a81f2c305",
+    "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_roughness.jpg": "0369c04c58d217621de852dad09c5d6e0c0fc2e99797853e28632811eb4cf759",
+    "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_roughness.jpg.source": "0369c04c58d217621de852dad09c5d6e0c0fc2e99797853e28632811eb4cf759",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg": "9d8baefa0bbea8705d05647ef65b26b8f2f1ba07db9d39adc0d0cf8244b4d76a",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg.source": "9d8baefa0bbea8705d05647ef65b26b8f2f1ba07db9d39adc0d0cf8244b4d76a",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg": "de80c5afea7a1f445f0d2bc7f83b3757f9eb616b0f6fcd59675d56882fc653c4",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg.source": "de80c5afea7a1f445f0d2bc7f83b3757f9eb616b0f6fcd59675d56882fc653c4",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_normal.jpg": "7b62dc4ae5bd2fc4c297157c463c2836fd1ea1611e743c680f33c725265ef435",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_normal.jpg.source": "7b62dc4ae5bd2fc4c297157c463c2836fd1ea1611e743c680f33c725265ef435",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg": "8397d0de9496e78ebcd7b218b4816d5d8fa383c9a9f1765d931fc0df5932b0b0",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg.source": "8397d0de9496e78ebcd7b218b4816d5d8fa383c9a9f1765d931fc0df5932b0b0",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_base_color.jpg": "a61d9b9df781c82956c39c4fa917f3fc1193ce8ad5344034835944cdf6ca8ed1",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_base_color.jpg.source": "a61d9b9df781c82956c39c4fa917f3fc1193ce8ad5344034835944cdf6ca8ed1",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_metalness.jpg": "09eee9d2f31cc67a83512056b2d5f0d02176e43483c6267f0cd86a13e770bd0c",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_metalness.jpg.source": "09eee9d2f31cc67a83512056b2d5f0d02176e43483c6267f0cd86a13e770bd0c",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_normal.jpg": "45e9c39b19856a5e9d276cf3b0450f08b03b55def7e2c4189ffcea3ffd2d1102",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_normal.jpg.source": "45e9c39b19856a5e9d276cf3b0450f08b03b55def7e2c4189ffcea3ffd2d1102",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_occlusion.jpg": "4d861dfca6bd7b82a9467a4ef2c18167e1e3c68ba4e16c37095273a93e988c75",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_occlusion.jpg.source": "4d861dfca6bd7b82a9467a4ef2c18167e1e3c68ba4e16c37095273a93e988c75",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_roughness.jpg": "a39885ae7e9fc085e622cf999f21665f3bd160e62ad52270ba9a6d9b819bd131",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_roughness.jpg.source": "a39885ae7e9fc085e622cf999f21665f3bd160e62ad52270ba9a6d9b819bd131",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_normal.jpg": "358eabe39b7b9b0c8095ba7a2439ca392ed9a03f86223902039c39d39fd2da35",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_normal.jpg.source": "358eabe39b7b9b0c8095ba7a2439ca392ed9a03f86223902039c39d39fd2da35",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_occlusion.jpg": "34c312d7a4a97805f527991d2267fd1f56e740c822955495a4798f88e19b2acd",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_occlusion.jpg.source": "34c312d7a4a97805f527991d2267fd1f56e740c822955495a4798f88e19b2acd",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_roughness.jpg": "22d41d0b5b5c7459b5fea7bebe8217b468d87a0927ca97207e7c863c96c2e065",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_roughness.jpg.source": "22d41d0b5b5c7459b5fea7bebe8217b468d87a0927ca97207e7c863c96c2e065",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_base_color.jpg": "a86765be53058e2364acf3196998865e702a0cdd059a2c478947ee28b374b4d4",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_base_color.jpg.source": "a86765be53058e2364acf3196998865e702a0cdd059a2c478947ee28b374b4d4",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_normal.jpg": "d91fcfd1e2fa6f77784c72464b49e96d9b477e775861b5b694c4b2a2c4cf73af",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_normal.jpg.source": "d91fcfd1e2fa6f77784c72464b49e96d9b477e775861b5b694c4b2a2c4cf73af",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_occlusion.jpg": "31d63b395bf4117e0e9b3e3233ccfb324f91f5e16b9f8a88fabbb022d2f80ef7",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_occlusion.jpg.source": "31d63b395bf4117e0e9b3e3233ccfb324f91f5e16b9f8a88fabbb022d2f80ef7",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_roughness.jpg": "49865d4f1669335705a8ed2042bb6b46a3465d7af8ae9af8004b3e342dca4c21",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_roughness.jpg.source": "49865d4f1669335705a8ed2042bb6b46a3465d7af8ae9af8004b3e342dca4c21",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_base_color.jpg": "49f65cb0cdc79aab41f9664ae2b1c7f3eda100fd312da42b89e0a7fa1caa12ec",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_base_color.jpg.source": "49f65cb0cdc79aab41f9664ae2b1c7f3eda100fd312da42b89e0a7fa1caa12ec",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_normal.jpg": "d4774f6112411cbeff354c71c8789157e1cee8313c02094a59ed0bd6d4343f7a",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_normal.jpg.source": "d4774f6112411cbeff354c71c8789157e1cee8313c02094a59ed0bd6d4343f7a",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_occlusion.jpg": "239b5c3d16860a14d8569c12a3005c5c97c2135b08a121df9adc5b6c45800865",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_occlusion.jpg.source": "239b5c3d16860a14d8569c12a3005c5c97c2135b08a121df9adc5b6c45800865",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_roughness.jpg": "efcbbbe0ce039d0ad618efc53a677a1d193fb9c717751b8170bf83040a0b65d3",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_roughness.jpg.source": "efcbbbe0ce039d0ad618efc53a677a1d193fb9c717751b8170bf83040a0b65d3",
+    "assets/webots/projects/devices/robotis/protos/RobotisLds01.proto": "8b4691004c5c49250d432e5c74ff69cf8e04bf9aca83df7f9f236d0ab04ca4d0",
+    "assets/webots/projects/devices/robotis/protos/RobotisLds01.proto.source": "91460a45bdd2e09f46346e7683db38811c82824bb34f70abdbfb0ec104c38e40",
+    "assets/webots/projects/devices/robotis/protos/meshes/base.obj": "86a03d78a2090915452dede05057d559f2b789a46217ecc23a8ba9854315c59d",
+    "assets/webots/projects/devices/robotis/protos/meshes/base.obj.source": "86a03d78a2090915452dede05057d559f2b789a46217ecc23a8ba9854315c59d",
+    "assets/webots/projects/devices/robotis/protos/meshes/belt.obj": "555825d710c30ba653df4e5aca102d0cc029c3651f9d17392ba8ca7ac786c5e9",
+    "assets/webots/projects/devices/robotis/protos/meshes/belt.obj.source": "555825d710c30ba653df4e5aca102d0cc029c3651f9d17392ba8ca7ac786c5e9",
+    "assets/webots/projects/devices/robotis/protos/meshes/turret.obj": "781ed43955e342b027c4b9159b7e1f194d180f40f04ab8754c2c6987a67de64a",
+    "assets/webots/projects/devices/robotis/protos/meshes/turret.obj.source": "781ed43955e342b027c4b9159b7e1f194d180f40f04ab8754c2c6987a67de64a",
+    "assets/webots/projects/devices/robotis/protos/meshes/wheel.obj": "025e3824da681ea29103f09d1c7094978e0c26edc63874f320f29f4d0932b817",
+    "assets/webots/projects/devices/robotis/protos/meshes/wheel.obj.source": "025e3824da681ea29103f09d1c7094978e0c26edc63874f320f29f4d0932b817",
+    "assets/webots/projects/objects/factory/tools/protos/CapScrew.proto": "ac5ac0ccb4ebe3a7ae7f865a7c89421a1399cab5d1f79279136638399f692815",
+    "assets/webots/projects/objects/factory/tools/protos/CapScrew.proto.source": "b397a19b82be55fb2cb375b9be2e4d22c1131e5f344305996e2fde2fa6438193",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto": "89e959fd20a4587c2228831d902d19490b55a62920786b7762a8b3ed31d16af7",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto.source": "21526dc97968a2fdba6f9999b9d84b82534713b2f5f271605de01bde2b55ef85",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/bars.obj": "081b0edb5380f89933c5be166e8c6f0897fea3b3d0185ca84c92975575e9b770",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/bars.obj.source": "081b0edb5380f89933c5be166e8c6f0897fea3b3d0185ca84c92975575e9b770",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/battery.obj": "0f6bf2d0a52aa985b8ebb608a4ed42a91206b19755ef92450a242a72d05e9929",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/battery.obj.source": "0f6bf2d0a52aa985b8ebb608a4ed42a91206b19755ef92450a242a72d05e9929",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/body_floor.obj": "d989200a3bececd8260f9f928608ead6081c78183a69bc26680ec72e0e7a6ec6",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/body_floor.obj.source": "d989200a3bececd8260f9f928608ead6081c78183a69bc26680ec72e0e7a6ec6",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/cards.obj": "23afaca4fa2580d3851e56df70f2e1037dfd83c8dc58463adfabb0fe28ce9216",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/cards.obj.source": "23afaca4fa2580d3851e56df70f2e1037dfd83c8dc58463adfabb0fe28ce9216",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/holders.obj": "7d03bad67db3b7e6cd23c793baad0eb78fac9276744921b6643f66d554b689c4",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/holders.obj.source": "7d03bad67db3b7e6cd23c793baad0eb78fac9276744921b6643f66d554b689c4",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/inner_wheel.obj": "dea5ca4e522fa7bbd31a12b578612fdcaf4f71ed49867e7413e04d13831ad71e",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/inner_wheel.obj.source": "dea5ca4e522fa7bbd31a12b578612fdcaf4f71ed49867e7413e04d13831ad71e",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/motors.obj": "c4aec129c8d8e3d7e425c829d2574d009cd7413b043718d409ffa818659aa058",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/motors.obj.source": "c4aec129c8d8e3d7e425c829d2574d009cd7413b043718d409ffa818659aa058",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/screws.obj": "1ed40c596b1fb01b9362b855b18a06d156009b99f8c7ff9c16bd68bec8ac8313",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/screws.obj.source": "1ed40c596b1fb01b9362b855b18a06d156009b99f8c7ff9c16bd68bec8ac8313",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/tire.obj": "31dcdf234359ebf57254e16f1147dcb2a177a57c954cc2d79116278fc15a2431",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/tire.obj.source": "31dcdf234359ebf57254e16f1147dcb2a177a57c954cc2d79116278fc15a2431",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_shape.obj": "370f6af06ce775db05329435aab7ee1340dd7d43d05c9988876e8416d98db4a6",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_shape.obj.source": "370f6af06ce775db05329435aab7ee1340dd7d43d05c9988876e8416d98db4a6",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_support.obj": "4e04b9a17a2024895dac2b72cd6e86fcda0da7bb235eedd495499ee1fd537e02",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_support.obj.source": "4e04b9a17a2024895dac2b72cd6e86fcda0da7bb235eedd495499ee1fd537e02",
+    "fontes/GEOMETRIA_BURGER_REFERENCIA.json": "e4d122b9cc0c3326508e2e8a5b38dd9fef7d74e59fbebe464c3c2c84f951438c",
+    "fontes/SRI5-pagina-007.png": "4cca463edeabc40c19c842787749bcd44157945eac7002a78f02cefdbfaa45fa",
+    "fontes/SRI5-pagina-007.txt": "32e8160b1459e2cda7477f494eb6e6df15a2ab78478ef9509508e40e2d8bcc5e",
+    "fontes/SRI5-pagina-012.png": "114a9574dbe7bcc2ae04469b52c084431248ad68c92a21eaaa4ee9fff346834f",
+    "fontes/SRI5-pagina-012.txt": "369556e2705301a93dfcb64553a0bdac5f2b523f965300c851412e747b196443",
+    "fontes/SRI5-pagina-014.png": "257c2863fd4fdc96c88a8304bbde7dbf3963b8671f611e30c4920d7913ebc812",
+    "fontes/SRI5-pagina-014.txt": "38671a5a6ddab7adcac24c8fe89f420209395cb3ab7f198f9700d7ce213f139c",
+    "fontes/SRI5-pagina-016.png": "94c26bd0941f4b29393fefb63063aa26e8988ac353013bfa4241e420de2383d8",
+    "fontes/SRI5-pagina-016.txt": "2d85057b1ae4099e21f1afaad5b775097b88b819b1cb8d1b95a0d6d8d7f9097d",
+    "fontes/SRI5-pagina-017.png": "870718b23fd1e8d13c2181cf5ebcd4af2b329003f94b0f368b5c5745dce233d2",
+    "fontes/SRI5-pagina-017.txt": "e2ddb6b4011c7693e0ea532ecba7bd342a6c43ecc4f0671d4684f542783e60d1",
+    "fontes/SRI5-pagina-019.png": "73c48bd6599f104554c661d570754a3ddae174984f7400f82f82f93e2550494c",
+    "fontes/SRI5-pagina-019.txt": "d9a9cfb9db7896339c4bc8487d02e89d65372a8465c0164dc207418600dd59d7",
+    "resultados/selected_runs.json": "0bdb864b1ba302b1546312517ecf5aabe648850b1dac77e5146c332f0ba5b309",
+    "resultados/provenance_checks.json": "fed55ec161ca79a5a4e0ccb17391acc960519bc8c180226fad60fe40e0c1cd06",
+    "audit_hibrido.py": "630a1e5760d61764c6dbc0ab9330207a97d1718717753eca0dc81dd878d1ce5a",
+    "METODO_E_CRITERIOS.md": "9c2891948f6d10a2d77c8af6ea72dc488ee8e4994dad43a2278aeaefe2b8bf80",
+    "README_EXECUCAO.md": "1ef0fa0f9994e90c5b3826b4472ff23fca98a15ca8a462d8410de390fe20b6b0",
+    "ACHADOS_DA_EXECUCAO.md": "8c5e1c3abfe59d2c54adb07f320067b9ae63842ae89cbcbae4ded29f527c436f"
+  },
+  "tolerance_same_data": 1e-09,
+  "rule_activation_counts": {
+    "linear": {
+      "0": 421,
+      "2": 1892,
+      "3": 1281,
+      "1": 468
+    },
+    "angular": {
+      "0": 421,
+      "2": 1892,
+      "3": 1281,
+      "1": 468
+    }
+  },
+  "centroid_quadrature_error_vs_exact": {
+    "linear": {
+      "count": 1892,
+      "min": 4.2279609743789415e-09,
+      "max": 6.690331448747089e-06,
+      "mean": 1.840577861849737e-06,
+      "median": 1.532378685109581e-06,
+      "p95": 4.7898002908733175e-06
+    },
+    "angular": {
+      "count": 1892,
+      "min": 7.551675878494841e-21,
+      "max": 8.157356977966934e-05,
+      "mean": 1.2865996510218377e-05,
+      "median": 8.336808612868785e-06,
+      "p95": 4.8539768064348454e-05
+    }
+  },
+  "method": "Independent stdlib midpoint/sinc odometry; raw scan sectors/corridor; PID state recurrence; node-weight Mamdani quadrature and analytic centroid; physical geometry/contacts/stopping. No executor imports or simulation.",
+  "limitations": [
+    "Six deterministic cases; not universal stability, collision guarantee or global path planning.",
+    "Reactive scan snapshot is not motion-compensated to current odometry.",
+    "Noise zero, no localization correction or SLAM; encoder truth differences retained.",
+    "Clock received at terminal is not exact physical event time.",
+    "Sensor loss is controller-side rejection with raw publisher preserved.",
+    "No final orientation requirement."
+  ],
+  "PID_maximum_absolute_terms": {
+    "linear": {
+      "p": 2.4000000000000004,
+      "i": 0.006327074844504951,
+      "d": 0.012053872980278369
+    },
+    "angular": {
+      "p": 2.2569073669797097,
+      "i": 0.011175848223155854,
+      "d": 0.10876523678570514
+    }
+  }
+}

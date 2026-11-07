@@ -1,0 +1,757 @@
+{
+  "created_at_utc": "2026-11-07T22:49:43.437814+00:00",
+  "method": "Independent stdlib recalc; controller and driver never imported.",
+  "selection_rule": "Exact selection in resultados/selected_runs.json; earlier failed attempts preserved below.",
+  "selection_sha256": "e730b71594b2f31d2028ed667fc1391354e5a78a291a6b42f61a1581bcc95f6b",
+  "executor_summary_comparison": [
+    {
+      "scenario": "free",
+      "independent_metrics_agree": true,
+      "summary_source_hashes_current": true
+    },
+    {
+      "scenario": "front_exit_left",
+      "independent_metrics_agree": true,
+      "summary_source_hashes_current": true
+    },
+    {
+      "scenario": "front_exit_right",
+      "independent_metrics_agree": true,
+      "summary_source_hashes_current": true
+    },
+    {
+      "scenario": "scan_loss",
+      "independent_metrics_agree": true,
+      "summary_source_hashes_current": true
+    },
+    {
+      "scenario": "no_initial_scan",
+      "independent_metrics_agree": true,
+      "summary_source_hashes_current": true
+    }
+  ],
+  "diagnostic_stop_thresholds": {
+    "max_xy_speed_m_s": 0.005,
+    "max_abs_yaw_speed_rad_s": 0.005,
+    "max_drift_m": 0.001,
+    "window_sim_s": 0.5,
+    "origin": "Audit diagnostic criteria, not professor or manufacturer thresholds."
+  },
+  "all_five_latest_passed": true,
+  "latest_scenarios": {
+    "free": {
+      "folder": "attempts\\20261018T180323Z\\free",
+      "passed": true,
+      "failed_checks": []
+    },
+    "front_exit_left": {
+      "folder": "attempts\\20261018T180459Z\\front_exit_left",
+      "passed": true,
+      "failed_checks": []
+    },
+    "front_exit_right": {
+      "folder": "attempts\\20261018T180459Z\\front_exit_right",
+      "passed": true,
+      "failed_checks": []
+    },
+    "scan_loss": {
+      "folder": "attempts\\20261018T180722Z\\scan_loss",
+      "passed": true,
+      "failed_checks": []
+    },
+    "no_initial_scan": {
+      "folder": "attempts\\20261018T180722Z\\no_initial_scan",
+      "passed": true,
+      "failed_checks": []
+    }
+  },
+  "attempts": [
+    {
+      "folder": "attempts\\20261018T180323Z\\free",
+      "scenario": "free",
+      "passed": true,
+      "checks": {
+        "execution_exit_zero": true,
+        "obstacle_config_matches_executed_world": true,
+        "wheel_commands_match_model_dimensions": true,
+        "truth_timestamps_strictly_increasing": true,
+        "reported_scan_frame_and_negative_increment": true,
+        "scan_sectors_recomputed": true,
+        "reception_ages_recomputed": true,
+        "commands_follow_declared_modes": true,
+        "turn_entry_direction_follows_scan": true,
+        "footprint_bound_covers_observed_tilt": true,
+        "no_geometric_obstacle_contacts_recorded": true,
+        "positive_sampled_circle_clearance": true,
+        "final_observed_stop": true,
+        "free_forward_without_turn": true
+      },
+      "source_hashes": {
+        "ground_truth.jsonl": "79466db0e5fdb6d06b6abe2766ba40f319ae0c7de0109d7b29b142d712c4989e",
+        "scans.jsonl": "a27cfb38cb0bd4c6326216bec1b7f16a93262826f38e8ebbd6bd462c08f178e0",
+        "commands.jsonl": "aefcd396f79092b09c60c638e0a9303ee793eecbcd7f808717404040ad37e443",
+        "events.json": "9a3409b868f20f5a34e6f3dc9610ae2a184faa8121d9b18fcb8a90c45baeb2d0",
+        "config.json": "a44a3c0a7012657dd58c374bbe028f8266c2bf142820bee61f8b8ac980c265fa",
+        "scenario.wbt": "39a74d3167fc6afe1d372fc186cd73c26fc3de700f8bdfd2e207465705213649",
+        "controller_summary.json": "adf47fab4a1c888c33d4f021bb7c39c113d0e9ceb311785281c62b0f267fbbf8",
+        "execution.json": "f65cb9b9202df8b78f7db60f34e642af0125111fd9b8140baf91bc44c4e46df4",
+        "reactive_controller.py": "d93c3ff4fe693d6dc6e46e6c7e85dedadc38cb76ae3b3c2dfc444182a5307c7b",
+        "wheel_driver.py": "50e826c3d920a3cf262a0a78962777317017b85728f630626e12ba020c8c5c08"
+      },
+      "truth_samples": 450,
+      "scan_messages": 81,
+      "accepted_scan_messages": 81,
+      "commands": 253,
+      "path_length_m": 1.1039359734453655,
+      "net_displacement_m": 1.103934806537866,
+      "x_max_m": 1.103932883749034,
+      "min_circle_clearance_m": null,
+      "max_sample_interval_s": 0.02000000000000135,
+      "max_tilt_deg": 0.3994681900384948,
+      "tilt_adjusted_conservative_radius_bound_m": 0.11567011552469621,
+      "raw_contact_points_observed": 2250,
+      "max_contacts_per_sample": 5,
+      "max_contact_height_m": 0.0,
+      "geometric_obstacle_contact_count": 0,
+      "geometric_obstacle_contacts_first10": [],
+      "final_half_second_max_xy_speed_m_s": 6.626220605516678e-06,
+      "final_half_second_drift_m": 5.210647769586481e-09,
+      "final_half_second_max_abs_yaw_speed_rad_s": 8.450832891079772e-10,
+      "first_scan_sectors": {
+        "front": 3.5,
+        "left": 3.5,
+        "right": 3.5
+      },
+      "first_scan_ideal_sectors": null,
+      "observed_forward_speed_median_m_s": 0.15000000001538216,
+      "observed_forward_speed_min_max_m_s": [
+        1.449355121641742e-06,
+        0.15053007130426377
+      ],
+      "observed_turn_speed_median_rad_s": null,
+      "command_state_counts": {
+        "WAIT_SCAN": 70,
+        "WARMUP": 10,
+        "ADVANCE": 152,
+        "FINISHED": 21
+      },
+      "turn_entries": [],
+      "loss_test": {},
+      "errors": {
+        "sector": [],
+        "scan_age": [],
+        "command_state": []
+      },
+      "clock_domains": {
+        "laser_header_first": {
+          "sec": 1792346607,
+          "nanosec": 323917999
+        },
+        "ground_truth_first_sim_s": 0.08,
+        "control_and_reception": "monotonic wall elapsed; never subtract LaserScan header epoch from simulator time"
+      }
+    },
+    {
+      "folder": "attempts\\20261018T180459Z\\front_exit_left",
+      "scenario": "front_exit_left",
+      "passed": true,
+      "checks": {
+        "execution_exit_zero": true,
+        "obstacle_config_matches_executed_world": true,
+        "wheel_commands_match_model_dimensions": true,
+        "truth_timestamps_strictly_increasing": true,
+        "reported_scan_frame_and_negative_increment": true,
+        "scan_sectors_recomputed": true,
+        "reception_ages_recomputed": true,
+        "commands_follow_declared_modes": true,
+        "turn_entry_direction_follows_scan": true,
+        "footprint_bound_covers_observed_tilt": true,
+        "no_geometric_obstacle_contacts_recorded": true,
+        "positive_sampled_circle_clearance": true,
+        "final_observed_stop": true,
+        "expected_turn_observed": true,
+        "passed_front_obstacle_with_footprint": true,
+        "advance_resumed_after_turn": true,
+        "initial_scan_orientation_matches_known_geometry": true,
+        "observed_rotation_matches_turn_command": true
+      },
+      "source_hashes": {
+        "ground_truth.jsonl": "0fabfb2e2a1e15cb0500f2435139b4b870188a9cc327430a3c4b008a4a475d67",
+        "scans.jsonl": "b6b618f7f710dbd575ce05838170b83dacadce9ff07324ccb2c116d7f75f2cfc",
+        "commands.jsonl": "1b7e420e4f3bf37a5157d4be8c883dd18ef36307efb24d435966cf243117a180",
+        "events.json": "e3199117043779448f6d37837355f2a05e2d6c8d78a88f43954140c92caebaa2",
+        "config.json": "c564a778d647983994dec13b85269c281242c37cb091bef88a6f5866cea92073",
+        "scenario.wbt": "523648f695a47196045db9c667d342b713f4a87636f91acb11b271e48ce7ca2d",
+        "controller_summary.json": "cf332903e1e01c71557a0ca27fe1a39fe654aa0945dcff15774bfe1766e2bce0",
+        "execution.json": "16cfe7d5c6b27348937beef39c9012140f5438522fefb42a548648f77eac4956",
+        "reactive_controller.py": "d93c3ff4fe693d6dc6e46e6c7e85dedadc38cb76ae3b3c2dfc444182a5307c7b",
+        "wheel_driver.py": "50e826c3d920a3cf262a0a78962777317017b85728f630626e12ba020c8c5c08"
+      },
+      "truth_samples": 1302,
+      "scan_messages": 231,
+      "accepted_scan_messages": 231,
+      "commands": 604,
+      "path_length_m": 3.3961605339621257,
+      "net_displacement_m": 3.1713362971885855,
+      "x_max_m": 2.0604045365481034,
+      "min_circle_clearance_m": 0.18522149478677546,
+      "max_sample_interval_s": 0.020000000000003126,
+      "max_tilt_deg": 0.8886506826850685,
+      "tilt_adjusted_conservative_radius_bound_m": 0.11746294428226295,
+      "raw_contact_points_observed": 6510,
+      "max_contacts_per_sample": 5,
+      "max_contact_height_m": 0.0,
+      "geometric_obstacle_contact_count": 0,
+      "geometric_obstacle_contacts_first10": [],
+      "final_half_second_max_xy_speed_m_s": 8.947578159031346e-06,
+      "final_half_second_drift_m": 2.3712615169819386e-09,
+      "final_half_second_max_abs_yaw_speed_rad_s": 2.4918580700141895e-09,
+      "first_scan_sectors": {
+        "front": 0.9647997617721558,
+        "left": 3.5,
+        "right": 0.4012398421764374
+      },
+      "first_scan_ideal_sectors": {
+        "front": 0.9620555400029434,
+        "left": 3.5,
+        "right": 0.4016945804000391
+      },
+      "observed_forward_speed_median_m_s": 0.15000000001434716,
+      "observed_forward_speed_min_max_m_s": [
+        -0.00022169672498652086,
+        0.150625113791112
+      ],
+      "observed_turn_speed_median_rad_s": 0.5848630833738004,
+      "command_state_counts": {
+        "WAIT_SCAN": 70,
+        "WARMUP": 10,
+        "ADVANCE": 466,
+        "TURN_LEFT": 36,
+        "FINISHED": 22
+      },
+      "turn_entries": [
+        {
+          "event": "state_change",
+          "from": "ADVANCE",
+          "to": "TURN_LEFT",
+          "t_sim": 4.3,
+          "wall_elapsed": 7.817390157999999,
+          "sectors": {
+            "front": 0.5851008892059326,
+            "left": 3.5,
+            "right": 0.39997705817222595
+          },
+          "scan_age": 0.0010464519999988653
+        }
+      ],
+      "loss_test": {},
+      "errors": {
+        "sector": [],
+        "scan_age": [],
+        "command_state": []
+      },
+      "clock_domains": {
+        "laser_header_first": {
+          "sec": 1792346703,
+          "nanosec": 383756281
+        },
+        "ground_truth_first_sim_s": 0.02,
+        "control_and_reception": "monotonic wall elapsed; never subtract LaserScan header epoch from simulator time"
+      }
+    },
+    {
+      "folder": "attempts\\20261018T180459Z\\front_exit_right",
+      "scenario": "front_exit_right",
+      "passed": true,
+      "checks": {
+        "execution_exit_zero": true,
+        "obstacle_config_matches_executed_world": true,
+        "wheel_commands_match_model_dimensions": true,
+        "truth_timestamps_strictly_increasing": true,
+        "reported_scan_frame_and_negative_increment": true,
+        "scan_sectors_recomputed": true,
+        "reception_ages_recomputed": true,
+        "commands_follow_declared_modes": true,
+        "turn_entry_direction_follows_scan": true,
+        "footprint_bound_covers_observed_tilt": true,
+        "no_geometric_obstacle_contacts_recorded": true,
+        "positive_sampled_circle_clearance": true,
+        "final_observed_stop": true,
+        "expected_turn_observed": true,
+        "passed_front_obstacle_with_footprint": true,
+        "advance_resumed_after_turn": true,
+        "initial_scan_orientation_matches_known_geometry": true,
+        "observed_rotation_matches_turn_command": true
+      },
+      "source_hashes": {
+        "ground_truth.jsonl": "cedfcba193bd86e3782dc0a9476c5737464f715240fcfbebe0466c08643ab6ed",
+        "scans.jsonl": "4a9a9acbea3691f8896ff6b24fab70840f697138456066980f36e36461064e3d",
+        "commands.jsonl": "708610882bafad55f0bbad7f9097c327fdc83419f2d9acddffb4e78be2dbe53b",
+        "events.json": "31625d049fc9dba299df6f941a5d62b246fa4e7f83ece731aa5dcab85270420c",
+        "config.json": "bfb5ffc3d9f02dbb965da6179e1b89953fc0c8f468777ee0f053cbc2f845c4a6",
+        "scenario.wbt": "27d9ec4548da79708a7d0c75955db047e3ccab124d1ac6a9a05031968c17f401",
+        "controller_summary.json": "658373e6b4ac98e693e47b02d517f1f7442c0adec8c2680450826784320e16ac",
+        "execution.json": "655f217c0917cd3fe877e1f0eecb2602f07d4631bfdc809549a27d25835619d8",
+        "reactive_controller.py": "d93c3ff4fe693d6dc6e46e6c7e85dedadc38cb76ae3b3c2dfc444182a5307c7b",
+        "wheel_driver.py": "50e826c3d920a3cf262a0a78962777317017b85728f630626e12ba020c8c5c08"
+      },
+      "truth_samples": 1301,
+      "scan_messages": 232,
+      "accepted_scan_messages": 232,
+      "commands": 598,
+      "path_length_m": 3.3991563009824253,
+      "net_displacement_m": 3.1725234115345797,
+      "x_max_m": 2.0291111978982723,
+      "min_circle_clearance_m": 0.1993489467432637,
+      "max_sample_interval_s": 0.020000000000003126,
+      "max_tilt_deg": 0.3519617197831106,
+      "tilt_adjusted_conservative_radius_bound_m": 0.11549599896567392,
+      "raw_contact_points_observed": 6505,
+      "max_contacts_per_sample": 5,
+      "max_contact_height_m": 0.0,
+      "geometric_obstacle_contact_count": 0,
+      "geometric_obstacle_contacts_first10": [],
+      "final_half_second_max_xy_speed_m_s": 1.3979707039349722e-05,
+      "final_half_second_drift_m": 3.7626268731901215e-09,
+      "final_half_second_max_abs_yaw_speed_rad_s": 4.992431602056538e-09,
+      "first_scan_sectors": {
+        "front": 0.9794923067092896,
+        "left": 0.40123406052589417,
+        "right": 3.5
+      },
+      "first_scan_ideal_sectors": {
+        "front": 0.9620552185843498,
+        "left": 0.4016945747465682,
+        "right": 3.5
+      },
+      "observed_forward_speed_median_m_s": 0.1500000000141615,
+      "observed_forward_speed_min_max_m_s": [
+        -2.791697764261032e-05,
+        0.15062242104765472
+      ],
+      "observed_turn_speed_median_rad_s": -0.5848580585108434,
+      "command_state_counts": {
+        "WAIT_SCAN": 62,
+        "WARMUP": 11,
+        "ADVANCE": 468,
+        "TURN_RIGHT": 36,
+        "FINISHED": 21
+      },
+      "turn_entries": [
+        {
+          "event": "state_change",
+          "from": "ADVANCE",
+          "to": "TURN_RIGHT",
+          "t_sim": 4.32,
+          "wall_elapsed": 7.458495368999998,
+          "sectors": {
+            "front": 0.5941013097763062,
+            "left": 0.4000522196292877,
+            "right": 3.5
+          },
+          "scan_age": 0.019473198000000025
+        }
+      ],
+      "loss_test": {},
+      "errors": {
+        "sector": [],
+        "scan_age": [],
+        "command_state": []
+      },
+      "clock_domains": {
+        "laser_header_first": {
+          "sec": 1792346734,
+          "nanosec": 446210637
+        },
+        "ground_truth_first_sim_s": 0.1,
+        "control_and_reception": "monotonic wall elapsed; never subtract LaserScan header epoch from simulator time"
+      }
+    },
+    {
+      "folder": "attempts\\20261018T180459Z\\no_initial_scan",
+      "scenario": "no_initial_scan",
+      "passed": true,
+      "checks": {
+        "execution_exit_zero": true,
+        "obstacle_config_matches_executed_world": true,
+        "wheel_commands_match_model_dimensions": true,
+        "truth_timestamps_strictly_increasing": true,
+        "reported_scan_frame_and_negative_increment": true,
+        "scan_sectors_recomputed": true,
+        "reception_ages_recomputed": true,
+        "commands_follow_declared_modes": true,
+        "turn_entry_direction_follows_scan": true,
+        "footprint_bound_covers_observed_tilt": true,
+        "no_geometric_obstacle_contacts_recorded": true,
+        "positive_sampled_circle_clearance": true,
+        "final_observed_stop": true,
+        "never_moved_without_initial_scan": true
+      },
+      "source_hashes": {
+        "ground_truth.jsonl": "8202b4b8e3c93c3396f268980db81646765c7b2d43cdf45ce4aa103ffe849645",
+        "scans.jsonl": "2c8cd2b9f879faf292b62afd46045fecf69bc133cf273b88aa60115eb730b474",
+        "commands.jsonl": "b451692c319dd4a6a13862e99a957967fa37bb539fd25ef9e4d45a73e795b629",
+        "events.json": "da7c35dc69444e79d2575267e13147628889170d2fdf3ef33ceea563d3cd8b6f",
+        "config.json": "1a3d3ef279886cf8a4cd2d1307e78c7434038523f0c7d947b4c014915092a92a",
+        "scenario.wbt": "39a74d3167fc6afe1d372fc186cd73c26fc3de700f8bdfd2e207465705213649",
+        "controller_summary.json": "764455c6af82624f0cb13a0fb95d5ff7579e55fcb45c58dd22d26616efc713b3",
+        "execution.json": "df73972d1d18046637951e156d0b1844874ae58ade563b812037176adcea755e",
+        "reactive_controller.py": "d93c3ff4fe693d6dc6e46e6c7e85dedadc38cb76ae3b3c2dfc444182a5307c7b",
+        "wheel_driver.py": "50e826c3d920a3cf262a0a78962777317017b85728f630626e12ba020c8c5c08"
+      },
+      "truth_samples": 200,
+      "scan_messages": 38,
+      "accepted_scan_messages": 0,
+      "commands": 128,
+      "path_length_m": 2.0035450266886145e-06,
+      "net_displacement_m": 2.00354502607973e-06,
+      "x_max_m": -8.97952083522835e-09,
+      "min_circle_clearance_m": null,
+      "max_sample_interval_s": 0.020000000000000462,
+      "max_tilt_deg": 0.3519617197831106,
+      "tilt_adjusted_conservative_radius_bound_m": 0.11549599896567392,
+      "raw_contact_points_observed": 1000,
+      "max_contacts_per_sample": 5,
+      "max_contact_height_m": 0.0,
+      "geometric_obstacle_contact_count": 0,
+      "geometric_obstacle_contacts_first10": [],
+      "final_half_second_max_xy_speed_m_s": 5.794340834572214e-16,
+      "final_half_second_drift_m": 3.542630598596386e-17,
+      "final_half_second_max_abs_yaw_speed_rad_s": 4.474504527421196e-16,
+      "first_scan_sectors": {
+        "front": 3.5,
+        "left": 3.5,
+        "right": 3.5
+      },
+      "first_scan_ideal_sectors": null,
+      "observed_forward_speed_median_m_s": null,
+      "observed_forward_speed_min_max_m_s": null,
+      "observed_turn_speed_median_rad_s": null,
+      "command_state_counts": {
+        "WAIT_SCAN": 107,
+        "FINISHED": 21
+      },
+      "turn_entries": [],
+      "loss_test": {},
+      "errors": {
+        "sector": [],
+        "scan_age": [],
+        "command_state": []
+      },
+      "clock_domains": {
+        "laser_header_first": {
+          "sec": 1792346778,
+          "nanosec": 118025618
+        },
+        "ground_truth_first_sim_s": 0.1,
+        "control_and_reception": "monotonic wall elapsed; never subtract LaserScan header epoch from simulator time"
+      }
+    },
+    {
+      "folder": "attempts\\20261018T180459Z\\scan_loss",
+      "scenario": "scan_loss",
+      "passed": false,
+      "checks": {
+        "execution_exit_zero": true,
+        "obstacle_config_matches_executed_world": true,
+        "wheel_commands_match_model_dimensions": true,
+        "truth_timestamps_strictly_increasing": true,
+        "reported_scan_frame_and_negative_increment": true,
+        "scan_sectors_recomputed": true,
+        "reception_ages_recomputed": true,
+        "commands_follow_declared_modes": true,
+        "turn_entry_direction_follows_scan": true,
+        "footprint_bound_covers_observed_tilt": true,
+        "no_geometric_obstacle_contacts_recorded": true,
+        "positive_sampled_circle_clearance": true,
+        "final_observed_stop": true,
+        "loss_injected_after_actual_movement": false,
+        "stale_stop_observed": true,
+        "watchdog_within_half_second_plus_two_cycles": true,
+        "stale_stop_sustained": true
+      },
+      "source_hashes": {
+        "ground_truth.jsonl": "5f12c0fc07ef7e78aaea458fb94a6b694219d45adca75591ee3c015ea8d149c8",
+        "scans.jsonl": "77b502cd80b660c4cbe27e44df7a66569b04076d3a452890d3fb88dfc81cfe88",
+        "commands.jsonl": "18241d248a9eeb9105b5319cdee85dd86e743545013696b6720dd39b8f6685de",
+        "events.json": "142d5c1f5a90b073bb4e155bea3abd5f78d4664aa843d6de980b837ca21c6ad2",
+        "config.json": "6ebd934654cbd6fd3e1147cafd2260ee5d168c6f3f9265b00269415caf0f910b",
+        "scenario.wbt": "39a74d3167fc6afe1d372fc186cd73c26fc3de700f8bdfd2e207465705213649",
+        "controller_summary.json": "0525a3d9b6a7e446d359b735d0588bf493e29c6052651a7bf195f7e8266672a7",
+        "execution.json": "b891f23add262a807f09e88f19e4a989615cc111e218a414348f1b751e7a8fe2",
+        "reactive_controller.py": "d93c3ff4fe693d6dc6e46e6c7e85dedadc38cb76ae3b3c2dfc444182a5307c7b",
+        "wheel_driver.py": "50e826c3d920a3cf262a0a78962777317017b85728f630626e12ba020c8c5c08"
+      },
+      "truth_samples": 450,
+      "scan_messages": 81,
+      "accepted_scan_messages": 1,
+      "commands": 249,
+      "path_length_m": 2.0035450278524674e-06,
+      "net_displacement_m": 2.0035450260931605e-06,
+      "x_max_m": -8.979520814411668e-09,
+      "min_circle_clearance_m": null,
+      "max_sample_interval_s": 0.02000000000000135,
+      "max_tilt_deg": 0.3519617197831106,
+      "tilt_adjusted_conservative_radius_bound_m": 0.11549599896567392,
+      "raw_contact_points_observed": 2250,
+      "max_contacts_per_sample": 5,
+      "max_contact_height_m": 0.0,
+      "geometric_obstacle_contact_count": 0,
+      "geometric_obstacle_contacts_first10": [],
+      "final_half_second_max_xy_speed_m_s": 4.046128261144446e-16,
+      "final_half_second_drift_m": 2.7549031042865715e-17,
+      "final_half_second_max_abs_yaw_speed_rad_s": 2.5363995686477116e-16,
+      "first_scan_sectors": {
+        "front": 3.5,
+        "left": 3.5,
+        "right": 3.5
+      },
+      "first_scan_ideal_sectors": null,
+      "observed_forward_speed_median_m_s": null,
+      "observed_forward_speed_min_max_m_s": null,
+      "observed_turn_speed_median_rad_s": null,
+      "command_state_counts": {
+        "WAIT_SCAN": 64,
+        "WARMUP": 10,
+        "STALE_SCAN_STOP": 154,
+        "FINISHED": 21
+      },
+      "turn_entries": [],
+      "loss_test": {
+        "injection": {
+          "event": "injected_scan_loss",
+          "t_sim": 1792346765.667774,
+          "wall_elapsed": 3.3280178080000127,
+          "meaning": "LaserScan still logged; controller intentionally stops accepting updates"
+        },
+        "first_stale": {
+          "event": "state_change",
+          "from": "WARMUP",
+          "to": "STALE_SCAN_STOP",
+          "t_sim": 0.6,
+          "wall_elapsed": 3.756599011000006,
+          "sectors": {
+            "front": 3.5,
+            "left": 3.5,
+            "right": 3.5
+          },
+          "scan_age": 0.5140961970000006
+        },
+        "age_of_last_accepted_scan_at_stop_wall_s": 0.5140961970000006,
+        "max_speed_after_stale_plus_point3_sim_s": 2.3701392664105855e-07
+      },
+      "errors": {
+        "sector": [],
+        "scan_age": [],
+        "command_state": []
+      },
+      "clock_domains": {
+        "laser_header_first": {
+          "sec": 1792346765,
+          "nanosec": 582103172
+        },
+        "ground_truth_first_sim_s": 0.1,
+        "control_and_reception": "monotonic wall elapsed; never subtract LaserScan header epoch from simulator time"
+      }
+    },
+    {
+      "folder": "attempts\\20261018T180722Z\\no_initial_scan",
+      "scenario": "no_initial_scan",
+      "passed": true,
+      "checks": {
+        "execution_exit_zero": true,
+        "obstacle_config_matches_executed_world": true,
+        "wheel_commands_match_model_dimensions": true,
+        "truth_timestamps_strictly_increasing": true,
+        "reported_scan_frame_and_negative_increment": true,
+        "scan_sectors_recomputed": true,
+        "reception_ages_recomputed": true,
+        "commands_follow_declared_modes": true,
+        "turn_entry_direction_follows_scan": true,
+        "footprint_bound_covers_observed_tilt": true,
+        "no_geometric_obstacle_contacts_recorded": true,
+        "positive_sampled_circle_clearance": true,
+        "final_observed_stop": true,
+        "never_moved_without_initial_scan": true
+      },
+      "source_hashes": {
+        "ground_truth.jsonl": "2d9a2c1d945b757f2b70f752fb40be035c1f883dcdbe954f3db5456b5813d5bf",
+        "scans.jsonl": "d8bead1336e81f1b12887acb876e527796e4a4c9dd3f5ff054771e6650262ebb",
+        "commands.jsonl": "b2c8bbaa64534818a166e65bf8ca029630fda9136596c56337c51cc4608061b5",
+        "events.json": "69bf8c7a90ee2c0715a2555110eab8c7967fd0a349d3d5da1cfdd10e7ff7badc",
+        "config.json": "1a3d3ef279886cf8a4cd2d1307e78c7434038523f0c7d947b4c014915092a92a",
+        "scenario.wbt": "39a74d3167fc6afe1d372fc186cd73c26fc3de700f8bdfd2e207465705213649",
+        "controller_summary.json": "60cb6571c2e2380eaf4c1efb40268292e83d4795957f466bb973dd6cd58ea7a9",
+        "execution.json": "f7fe0b47f7b08b29ae02258741062ef5502365be2a24078debf9789dea0bd64a",
+        "reactive_controller.py": "0bf4c8656050fcee99a81f6bf85d5c420bf3a7b6de32aff3406e92bc1e2831b0",
+        "wheel_driver.py": "50e826c3d920a3cf262a0a78962777317017b85728f630626e12ba020c8c5c08"
+      },
+      "truth_samples": 204,
+      "scan_messages": 38,
+      "accepted_scan_messages": 0,
+      "commands": 147,
+      "path_length_m": 2.494088025987684e-06,
+      "net_displacement_m": 2.4940880251713366e-06,
+      "x_max_m": -8.979520821350562e-09,
+      "min_circle_clearance_m": null,
+      "max_sample_interval_s": 0.020000000000000462,
+      "max_tilt_deg": 0.3994681900384948,
+      "tilt_adjusted_conservative_radius_bound_m": 0.11567011552469621,
+      "raw_contact_points_observed": 1020,
+      "max_contacts_per_sample": 5,
+      "max_contact_height_m": 0.0,
+      "geometric_obstacle_contact_count": 0,
+      "geometric_obstacle_contacts_first10": [],
+      "final_half_second_max_xy_speed_m_s": 4.900160404699105e-16,
+      "final_half_second_drift_m": 3.469100709959388e-17,
+      "final_half_second_max_abs_yaw_speed_rad_s": 2.898133487509047e-16,
+      "first_scan_sectors": {
+        "front": 3.5,
+        "left": 3.5,
+        "right": 3.5
+      },
+      "first_scan_ideal_sectors": null,
+      "observed_forward_speed_median_m_s": null,
+      "observed_forward_speed_min_max_m_s": null,
+      "observed_turn_speed_median_rad_s": null,
+      "command_state_counts": {
+        "WAIT_SCAN": 125,
+        "FINISHED": 22
+      },
+      "turn_entries": [],
+      "loss_test": {},
+      "errors": {
+        "sector": [],
+        "scan_age": [],
+        "command_state": []
+      },
+      "clock_domains": {
+        "laser_header_first": {
+          "sec": 1792346860,
+          "nanosec": 495422448
+        },
+        "ground_truth_first_sim_s": 0.08,
+        "control_and_reception": "monotonic wall elapsed; never subtract LaserScan header epoch from simulator time"
+      }
+    },
+    {
+      "folder": "attempts\\20261018T180722Z\\scan_loss",
+      "scenario": "scan_loss",
+      "passed": true,
+      "checks": {
+        "execution_exit_zero": true,
+        "obstacle_config_matches_executed_world": true,
+        "wheel_commands_match_model_dimensions": true,
+        "truth_timestamps_strictly_increasing": true,
+        "reported_scan_frame_and_negative_increment": true,
+        "scan_sectors_recomputed": true,
+        "reception_ages_recomputed": true,
+        "commands_follow_declared_modes": true,
+        "turn_entry_direction_follows_scan": true,
+        "footprint_bound_covers_observed_tilt": true,
+        "no_geometric_obstacle_contacts_recorded": true,
+        "positive_sampled_circle_clearance": true,
+        "final_observed_stop": true,
+        "loss_injected_after_actual_movement": true,
+        "stale_stop_observed": true,
+        "watchdog_within_half_second_plus_two_cycles": true,
+        "stale_stop_sustained": true
+      },
+      "source_hashes": {
+        "ground_truth.jsonl": "082011790bb0e0e742c2e8068444d13bac29881093d34a557ba77747360a939a",
+        "scans.jsonl": "fe89efdf4668e4cbd18b8c521a423772d9e5b42059e2d622604687420a6209c1",
+        "commands.jsonl": "2430a8d09e8d6d5663396b2ea4cbc9295c1377875045250461eda5d1771d5014",
+        "events.json": "9efec34b32434f292eabb9c3e549991586417aa9ae8004f784a75c88b2fc06fd",
+        "config.json": "6ebd934654cbd6fd3e1147cafd2260ee5d168c6f3f9265b00269415caf0f910b",
+        "scenario.wbt": "39a74d3167fc6afe1d372fc186cd73c26fc3de700f8bdfd2e207465705213649",
+        "controller_summary.json": "097a1b5cc4b81fd2dea87558301b80e18257fcdb33791c2df2d20afd9f69644b",
+        "execution.json": "ca2addfe0e0967a2bdf54eb0e52a83f8ae92806538aed7e8cc1bb1dc34bdd5ef",
+        "reactive_controller.py": "0bf4c8656050fcee99a81f6bf85d5c420bf3a7b6de32aff3406e92bc1e2831b0",
+        "wheel_driver.py": "50e826c3d920a3cf262a0a78962777317017b85728f630626e12ba020c8c5c08"
+      },
+      "truth_samples": 451,
+      "scan_messages": 81,
+      "accepted_scan_messages": 38,
+      "commands": 251,
+      "path_length_m": 0.5759359734656833,
+      "net_displacement_m": 0.5759348065203193,
+      "x_max_m": 0.5759328852715917,
+      "min_circle_clearance_m": null,
+      "max_sample_interval_s": 0.02000000000000135,
+      "max_tilt_deg": 0.3994681900384948,
+      "tilt_adjusted_conservative_radius_bound_m": 0.11567011552469621,
+      "raw_contact_points_observed": 2255,
+      "max_contacts_per_sample": 5,
+      "max_contact_height_m": 0.0,
+      "geometric_obstacle_contact_count": 0,
+      "geometric_obstacle_contacts_first10": [],
+      "final_half_second_max_xy_speed_m_s": 2.7421952538991918e-14,
+      "final_half_second_drift_m": 8.890084752584607e-16,
+      "final_half_second_max_abs_yaw_speed_rad_s": 6.7555388833271845e-15,
+      "first_scan_sectors": {
+        "front": 3.5,
+        "left": 3.5,
+        "right": 3.5
+      },
+      "first_scan_ideal_sectors": null,
+      "observed_forward_speed_median_m_s": 0.15000000002922106,
+      "observed_forward_speed_min_max_m_s": [
+        1.4493551218059023e-06,
+        0.1505300713042637
+      ],
+      "observed_turn_speed_median_rad_s": null,
+      "command_state_counts": {
+        "WAIT_SCAN": 66,
+        "WARMUP": 12,
+        "ADVANCE": 79,
+        "STALE_SCAN_STOP": 72,
+        "FINISHED": 22
+      },
+      "turn_entries": [],
+      "loss_test": {
+        "injection": {
+          "event": "injected_scan_loss",
+          "t_sim": 4.18,
+          "scan_stamp_ros_s": 1792346851.1385107,
+          "wall_elapsed": 7.528186392999999,
+          "meaning": "LaserScan still logged; controller intentionally stops accepting updates"
+        },
+        "first_stale": {
+          "event": "state_change",
+          "from": "ADVANCE",
+          "to": "STALE_SCAN_STOP",
+          "t_sim": 4.5600000000000005,
+          "wall_elapsed": 7.914761507999998,
+          "sectors": {
+            "front": 3.5,
+            "left": 3.5,
+            "right": 3.5
+          },
+          "scan_age": 0.5147970320000184
+        },
+        "age_of_last_accepted_scan_at_stop_wall_s": 0.5147970320000184,
+        "max_speed_after_stale_plus_point3_sim_s": 5.081868942948462e-05
+      },
+      "errors": {
+        "sector": [],
+        "scan_age": [],
+        "command_state": []
+      },
+      "clock_domains": {
+        "laser_header_first": {
+          "sec": 1792346846,
+          "nanosec": 955690246
+        },
+        "ground_truth_first_sim_s": 0.08,
+        "control_and_reception": "monotonic wall elapsed; never subtract LaserScan header epoch from simulator time"
+      }
+    }
+  ],
+  "limitations": [
+    "Clearance measured at recorded poses; not a continuous-time physical safety guarantee.",
+    "Contacts classified independently by overlap with obstacle boxes (1mm tolerance); floor contacts retained.",
+    "Watchdogs exercise reception loss; frozen/replayed timestamps and hard crashes not proven by these runs.",
+    "Model pose/geometry used only for evaluation; code review established LiDAR-only steering.",
+    "ROS LaserScan headers use a different clock from simulator ground truth in this setup."
+  ]
+}

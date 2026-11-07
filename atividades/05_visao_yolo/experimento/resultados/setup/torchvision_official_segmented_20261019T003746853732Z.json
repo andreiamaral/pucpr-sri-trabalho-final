@@ -1,0 +1,131 @@
+{
+  "package": "torchvision",
+  "filename": "torchvision-0.24.1+cu128-cp312-cp312-manylinux_2_28_x86_64.whl",
+  "started_utc": "2026-10-19T00:37:46.853732+00:00",
+  "pid": 36360,
+  "connections": 8,
+  "block_bytes": 1048576,
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\torchvision-0.24.1+cu128-cp312-cp312-manylinux_2_28_x86_64.whl",
+  "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\torchvision-0.24.1+cu128-cp312-cp312-manylinux_2_28_x86_64.whl.20261019T003746853732Z.part",
+  "log_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\deteccao_objetos_2026-10-18\\resultados\\setup\\torchvision_official_segmented_20261019T003746853732Z.json",
+  "ranges": [
+    {
+      "start": 0,
+      "end": 1048575,
+      "total_size": 8049914,
+      "content_range": "bytes 0-1048575/8049914",
+      "http_status": 206,
+      "bytes": 1048576,
+      "sha256": "07bf92d7cbe768e0113c3bf7eca969c151b30221c82a00fe941aaff8115338fa",
+      "elapsed_s": 2.797000000020489,
+      "retry": 0,
+      "prior_errors": []
+    },
+    {
+      "start": 1048576,
+      "end": 2097151,
+      "total_size": 8049914,
+      "content_range": "bytes 1048576-2097151/8049914",
+      "http_status": 206,
+      "bytes": 1048576,
+      "sha256": "334aa7bed6d557cf03c91b98749989aa56d266ace109fedaec32d5b99c94d9c2",
+      "elapsed_s": 4.5939999999827705,
+      "retry": 0,
+      "prior_errors": []
+    },
+    {
+      "start": 2097152,
+      "end": 3145727,
+      "total_size": 8049914,
+      "content_range": "bytes 2097152-3145727/8049914",
+      "http_status": 206,
+      "bytes": 1048576,
+      "sha256": "f9e9a38cfc552e2e33ce1f614f0addfc99db60636e7f81885e1a076e497af109",
+      "elapsed_s": 1.1089999999967404,
+      "retry": 0,
+      "prior_errors": []
+    },
+    {
+      "start": 3145728,
+      "end": 4194303,
+      "total_size": 8049914,
+      "content_range": "bytes 3145728-4194303/8049914",
+      "http_status": 206,
+      "bytes": 1048576,
+      "sha256": "8423bcb7646c95d3ca768b424f7298b6a14e645b67d86a84efb101dfbbb7ba4e",
+      "elapsed_s": 15.35899999999674,
+      "retry": 0,
+      "prior_errors": []
+    },
+    {
+      "start": 4194304,
+      "end": 5242879,
+      "total_size": 8049914,
+      "content_range": "bytes 4194304-5242879/8049914",
+      "http_status": 206,
+      "bytes": 1048576,
+      "sha256": "a9a3abc401e1860ed06ae7ef9baecf41855c38f76e4ff8ce24d09cdb11c33181",
+      "elapsed_s": 3.547000000020489,
+      "retry": 0,
+      "prior_errors": []
+    },
+    {
+      "start": 5242880,
+      "end": 6291455,
+      "total_size": 8049914,
+      "content_range": "bytes 5242880-6291455/8049914",
+      "http_status": 206,
+      "bytes": 1048576,
+      "sha256": "b4f290c13464dff0fa4a62dcff12575f6bcc36cc711b7b01eba9d21c9b02aa35",
+      "elapsed_s": 6.952999999979511,
+      "retry": 0,
+      "prior_errors": []
+    },
+    {
+      "start": 6291456,
+      "end": 7340031,
+      "total_size": 8049914,
+      "content_range": "bytes 6291456-7340031/8049914",
+      "http_status": 206,
+      "bytes": 1048576,
+      "sha256": "5e25d8aff83f7058487845746e33e9967b73115409ad460da99c86d07eacf39f",
+      "elapsed_s": 59.46899999998277,
+      "retry": 1,
+      "prior_errors": [
+        "TimeoutError('The read operation timed out')"
+      ]
+    },
+    {
+      "start": 7340032,
+      "end": 8049913,
+      "total_size": 8049914,
+      "content_range": "bytes 7340032-8049913/8049914",
+      "http_status": 206,
+      "bytes": 709882,
+      "sha256": "6ed22aead27e5000774f9e49e078758a49e06e34f54c18a72305e8a8f00829bf",
+      "elapsed_s": 39.35899999999674,
+      "retry": 1,
+      "prior_errors": [
+        "TimeoutError('The read operation timed out')"
+      ]
+    }
+  ],
+  "bytes_received": 8049914,
+  "verified": true,
+  "resumed_bytes": 0,
+  "prior_attempts_preserved": true,
+  "changes_to_venv": false,
+  "status": "complete",
+  "elapsed_s": 63.54699999996228,
+  "mean_bytes_per_s": 126676.53862502995,
+  "index_url": "https://download.pytorch.org/whl/cu128/torchvision/",
+  "index_sha256": "02660a81d247538cce5776f59c0dae0a14d1c2b2cd7bbf8f17ea06fbf69038fa",
+  "index_evidence_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\deteccao_objetos_2026-10-18\\resultados\\setup\\torchvision_official_index_20261019T003746853732Z.html",
+  "official_index_link": "https://download-r2.pytorch.org/whl/cu128/torchvision-0.24.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=cf84eae1d2d12a7d261a7496eca00dd927b71792011b1e84d4162c950eb3201d",
+  "url": "https://download-r2.pytorch.org/whl/cu128/torchvision-0.24.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl",
+  "expected_sha256": "cf84eae1d2d12a7d261a7496eca00dd927b71792011b1e84d4162c950eb3201d",
+  "size_bytes": 8049914,
+  "expected_range_count": 8,
+  "sha256": "cf84eae1d2d12a7d261a7496eca00dd927b71792011b1e84d4162c950eb3201d",
+  "finished_utc": "2026-10-19T00:38:50.407218+00:00"
+}

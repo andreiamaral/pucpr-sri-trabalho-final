@@ -1,0 +1,583 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "all_asset_local_hashes_match",
+      "passed": true
+    },
+    {
+      "name": "all_asset_original_hashes_match",
+      "passed": true
+    },
+    {
+      "name": "executed_snapshots_match_run_manifest",
+      "passed": true
+    },
+    {
+      "name": "executed_sources_not_changed_after_run",
+      "passed": true
+    },
+    {
+      "name": "world_hash_matches_execution",
+      "passed": true
+    },
+    {
+      "name": "official_calibration_source_hash",
+      "passed": true
+    },
+    {
+      "name": "selected_result_copies_equal_frozen_raw",
+      "passed": true
+    },
+    {
+      "name": "controller_scans_are_prefix_of_mapper",
+      "passed": true
+    },
+    {
+      "name": "clock_present_at_every_scan",
+      "passed": true
+    },
+    {
+      "name": "odom_present_at_every_scan",
+      "passed": true
+    },
+    {
+      "name": "dynamic_tf_present_at_every_scan",
+      "passed": true
+    },
+    {
+      "name": "all_owned_process_groups_absent",
+      "passed": true
+    }
+  ],
+  "selected_run": {
+    "folder": "attempts/20261018T203622Z",
+    "raw_data": "attempts/20261018T203622Z",
+    "world": "attempts/20261018T203622Z/scenario.wbt"
+  },
+  "python_verifier": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "assets": [
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/devices/robotis/protos/RobotisLds01.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/TireRubber.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/Pcb.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/RoughPolymer.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/MattePaint.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/BrushedAluminium.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_shape.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/inner_wheel.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/tire.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_support.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/motors.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/cards.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/holders.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/body_floor.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/battery.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/screws.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/bars.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/objects/factory/tools/protos/CapScrew.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/devices/robotis/protos/meshes/turret.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/devices/robotis/protos/meshes/wheel.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/devices/robotis/protos/meshes/belt.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/devices/robotis/protos/meshes/base.obj",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_base_color.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_roughness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_normal.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_occlusion.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/pcb/pcb_base_color.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/pcb/pcb_roughness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/pcb/pcb_metalness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/pcb/pcb_normal.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/pcb/pcb_occlusion.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_roughness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_normal.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_occlusion.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_base_color.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_roughness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/OldSteel.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/ScrewThread.proto",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_normal.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_base_color.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_roughness.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_normal.jpg",
+      "local_match": true,
+      "source_match": true
+    },
+    {
+      "path": "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_occlusion.jpg",
+      "local_match": true,
+      "source_match": true
+    }
+  ],
+  "snapshots": [
+    {
+      "name": "map_collector.py",
+      "snapshot_sha256": "377fff1a6f237fbc832bb1930e180429db79349f4e274572a424bf5e0e90024d",
+      "recorded_sha256": "377fff1a6f237fbc832bb1930e180429db79349f4e274572a424bf5e0e90024d",
+      "current_source_matches_snapshot": true
+    },
+    {
+      "name": "odom_driver.py",
+      "snapshot_sha256": "0c4a75b0384c10df96b51a3b05943c67d9ba618478d51ac0fcb1cff0233725f5",
+      "recorded_sha256": "0c4a75b0384c10df96b51a3b05943c67d9ba618478d51ac0fcb1cff0233725f5",
+      "current_source_matches_snapshot": true
+    },
+    {
+      "name": "reactive_controller.py",
+      "snapshot_sha256": "aa4dee75292f90985cdc08cc0beeb1ad370d1ea8bb0cb11ed43985c0263f1c82",
+      "recorded_sha256": "aa4dee75292f90985cdc08cc0beeb1ad370d1ea8bb0cb11ed43985c0263f1c82",
+      "current_source_matches_snapshot": true
+    },
+    {
+      "name": "run_mapping.py",
+      "snapshot_sha256": "0de908daff21961e5bd3a3e3fe32110c6cbc5b803dba87dbb907a65dc7999d74",
+      "recorded_sha256": "0de908daff21961e5bd3a3e3fe32110c6cbc5b803dba87dbb907a65dc7999d74",
+      "current_source_matches_snapshot": true
+    }
+  ],
+  "raw_line_counts": {
+    "clock.jsonl": 1815,
+    "cmd_vel.jsonl": 815,
+    "encoders_native.jsonl": 1818,
+    "encoders_ros.jsonl": 1815,
+    "odom.jsonl": 1815,
+    "scans.jsonl": 363,
+    "scan_filtering.jsonl": 363,
+    "scan_transforms.jsonl": 363,
+    "sensor_acquisitions.jsonl": 363,
+    "tf.jsonl": 1815,
+    "tf_static.jsonl": 1,
+    "truth_native.jsonl": 1818,
+    "truth_ros.jsonl": 1816
+  },
+  "scan_capture_windows": {
+    "mapper": {
+      "count": 363,
+      "first_stamp_ns": 100000000,
+      "last_stamp_ns": 36300000000
+    },
+    "controller": {
+      "count": 360,
+      "first_stamp_ns": 100000000,
+      "last_stamp_ns": 36000000000
+    }
+  },
+  "clock_stamps": 1815,
+  "odom_stamps": 1815,
+  "dynamic_tf_stamps": 1815,
+  "execution_versions": {
+    "webots": "Webots version: R2025a",
+    "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150"
+  },
+  "frozen_run_files": [
+    {
+      "path": "attempts/20261018T203622Z/.scenario.wbproj",
+      "size_bytes": 681,
+      "sha256": "b67030cc9231b63bca4071366accf0786289d38836de91428764fffa59727ef4"
+    },
+    {
+      "path": "attempts/20261018T203622Z/STOP_COLLECTOR",
+      "size_bytes": 45,
+      "sha256": "b2247b4fb4ad6e1fd4e0028708e68744b9ea6a9a8f3f72574b256a736df16845"
+    },
+    {
+      "path": "attempts/20261018T203622Z/clock.jsonl",
+      "size_bytes": 80746,
+      "sha256": "286745309aa06ef3fde0d98519dcba6802c9abb5e3d4794a69fd69efc874343b"
+    },
+    {
+      "path": "attempts/20261018T203622Z/cmd_vel.jsonl",
+      "size_bytes": 70830,
+      "sha256": "9c99ae436532238ab88b0157a621f3faa6da31394bf37c04ab06a7076a6e47fa"
+    },
+    {
+      "path": "attempts/20261018T203622Z/controller/commands.jsonl",
+      "size_bytes": 177685,
+      "sha256": "9e63c58269cb327ecb4ef036491a54b680cb9f83b97a4a99adfc9cf3411cbd81"
+    },
+    {
+      "path": "attempts/20261018T203622Z/controller/controller_summary.json",
+      "size_bytes": 548,
+      "sha256": "50f3e78eeeaf960a809f2153727cd5e6ca8066eef7433e9c969fa5a49dcba5a3"
+    },
+    {
+      "path": "attempts/20261018T203622Z/controller/events.json",
+      "size_bytes": 2760,
+      "sha256": "1f6ec739aff99843a515d9ab1b84a1fda1124b0bd2abeeedb693e42943f8998b"
+    },
+    {
+      "path": "attempts/20261018T203622Z/controller/ground_truth.jsonl",
+      "size_bytes": 2303983,
+      "sha256": "166f6cb28e588fa39f2f2f2c716712377e72b8a305c0bf702ad3e7f7b82a8b26"
+    },
+    {
+      "path": "attempts/20261018T203622Z/controller/scans.jsonl",
+      "size_bytes": 2551508,
+      "sha256": "4a000ef7ecb044da793e195426ac2ed557cbe63bc2cd1da01f64627c52588dfd"
+    },
+    {
+      "path": "attempts/20261018T203622Z/controller/telemetry.csv",
+      "size_bytes": 164228,
+      "sha256": "d3f000238887a6db7836bb15d3c3d41729205847c55a4a55079e0d31400e3d24"
+    },
+    {
+      "path": "attempts/20261018T203622Z/controller.log",
+      "size_bytes": 1248,
+      "sha256": "524c4aa44d3b503cf8b017a82b116e228e23a1ee53540e45136f3bf1415558ea"
+    },
+    {
+      "path": "attempts/20261018T203622Z/coverage.csv",
+      "size_bytes": 14051,
+      "sha256": "2792a2309e8b7970e836f90387037bba408a65205a3118a6c9432c4b51c00507"
+    },
+    {
+      "path": "attempts/20261018T203622Z/driver.log",
+      "size_bytes": 883,
+      "sha256": "ad623c4d4612d144d8f34d46e4075c0191f49b2896c26657b26214f7df5d713d"
+    },
+    {
+      "path": "attempts/20261018T203622Z/encoders_native.jsonl",
+      "size_bytes": 553930,
+      "sha256": "ce6d8dd43b8460fd4fc32870be5ff22246e83648662758a11e95c67f57f3f637"
+    },
+    {
+      "path": "attempts/20261018T203622Z/encoders_ros.jsonl",
+      "size_bytes": 553355,
+      "sha256": "7e9e59109acba40c17a1c6b059abd46540ed665e84b6e4d9bdacc89cea1068b6"
+    },
+    {
+      "path": "attempts/20261018T203622Z/execution.json",
+      "size_bytes": 3589,
+      "sha256": "e680bd1308ecc244f0df89b4443ad451dcbe7f2e4f05924b9f5a6196f3825442"
+    },
+    {
+      "path": "attempts/20261018T203622Z/geometry.json",
+      "size_bytes": 1275,
+      "sha256": "ed89958922d1fdf66455466b1766a9d5e3dcf87d0fcd72f62d90a0942ceea747"
+    },
+    {
+      "path": "attempts/20261018T203622Z/mapper.log",
+      "size_bytes": 300,
+      "sha256": "077d9e2d5b7b72d45bbff9bce4ca5254731a65e7a7d17e55db2971ed4dff1123"
+    },
+    {
+      "path": "attempts/20261018T203622Z/mapping_summary.json",
+      "size_bytes": 547,
+      "sha256": "b30a726a15e24d1ef77003744c642039697443bf9c2743d504dd22d8a6bef14e"
+    },
+    {
+      "path": "attempts/20261018T203622Z/odom.jsonl",
+      "size_bytes": 1453756,
+      "sha256": "bf8d2fc09a7239a25a47dc48abe9b5ca9f0b648726dbad0f39bef58857eb47d4"
+    },
+    {
+      "path": "attempts/20261018T203622Z/odom_origin.json",
+      "size_bytes": 718,
+      "sha256": "e2eb7422d72a3638c912e906f75992b1e0159547ce04c8ae58a20a380964a20a"
+    },
+    {
+      "path": "attempts/20261018T203622Z/points_odom.csv",
+      "size_bytes": 22820647,
+      "sha256": "6f0072461885fa34931336b70edf1189f912951b1ac6256e3dff2fb847f2fd28"
+    },
+    {
+      "path": "attempts/20261018T203622Z/robot.urdf",
+      "size_bytes": 220,
+      "sha256": "13e7076f4bc38df5bb753b44a72ddedd44627833f0484980234a24449f9ead3e"
+    },
+    {
+      "path": "attempts/20261018T203622Z/ros_logs/driver_761_1792355787110.log",
+      "size_bytes": 415,
+      "sha256": "4ff6afeaf950da7db57cbf05ad5df5c811f6a5badbe3500292e0cdfe52c44a93"
+    },
+    {
+      "path": "attempts/20261018T203622Z/ros_logs/python3_679_1792355783712.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T203622Z/ros_logs/python3_681_1792355783679.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scan_filtering.jsonl",
+      "size_bytes": 1167224,
+      "sha256": "1dc8d2314fd431f168d2962eeadeb68860509b0f5fe309c47ff8dfe95835f8da"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scan_transforms.jsonl",
+      "size_bytes": 154739,
+      "sha256": "0cdd1643728630688a01ea380c71f70076506e827ea472e1888f190570d5046c"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scans.jsonl",
+      "size_bytes": 2570030,
+      "sha256": "a774cc502725be996c74a99034c13e02e1bb7c84d7ac3cc9eb1c84bd30f4c2a6"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scenario.wbt",
+      "size_bytes": 2371,
+      "sha256": "9796448a582df123ce33ad177172c6a92bbe10d712ad0b5e617a31f8ef7159f1"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scripts/__pycache__/odom_driver.cpython-312.pyc",
+      "size_bytes": 20310,
+      "sha256": "9839d87a62071a8443676dbb07b139e0bed6a271f6d2a4f3a23aa65febf72253"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scripts/map_collector.py",
+      "size_bytes": 10028,
+      "sha256": "377fff1a6f237fbc832bb1930e180429db79349f4e274572a424bf5e0e90024d"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scripts/odom_driver.py",
+      "size_bytes": 9636,
+      "sha256": "0c4a75b0384c10df96b51a3b05943c67d9ba618478d51ac0fcb1cff0233725f5"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scripts/reactive_controller.py",
+      "size_bytes": 8553,
+      "sha256": "aa4dee75292f90985cdc08cc0beeb1ad370d1ea8bb0cb11ed43985c0263f1c82"
+    },
+    {
+      "path": "attempts/20261018T203622Z/scripts/run_mapping.py",
+      "size_bytes": 7822,
+      "sha256": "0de908daff21961e5bd3a3e3fe32110c6cbc5b803dba87dbb907a65dc7999d74"
+    },
+    {
+      "path": "attempts/20261018T203622Z/sensor_acquisitions.jsonl",
+      "size_bytes": 55213,
+      "sha256": "62e180329261e970a02e03160ee21cc984ec198cafa9e5b3095f57a5b49fdf8f"
+    },
+    {
+      "path": "attempts/20261018T203622Z/sensor_config.json",
+      "size_bytes": 1011,
+      "sha256": "be4b9ed81664bdcfe18a380294d46b211cefb99f9138de135ac72a48d6f5b138"
+    },
+    {
+      "path": "attempts/20261018T203622Z/tf.jsonl",
+      "size_bytes": 534245,
+      "sha256": "2f3537da1e09d3ba4a9fc2e71b85424b7f363898054e9a32f93d896c55c05b5b"
+    },
+    {
+      "path": "attempts/20261018T203622Z/tf_static.jsonl",
+      "size_bytes": 243,
+      "sha256": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9"
+    },
+    {
+      "path": "attempts/20261018T203622Z/truth_native.jsonl",
+      "size_bytes": 2326722,
+      "sha256": "0fc82e012b980e3f645fb16b92a3abab528c1371014732d6b236501ded0bf2f2"
+    },
+    {
+      "path": "attempts/20261018T203622Z/truth_ros.jsonl",
+      "size_bytes": 2324136,
+      "sha256": "780cae0556cb1423eed312239c4873a1fdc3107a4990e4294e0f906c61100ccb"
+    },
+    {
+      "path": "attempts/20261018T203622Z/webots.log",
+      "size_bytes": 338,
+      "sha256": "ec4e0dddbd538b0682811269459c79ac6d86ecb4e43b0a1b28412cf2fc2e1170"
+    }
+  ]
+}

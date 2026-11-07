@@ -1,0 +1,41 @@
+{
+  "webots": {
+    "argv": [
+      "/home/andre/puc_simulators/webots/webots",
+      "--version"
+    ],
+    "returncode": 0,
+    "output": "Webots version: R2025a"
+  },
+  "ros_packages": {
+    "argv": [
+      "dpkg-query",
+      "-W",
+      "ros-jazzy-webots-ros2-driver",
+      "ros-jazzy-webots-ros2-turtlebot",
+      "ros-jazzy-rclpy",
+      "ros-jazzy-sensor-msgs",
+      "ros-jazzy-geometry-msgs"
+    ],
+    "returncode": 0,
+    "output": "ros-jazzy-geometry-msgs\t5.3.8-1noble.20260911.102920\nros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-sensor-msgs\t5.3.8-1noble.20260911.140426\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150"
+  },
+  "python": {
+    "argv": [
+      "python3",
+      "--version"
+    ],
+    "returncode": 0,
+    "output": "Python 3.12.3"
+  },
+  "kernel": {
+    "argv": [
+      "uname",
+      "-a"
+    ],
+    "returncode": 0,
+    "output": "Linux secret 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux"
+  },
+  "os_release": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+  "interface": "ROS LaserScan from stock webots_ros2_driver Ros2Lidar plugin; custom Twist-to-wheel Python interface; Supervisor ground truth only for evaluation/run duration/fault injection schedule."
+}

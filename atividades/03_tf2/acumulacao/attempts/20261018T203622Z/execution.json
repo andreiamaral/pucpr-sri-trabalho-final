@@ -1,0 +1,112 @@
+{
+  "started_utc": "2026-10-18T20:36:23.014738+00:00",
+  "environment": {
+    "ROS_DOMAIN_ID": "198",
+    "ROS_AUTOMATIC_DISCOVERY_RANGE": "LOCALHOST",
+    "ROS_LOCALHOST_ONLY": "1",
+    "LIBGL_ALWAYS_SOFTWARE": "1"
+  },
+  "webots_port": 14898,
+  "duration_sim_s": 35,
+  "commands": [
+    {
+      "label": "webots",
+      "argv": [
+        "xvfb-run",
+        "-a",
+        "/home/andre/puc_simulators/webots/webots",
+        "--batch",
+        "--mode=realtime",
+        "--no-rendering",
+        "--stdout",
+        "--stderr",
+        "--port=14898",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_odom_2026-10-18/attempts/20261018T203622Z/scenario.wbt"
+      ],
+      "pid": 676
+    },
+    {
+      "label": "mapper",
+      "argv": [
+        "python3",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_odom_2026-10-18/attempts/20261018T203622Z/scripts/map_collector.py",
+        "--folder",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_odom_2026-10-18/attempts/20261018T203622Z"
+      ],
+      "pid": 679
+    },
+    {
+      "label": "controller",
+      "argv": [
+        "python3",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_odom_2026-10-18/attempts/20261018T203622Z/scripts/reactive_controller.py",
+        "--folder",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_odom_2026-10-18/attempts/20261018T203622Z/controller",
+        "--scenario",
+        "mapping_room",
+        "--duration",
+        "35"
+      ],
+      "pid": 681
+    },
+    {
+      "label": "driver",
+      "argv": [
+        "/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots-controller",
+        "--robot-name=TurtleBot3Burger",
+        "--protocol=ipc",
+        "--port=14898",
+        "ros2",
+        "--ros-args",
+        "-p",
+        "robot_description:=/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_odom_2026-10-18/attempts/20261018T203622Z/robot.urdf",
+        "-p",
+        "set_robot_state_publisher:=false"
+      ],
+      "pid": 756
+    }
+  ],
+  "snapshot_hashes": {
+    "map_collector.py": "377fff1a6f237fbc832bb1930e180429db79349f4e274572a424bf5e0e90024d",
+    "odom_driver.py": "0c4a75b0384c10df96b51a3b05943c67d9ba618478d51ac0fcb1cff0233725f5",
+    "reactive_controller.py": "aa4dee75292f90985cdc08cc0beeb1ad370d1ea8bb0cb11ed43985c0263f1c82",
+    "run_mapping.py": "0de908daff21961e5bd3a3e3fe32110c6cbc5b803dba87dbb907a65dc7999d74"
+  },
+  "world_sha256": "9796448a582df123ce33ad177172c6a92bbe10d712ad0b5e617a31f8ef7159f1",
+  "webots_version": "Webots version: R2025a",
+  "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150",
+  "controller_exit_code": 0,
+  "mapper_exit_code": 0,
+  "finished_utc": "2026-10-18T20:37:06.670761+00:00",
+  "cleanup": [
+    {
+      "label": "driver",
+      "pgid": 756,
+      "initial_poll": -15,
+      "remaining_group_killed": false,
+      "exit_code": -15
+    },
+    {
+      "label": "controller",
+      "pgid": 681,
+      "initial_poll": 0,
+      "remaining_group_killed": false,
+      "exit_code": 0
+    },
+    {
+      "label": "mapper",
+      "pgid": 679,
+      "initial_poll": 0,
+      "remaining_group_killed": false,
+      "exit_code": 0
+    },
+    {
+      "label": "webots",
+      "pgid": 676,
+      "initial_poll": null,
+      "remaining_group_killed": false,
+      "exit_code": -15
+    }
+  ],
+  "result_code": 0
+}

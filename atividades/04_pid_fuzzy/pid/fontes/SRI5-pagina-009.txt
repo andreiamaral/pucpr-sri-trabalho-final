@@ -1,0 +1,8 @@
+O Controlador PID
+ I: Foco no PASSADO
+ Como funciona? Acumula (soma) os erros ao longo do 
+tempo.
+ Intuição: Se um pequeno erro persiste, a soma dele se 
+torna grande e força o sistema a zerá-lo.
+ Efeito: Elimina o erro de estado estacionário.
+ Problema: Pode causar overshoot (ultrapassar o alvo).

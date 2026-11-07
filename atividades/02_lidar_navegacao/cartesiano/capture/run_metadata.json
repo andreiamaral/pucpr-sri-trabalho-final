@@ -1,0 +1,256 @@
+{
+  "kind": "gazebo_simulated",
+  "hardware_measurements": false,
+  "world_name": "lidar_cartesiano_20261018",
+  "description": "Static horizontal GPU LiDAR; three walls and two boxes. No sensor noise configured.",
+  "world_sdf": "lidar_pratica.sdf",
+  "world_sdf_sha256": "a0d2e7d2e1139de639749af553cc87633895264a767a33fb96520ae8bb7e9820",
+  "sensor_pose_world_xyz_rpy": [
+    0,
+    0,
+    0.3,
+    0,
+    0,
+    0
+  ],
+  "sensor_type": "gpu_lidar",
+  "configured_update_rate_hz": 10,
+  "configured_beams": 720,
+  "configured_min_range_m": 0.1,
+  "configured_max_range_m": 12.0,
+  "coordinate_axes": {
+    "x": "forward",
+    "y": "left",
+    "z": "up"
+  },
+  "obstacles": [
+    {
+      "name": "parede_esquerda",
+      "center_xyz": [
+        0,
+        3.1,
+        0.5
+      ],
+      "size_xyz": [
+        8.2,
+        0.2,
+        1
+      ]
+    },
+    {
+      "name": "parede_direita",
+      "center_xyz": [
+        0,
+        -3.1,
+        0.5
+      ],
+      "size_xyz": [
+        8.2,
+        0.2,
+        1
+      ]
+    },
+    {
+      "name": "parede_traseira",
+      "center_xyz": [
+        -4.1,
+        0,
+        0.5
+      ],
+      "size_xyz": [
+        0.2,
+        6.4,
+        1
+      ]
+    },
+    {
+      "name": "caixa_frontal",
+      "center_xyz": [
+        3,
+        0,
+        0.5
+      ],
+      "size_xyz": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "caixa_diagonal",
+      "center_xyz": [
+        1.5,
+        1.5,
+        0.5
+      ],
+      "size_xyz": [
+        0.8,
+        0.8,
+        1
+      ]
+    }
+  ],
+  "environment": {
+    "ROS_DOMAIN_ID": "187",
+    "ROS_AUTOMATIC_DISCOVERY_RANGE": "LOCALHOST",
+    "ROS_LOCALHOST_ONLY": "1",
+    "GZ_PARTITION": "mestrado_lidar_20261018_690",
+    "GZ_IP": "127.0.0.1",
+    "LIBGL_ALWAYS_SOFTWARE": "1"
+  },
+  "started_utc": "2026-10-18T17:40:55.441811+00:00",
+  "run_script_sha256": "bc85bbdd31765e214fd4d922553e35d52e9aba2ffcc50599cb288af4efbda79d",
+  "gazebo_sim_version": "8.15.0",
+  "packages": "ros-jazzy-gz-sim-vendor\t0.0.13-1noble.20260905.073557\nros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-ros-gz-bridge\t1.0.24-1noble.20260920.234644\nros-jazzy-sensor-msgs\t5.3.8-1noble.20260911.140426",
+  "collector_exit_code": 0,
+  "gazebo_alive_at_capture_end": true,
+  "bridge_alive_at_capture_end": true,
+  "raw_capture_sha256": "7bff3a5f164ece1a65b71a9cae2f7da4a3b6c4f17cf38984b9a43ea9fcef3de2",
+  "finished_utc": "2026-10-18T17:41:05.676871+00:00",
+  "commands": [
+    {
+      "label": "gazebo_version",
+      "argv": [
+        "gz",
+        "sim",
+        "--versions"
+      ]
+    },
+    {
+      "label": "package_versions",
+      "argv": [
+        "dpkg-query",
+        "-W",
+        "ros-jazzy-ros-gz-bridge",
+        "ros-jazzy-gz-sim-vendor",
+        "ros-jazzy-sensor-msgs",
+        "ros-jazzy-rclpy"
+      ]
+    },
+    {
+      "label": "system",
+      "argv": [
+        "bash",
+        "-c",
+        "cat /etc/os-release; uname -a; python3 --version"
+      ]
+    },
+    {
+      "label": "sdf_validation",
+      "argv": [
+        "gz",
+        "sdf",
+        "-k",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_cartesiano_2026-10-18/capture/lidar_pratica.sdf"
+      ]
+    },
+    {
+      "label": "gazebo",
+      "argv": [
+        "gz",
+        "sim",
+        "-s",
+        "-r",
+        "--headless-rendering",
+        "-v",
+        "3",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_cartesiano_2026-10-18/capture/lidar_pratica.sdf"
+      ]
+    },
+    {
+      "label": "bridge",
+      "argv": [
+        "ros2",
+        "run",
+        "ros_gz_bridge",
+        "parameter_bridge",
+        "/mestrado_lidar_20261018/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan",
+        "--ros-args",
+        "-r",
+        "__node:=lidar_pratica_bridge"
+      ]
+    },
+    {
+      "label": "collector",
+      "argv": [
+        "python3",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_cartesiano_2026-10-18/capture/collect_laserscan.py",
+        "--source",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_cartesiano_2026-10-18/capture/source_config.json",
+        "--output",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_cartesiano_2026-10-18/dados/laserscan_gazebo_20scans.json",
+        "--topic",
+        "/mestrado_lidar_20261018/scan",
+        "--count",
+        "20",
+        "--warmup-seconds",
+        "1",
+        "--timeout-seconds",
+        "70"
+      ]
+    },
+    {
+      "label": "topic_type",
+      "argv": [
+        "ros2",
+        "topic",
+        "type",
+        "/mestrado_lidar_20261018/scan",
+        "--no-daemon",
+        "--spin-time",
+        "2"
+      ]
+    },
+    {
+      "label": "topic_info",
+      "argv": [
+        "ros2",
+        "topic",
+        "info",
+        "/mestrado_lidar_20261018/scan",
+        "--verbose",
+        "--no-daemon",
+        "--spin-time",
+        "2"
+      ]
+    },
+    {
+      "label": "gazebo_topics",
+      "argv": [
+        "gz",
+        "topic",
+        "-l"
+      ]
+    }
+  ],
+  "cleanup": [
+    {
+      "label": "collector",
+      "pid": 714,
+      "process_group": 714,
+      "initial_poll": 0,
+      "sent_sigterm": false,
+      "remaining_group_killed": false,
+      "exit_code": 0
+    },
+    {
+      "label": "bridge",
+      "pid": 713,
+      "process_group": 713,
+      "initial_poll": null,
+      "sent_sigterm": true,
+      "remaining_group_killed": true,
+      "exit_code": -15
+    },
+    {
+      "label": "gazebo",
+      "pid": 712,
+      "process_group": 712,
+      "initial_poll": null,
+      "sent_sigterm": true,
+      "remaining_group_killed": false,
+      "exit_code": 0
+    }
+  ],
+  "result_code": 0
+}

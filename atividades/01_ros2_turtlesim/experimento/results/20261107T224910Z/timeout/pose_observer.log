@@ -1,0 +1,7 @@
+[WARN] [1794091774.994643481] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1794091774.995849572] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1794091775.184866642] [aula02_759_timeout.observador_pose]: x=5.5444, y=5.5444, theta=0.0000 rad
+[INFO] [1794091776.189277077] [aula02_759_timeout.observador_pose]: x=5.5444, y=5.5444, theta=0.0000 rad
+[INFO] [1794091777.197225827] [aula02_759_timeout.observador_pose]: x=5.5444, y=5.5444, theta=0.6189 rad
+[INFO] [1794091778.204052035] [aula02_759_timeout.observador_pose]: x=6.0584, y=6.0712, theta=0.7819 rad
+[INFO] [1794091779.357526889] [aula02_759_timeout.observador_pose]: x=6.0584, y=6.0712, theta=0.7819 rad

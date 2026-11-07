@@ -1,0 +1,37 @@
+{
+  "source": "https://files.pythonhosted.org/packages/6e/89/f7a07dc961b60645dbbf42e80f2bc85ade7feb9a491b11a1e973aa00071f/nvidia_nccl_cu12-2.27.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+  "metadata_source": "https://pypi.org/pypi/nvidia-nccl-cu12/2.27.5/json",
+  "expected_sha256": "ad730cf15cb5d25fe849c6e6ca9eb5b76db16a80f13f425ac68d8e2e55624457",
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\ranges\\nvidia_nccl_cu12-2.27.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+  "started_utc": "2026-10-19T00:03:04.682497+00:00",
+  "prior_full_request": "Stopped only own Windows downloader after prolonged wait; incomplete file preserved in parent directory. Original WSL pip unchanged.",
+  "ranges": [
+    {
+      "start": 0,
+      "end": 4194303,
+      "elapsed_s": 31.655999999959022
+    },
+    {
+      "start": 4194304,
+      "end": 8388607,
+      "elapsed_s": 6.01600000000326
+    },
+    {
+      "start": 8388608,
+      "end": 12582911,
+      "elapsed_s": 23.57800000003772
+    },
+    {
+      "start": 12582912,
+      "end": 16777215,
+      "elapsed_s": 33.73399999999674
+    },
+    {
+      "start": 16777216,
+      "end": 20971519,
+      "elapsed_s": 47.96899999998277
+    }
+  ],
+  "bytes": 20971520,
+  "elapsed_s": 142.9529999999795
+}

@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-10-19T00:07:43.674237+00:00",
+  "command": [
+    "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv/bin/python",
+    "-m",
+    "pip",
+    "download",
+    "--disable-pip-version-check",
+    "--no-deps",
+    "--index-url",
+    "https://download.pytorch.org/whl/cu128",
+    "--dest",
+    "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse",
+    "torch==2.9.1+cu128",
+    "torchvision==0.24.1+cu128"
+  ],
+  "operation": "Download only; no installation or interruption of original pip",
+  "pid": 1257,
+  "returncode": -15,
+  "elapsed_s": 171.385733846,
+  "finished_utc": "2026-10-19T00:10:35.319465+00:00",
+  "wheels": []
+}

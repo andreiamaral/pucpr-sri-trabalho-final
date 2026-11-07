@@ -1,0 +1,41 @@
+{
+  "label": "initial_wsl_system_readonly",
+  "checked_utc": "2026-10-18T23:37:31.453669+00:00",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/usr/bin/python3",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": null,
+    "torchvision": null,
+    "ultralytics": null,
+    "numpy": "1.26.4",
+    "opencv-python": null,
+    "pillow": "10.2.0",
+    "onnxruntime-directml": null,
+    "onnxruntime-gpu": null,
+    "rclpy": "7.1.12"
+  },
+  "module_available": {
+    "torch": false,
+    "torchvision": false,
+    "ultralytics": false,
+    "numpy": true,
+    "cv2": true,
+    "rclpy": true
+  },
+  "disk": {
+    "total": 979824013312,
+    "used": 705763119104,
+    "free": 274060894208
+  },
+  "nvidia_smi": {
+    "command": [
+      "/usr/lib/wsl/lib/nvidia-smi",
+      "--query-gpu=name,driver_version,memory.total,memory.free,compute_cap",
+      "--format=csv,noheader"
+    ],
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 5080 Laptop GPU, 616.92, 16303 MiB, 16003 MiB, 12.0\n",
+    "stderr": ""
+  }
+}

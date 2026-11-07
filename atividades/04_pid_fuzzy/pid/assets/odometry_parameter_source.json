@@ -1,0 +1,9 @@
+{
+  "source_path": "/opt/ros/jazzy/share/webots_ros2_turtlebot/resource/ros2control.yml",
+  "sha256": "a03a1082e4ccd6b6a3bd358c7f228ce5cb467e781f34c780b9b5ee9b44c7a457",
+  "package_version": "ros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150",
+  "wheel_radius_m": 0.033,
+  "wheel_separation_nominal_m": 0.16,
+  "wheel_separation_multiplier": 1.112,
+  "wheel_separation_effective_m": 0.17792000000000002
+}

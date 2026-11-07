@@ -1,0 +1,2197 @@
+{
+  "info": {
+    "author": null,
+    "author_email": "Ligeng Zhu <ligeng.zhu+github@gmail.com>",
+    "bugtrack_url": null,
+    "classifiers": [
+      "Development Status :: 4 - Beta",
+      "Intended Audience :: Developers",
+      "Intended Audience :: Education",
+      "Intended Audience :: Science/Research",
+      "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+      "Operating System :: MacOS",
+      "Operating System :: Microsoft :: Windows",
+      "Operating System :: POSIX :: Linux",
+      "Programming Language :: Python :: 3",
+      "Programming Language :: Python :: 3.10",
+      "Programming Language :: Python :: 3.11",
+      "Programming Language :: Python :: 3.12",
+      "Programming Language :: Python :: 3.13",
+      "Programming Language :: Python :: 3.14",
+      "Programming Language :: Python :: 3.8",
+      "Programming Language :: Python :: 3.9",
+      "Topic :: Scientific/Engineering",
+      "Topic :: Scientific/Engineering :: Artificial Intelligence",
+      "Topic :: Scientific/Engineering :: Image Recognition",
+      "Topic :: Software Development"
+    ],
+    "description": "<a href=\"https://www.ultralytics.com\"><img src=\"https://raw.githubusercontent.com/ultralytics/assets/main/logo/Ultralytics_Logotype_Original.svg\" width=\"320\" alt=\"Ultralytics logo\"></a>\n\n[English](README.md) | [\u7b80\u4f53\u4e2d\u6587](README.zh-CN.md)\n\n# \ud83d\ude80 THOP: PyTorch-OpCounter\n\n[THOP](https://github.com/ultralytics/thop) profiles [PyTorch](https://pytorch.org/) models by counting Multiply-Accumulate Operations (MACs) and parameters. It is lightweight, easy to extend, and maintained by [Ultralytics](https://www.ultralytics.com).\n\n[![THOP CI](https://github.com/ultralytics/thop/actions/workflows/ci.yml/badge.svg)](https://github.com/ultralytics/thop/actions/workflows/ci.yml)\n[![Ultralytics Actions](https://github.com/ultralytics/thop/actions/workflows/format.yml/badge.svg)](https://github.com/ultralytics/thop/actions/workflows/format.yml)\n[![Ultralytics Discord](https://img.shields.io/discord/1089800235347353640?logo=discord&logoColor=white&label=Discord&color=blue)](https://discord.com/invite/ultralytics)\n[![Ultralytics Forums](https://img.shields.io/discourse/users?server=https%3A%2F%2Fcommunity.ultralytics.com&logo=discourse&label=Forums&color=blue)](https://community.ultralytics.com)\n[![Ultralytics Reddit](https://img.shields.io/reddit/subreddit-subscribers/ultralytics?style=flat&logo=reddit&logoColor=white&label=Reddit&color=blue)](https://www.reddit.com/r/ultralytics/)\n\n## \ud83d\udcc4 Description\n\nTHOP measures a model with one forward pass, making it useful for comparing architecture complexity before training or deployment. It includes counting rules for common convolutional, normalization, pooling, activation, linear, and recurrent layers, with support for custom rules.\n\n## \ud83d\udce6 Installation\n\n[![PyPI - Version](https://img.shields.io/pypi/v/ultralytics-thop?logo=pypi&logoColor=white)](https://pypi.org/project/ultralytics-thop/) [![Downloads](https://static.pepy.tech/badge/ultralytics-thop)](https://clickpy.clickhouse.com/dashboard/ultralytics-thop) [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/ultralytics-thop?logo=python&logoColor=gold)](https://pypi.org/project/ultralytics-thop/)\n\n```bash\npip install ultralytics-thop\n```\n\nTo install the latest development version:\n\n```bash\npip install --upgrade git+https://github.com/ultralytics/thop.git\n```\n\n## \ud83d\udee0\ufe0f How to Use\n\n### Basic Usage\n\nPass the model and a tuple of example inputs to `profile()`:\n\n```python\nimport torch\nfrom torchvision.models import resnet50\n\nfrom thop import profile\n\nmodel = resnet50()\ninputs = (torch.randn(1, 3, 224, 224),)\nmacs, params = profile(model, inputs=inputs)\n\nprint(f\"MACs: {macs}, Parameters: {params}\")\n# Expected output: MACs: 4133742592.0, Parameters: 25557032.0\n```\n\nFor image models, pass the target-size input and the model stride to estimate MACs from smaller stride-aligned\nprofiles. `profile()` retains a single-profile fast path for spatial-only models, fits two points when size-independent\noperations may be present, fits three points and checks a fourth when attention, functional products or `custom_ops`\nmay make the cost quadratic in image area, and falls back to the target input when the smaller inputs are unsuitable or\nno smaller than a quarter of it. Raise `min_cells` when the cost only takes its final form past some input width, e.g.\na decoder selecting a fixed number of queries from its anchors:\n\n```python\ninputs = (torch.randn(1, 3, 640, 640),)\nmacs, params = profile(model, inputs=inputs, stride=32)\n```\n\nCalls that omit `stride` retain the exact profiling behavior shown in the basic example.\n\nOn torch>=1.13, `profile()` also counts the products a forward runs functionally (`@`, `torch.matmul`, `torch.bmm`,\ntwo-operand `torch.einsum` and `scaled_dot_product_attention`), which no module hook observes, except inside a module\nwhose own counting rule already accounts for them.\n\n### Define Custom Rules for Third-Party Modules\n\nMap an unsupported module type to a forward-hook function. The hook receives the module, its inputs, and its output, then adds the operation count to `module.total_ops`. Parameters need no hook \u2014 they are read from the module tree. A rule covers subclasses of the type it is registered for, the nearest registered ancestor winning, so an entry for `nn.Conv2d` also counts an `nn.Conv2d` subclass. A subclass whose forward computes something different needs its own entry, or it is counted as its base.\n\n```python\nimport torch\nfrom torch import nn\n\nfrom thop import profile\n\n\ndef count_silu(module, inputs, output):\n    \"\"\"Count one operation per output element as a simple example.\"\"\"\n    module.total_ops += output.numel()\n\n\nmodel = nn.Sequential(nn.Conv2d(3, 64, 3, padding=1), nn.SiLU())\ninputs = (torch.randn(1, 3, 224, 224),)\nmacs, params = profile(model, inputs=inputs, custom_ops={nn.SiLU: count_silu})\n\nprint(f\"Custom MACs: {macs}, Parameters: {params}\")\n# Expected output: Custom MACs: 89915392.0, Parameters: 1792.0\n```\n\n### Improve Output Readability\n\nUse `clever_format()` to convert raw counts into human-readable values:\n\n```python\nimport torch\nfrom torchvision.models import resnet50\n\nfrom thop import clever_format, profile\n\nmodel = resnet50()\ninputs = (torch.randn(1, 3, 224, 224),)\nmacs, params = profile(model, inputs=inputs)\nmacs_readable, params_readable = clever_format([macs, params], \"%.3f\")\n\nprint(f\"Formatted MACs: {macs_readable}, Formatted Parameters: {params_readable}\")\n# Expected output: Formatted MACs: 4.134G, Formatted Parameters: 25.557M\n```\n\n## \ud83d\udcca Results of Recent Models\n\nThe following detection models were profiled at 640 \u00d7 640 from their fused architecture definitions using `ultralytics==8.4.106`. Install that version, then run `python benchmark/evaluate_famous_models.py` to reproduce the table without downloading model weights. FLOPs are often approximated as twice the MAC count.\n\n| Model                                                                  | size<br><sup>(pixels)</sup> | params<br><sup>(M)</sup> | MACs<br><sup>(B)</sup> |\n| ---------------------------------------------------------------------- | --------------------------- | ------------------------ | ---------------------- |\n| [YOLOv8n](https://platform.ultralytics.com/ultralytics/yolov8/yolov8n) | 640                         | 3.15                     | 4.37                   |\n| [YOLOv8s](https://platform.ultralytics.com/ultralytics/yolov8/yolov8s) | 640                         | 11.16                    | 14.30                  |\n| [YOLOv8m](https://platform.ultralytics.com/ultralytics/yolov8/yolov8m) | 640                         | 25.89                    | 39.47                  |\n| [YOLOv8l](https://platform.ultralytics.com/ultralytics/yolov8/yolov8l) | 640                         | 43.67                    | 82.57                  |\n| [YOLOv8x](https://platform.ultralytics.com/ultralytics/yolov8/yolov8x) | 640                         | 68.20                    | 128.90                 |\n| [YOLO11n](https://platform.ultralytics.com/ultralytics/yolo11/yolo11n) | 640                         | 2.62                     | 3.24                   |\n| [YOLO11s](https://platform.ultralytics.com/ultralytics/yolo11/yolo11s) | 640                         | 9.44                     | 10.73                  |\n| [YOLO11m](https://platform.ultralytics.com/ultralytics/yolo11/yolo11m) | 640                         | 20.09                    | 33.99                  |\n| [YOLO11l](https://platform.ultralytics.com/ultralytics/yolo11/yolo11l) | 640                         | 25.34                    | 43.46                  |\n| [YOLO11x](https://platform.ultralytics.com/ultralytics/yolo11/yolo11x) | 640                         | 56.92                    | 97.45                  |\n| [YOLO26n](https://platform.ultralytics.com/ultralytics/yolo26/yolo26n) | 640                         | 2.41                     | 2.68                   |\n| [YOLO26s](https://platform.ultralytics.com/ultralytics/yolo26/yolo26s) | 640                         | 9.50                     | 10.34                  |\n| [YOLO26m](https://platform.ultralytics.com/ultralytics/yolo26/yolo26m) | 640                         | 20.41                    | 34.09                  |\n| [YOLO26l](https://platform.ultralytics.com/ultralytics/yolo26/yolo26l) | 640                         | 24.81                    | 43.21                  |\n| [YOLO26x](https://platform.ultralytics.com/ultralytics/yolo26/yolo26x) | 640                         | 55.73                    | 96.93                  |\n\n## \ud83e\udd1d Contribute\n\nWe thrive on community collaboration! THOP wouldn't be the tool it is without contributions from developers like you. Please see our [Contributing Guide](https://docs.ultralytics.com/help/contributing) to get started. We also welcome your feedback\u2014share your experience by completing our [Survey](https://www.ultralytics.com/survey?utm_source=github&utm_medium=social&utm_campaign=Survey). A huge **Thank You** \ud83d\ude4f to everyone who contributes!\n\n<!-- SVG image from https://opencollective.com/ultralytics/contributors.svg?width=1280 -->\n\n[![Ultralytics open-source contributors](https://raw.githubusercontent.com/ultralytics/assets/main/im/image-contributors.png)](https://github.com/ultralytics/thop/graphs/contributors)\n\nWe look forward to your contributions to help make the Ultralytics ecosystem even better!\n\n## \ud83d\udcdc License\n\nUltralytics offers two licensing options to suit different needs:\n\n- **AGPL-3.0 License**: This [OSI-approved](https://opensource.org/license/agpl-3.0) open-source license is perfect for students, researchers, and enthusiasts. It encourages open collaboration and knowledge sharing. See the [LICENSE](https://github.com/ultralytics/thop/blob/main/LICENSE) file for full details.\n- **Ultralytics Enterprise License**: For development and production use, this license enables seamless integration of Ultralytics software and AI models into business products and services, including internal tools, automated workflows, and production deployments, bypassing the open-source requirements of AGPL-3.0. To get started, please contact us via [Ultralytics Licensing](https://www.ultralytics.com/license).\n\n## \ud83d\udcde Contact\n\nFor bug reports and feature requests related to THOP, please visit [GitHub Issues](https://github.com/ultralytics/thop/issues). For questions, discussions, and community support, join our active communities on [Discord](https://discord.com/invite/ultralytics), [Reddit](https://www.reddit.com/r/ultralytics/), and the [Ultralytics Community Forums](https://community.ultralytics.com). We're here to help with all things Ultralytics!\n\n<br>\n<div align=\"center\">\n  <a href=\"https://github.com/ultralytics\"><img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-social-github.png\" width=\"3%\" alt=\"Ultralytics GitHub\"></a>\n  <img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png\" width=\"3%\" alt=\"space\">\n  <a href=\"https://www.linkedin.com/company/ultralytics/\"><img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-social-linkedin.png\" width=\"3%\" alt=\"Ultralytics LinkedIn\"></a>\n  <img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png\" width=\"3%\" alt=\"space\">\n  <a href=\"https://twitter.com/ultralytics\"><img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-social-twitter.png\" width=\"3%\" alt=\"Ultralytics Twitter\"></a>\n  <img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png\" width=\"3%\" alt=\"space\">\n  <a href=\"https://www.youtube.com/ultralytics?sub_confirmation=1\"><img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-social-youtube.png\" width=\"3%\" alt=\"Ultralytics YouTube\"></a>\n  <img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png\" width=\"3%\" alt=\"space\">\n  <a href=\"https://www.tiktok.com/@ultralytics\"><img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-social-tiktok.png\" width=\"3%\" alt=\"Ultralytics TikTok\"></a>\n  <img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png\" width=\"3%\" alt=\"space\">\n  <a href=\"https://ultralytics.com/bilibili\"><img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-social-bilibili.png\" width=\"3%\" alt=\"Ultralytics BiliBili\"></a>\n  <img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png\" width=\"3%\" alt=\"space\">\n  <a href=\"https://discord.com/invite/ultralytics\"><img src=\"https://github.com/ultralytics/assets/raw/main/social/logo-social-discord.png\" width=\"3%\" alt=\"Ultralytics Discord\"></a>\n</div>\n",
+    "description_content_type": "text/markdown",
+    "docs_url": null,
+    "download_url": null,
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "dynamic": [
+      "License-File"
+    ],
+    "home_page": null,
+    "keywords": "FLOPs, PyTorch, Model Analysis",
+    "license": "AGPL-3.0",
+    "license_expression": null,
+    "license_files": [
+      "LICENSE"
+    ],
+    "maintainer": null,
+    "maintainer_email": "Ultralytics <hello@ultralytics.com>",
+    "name": "ultralytics-thop",
+    "package_url": "https://pypi.org/project/ultralytics-thop/",
+    "platform": null,
+    "project_url": "https://pypi.org/project/ultralytics-thop/",
+    "project_urls": {
+      "Bug Reports": "https://github.com/ultralytics/thop/issues",
+      "Changelog": "https://github.com/ultralytics/thop/releases",
+      "Documentation": "https://docs.ultralytics.com",
+      "Homepage": "https://ultralytics.com",
+      "Source": "https://github.com/ultralytics/thop"
+    },
+    "provides_extra": null,
+    "release_url": "https://pypi.org/project/ultralytics-thop/2.2.2/",
+    "requires_dist": [
+      "numpy",
+      "torch"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Ultralytics THOP package for fast computation of PyTorch model FLOPs and parameters.",
+    "version": "2.2.2",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 41678721,
+  "ownership": {
+    "organization": null,
+    "roles": [
+      {
+        "role": "Owner",
+        "user": "glenn-jocher"
+      }
+    ]
+  },
+  "releases": {
+    "0.0.1": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "3166f75b14a233e607ce883cd398860270bb8485e0fd460daeecbceaf1ef5feb"
+        },
+        "digests": {
+          "blake2b_256": "1894f08656f070cd93a035e2b6984d6b4754718ab51793f788fabb5a5cea38be",
+          "md5": "b581523f454a6e1eaddbaa02ebb277ff",
+          "sha256": "adc2b1ee1037a54e5d995e9a674796ee996434206f7fad1ee569e00e73ecac39"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.0.1-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "b581523f454a6e1eaddbaa02ebb277ff",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 39773,
+        "upload_time": "2024-05-31T18:51:33",
+        "upload_time_iso_8601": "2024-05-31T18:51:33.033932Z",
+        "url": "https://files.pythonhosted.org/packages/18/94/f08656f070cd93a035e2b6984d6b4754718ab51793f788fabb5a5cea38be/ultralytics_thop-0.0.1-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "ae22f7cb568aff9a00dc1d58bf7a78b25dfb51704f7de4fee201799b1de6533e",
+          "md5": "ad84cbb8f6e40279d5263b23ba0ac37f",
+          "sha256": "a6608d09e8b50da80315a56145520d1a41a9dbaf68059060438d0c814108b312"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.0.1.tar.gz",
+        "has_sig": false,
+        "md5_digest": "ad84cbb8f6e40279d5263b23ba0ac37f",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 52668,
+        "upload_time": "2024-05-31T18:51:34",
+        "upload_time_iso_8601": "2024-05-31T18:51:34.703007Z",
+        "url": "https://files.pythonhosted.org/packages/ae/22/f7cb568aff9a00dc1d58bf7a78b25dfb51704f7de4fee201799b1de6533e/ultralytics_thop-0.0.1.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.0.2": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "383204e4e8d52e7dff218ff5ed47355182059f255424f28383e0e53add0f9d43"
+        },
+        "digests": {
+          "blake2b_256": "2d32dffbf0e4b7f4a865598c0657ea177322329fc6079e5ca53e3219857f11b9",
+          "md5": "9b2a8095d53784a15b2439cf17bb3cf7",
+          "sha256": "b2e6716c4ae13624ba08d91e95358c400b3889baca86b6742ff49c04021e6ed0"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.0.2-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "9b2a8095d53784a15b2439cf17bb3cf7",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 42004,
+        "upload_time": "2024-05-31T19:00:21",
+        "upload_time_iso_8601": "2024-05-31T19:00:21.718739Z",
+        "url": "https://files.pythonhosted.org/packages/2d/32/dffbf0e4b7f4a865598c0657ea177322329fc6079e5ca53e3219857f11b9/ultralytics_thop-0.0.2-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "b59cde7aac39d3682a1d23d77b1e0aac3cb12b8a84a2a576f088c5e8829caa69",
+          "md5": "1e129356239eb6e0e28237267d85e68d",
+          "sha256": "b564c55ecc0ef54ac626309e115c3d263fb262ef57fd9efee25b5c2385ee7dee"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.0.2.tar.gz",
+        "has_sig": false,
+        "md5_digest": "1e129356239eb6e0e28237267d85e68d",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 54790,
+        "upload_time": "2024-05-31T19:00:37",
+        "upload_time_iso_8601": "2024-05-31T19:00:37.891469Z",
+        "url": "https://files.pythonhosted.org/packages/b5/9c/de7aac39d3682a1d23d77b1e0aac3cb12b8a84a2a576f088c5e8829caa69/ultralytics_thop-0.0.2.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.0.3": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "e2e77b743fc6e6d03b792b43c1d20673b7ee69ac03f26d8ba9c65bae8d1032ef"
+        },
+        "digests": {
+          "blake2b_256": "26b31366a17fe3b2ccc79711d78ef57de2f42639cfb74d168ebadd45460eb8ca",
+          "md5": "6c10354270a9f20e5bc05ab72ba48e97",
+          "sha256": "a991b176353c23dd0a25408f0e0dd06010a051fc54f272771cd69225b93aa4cf"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.0.3-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "6c10354270a9f20e5bc05ab72ba48e97",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 41994,
+        "upload_time": "2024-05-31T19:10:27",
+        "upload_time_iso_8601": "2024-05-31T19:10:27.493757Z",
+        "url": "https://files.pythonhosted.org/packages/26/b3/1366a17fe3b2ccc79711d78ef57de2f42639cfb74d168ebadd45460eb8ca/ultralytics_thop-0.0.3-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "0abbaedb9cef2e428525102e113af54450836353a53639109a0f918cacd60877",
+          "md5": "892a217d5849c6afe2443ed591c634ff",
+          "sha256": "9f188006da4da5efccbee683c3d2aeedb23ba6a151d4e9352126f2d1bec46ead"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.0.3.tar.gz",
+        "has_sig": false,
+        "md5_digest": "892a217d5849c6afe2443ed591c634ff",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 54791,
+        "upload_time": "2024-05-31T19:10:29",
+        "upload_time_iso_8601": "2024-05-31T19:10:29.414661Z",
+        "url": "https://files.pythonhosted.org/packages/0a/bb/aedb9cef2e428525102e113af54450836353a53639109a0f918cacd60877/ultralytics_thop-0.0.3.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.2.3": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "d39fb3b357e30ee6822ef1fc3de84bec5e301bbf5fe70cbc30dd9c335db70904"
+        },
+        "digests": {
+          "blake2b_256": "dfba5ff9fcdb0ef5bff6b03873dc764be23b6bf6a6517d4973184bcb63ac0cce",
+          "md5": "d8b5af1b01b6e7ef3b158fc3d39c36a7",
+          "sha256": "f9ecc81269f664230f88e30843064da90b652185e7cb750232124a471391eaf2"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.3-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "d8b5af1b01b6e7ef3b158fc3d39c36a7",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 29599,
+        "upload_time": "2024-05-31T20:00:44",
+        "upload_time_iso_8601": "2024-05-31T20:00:44.139817Z",
+        "url": "https://files.pythonhosted.org/packages/df/ba/5ff9fcdb0ef5bff6b03873dc764be23b6bf6a6517d4973184bcb63ac0cce/ultralytics_thop-0.2.3-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "4a3bec8d7a870a25e2ec74b445ff39a3a8c601a7d8dc694e0f0d0da653ffe90e",
+          "md5": "0979cb401d0a08b2c264474cab1770bc",
+          "sha256": "4e8775fe921c9bc213e887eeacbbeabf781b56c476691ccd2b275c8558853fb7"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.3.tar.gz",
+        "has_sig": false,
+        "md5_digest": "0979cb401d0a08b2c264474cab1770bc",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 31007,
+        "upload_time": "2024-05-31T20:00:45",
+        "upload_time_iso_8601": "2024-05-31T20:00:45.737172Z",
+        "url": "https://files.pythonhosted.org/packages/4a/3b/ec8d7a870a25e2ec74b445ff39a3a8c601a7d8dc694e0f0d0da653ffe90e/ultralytics_thop-0.2.3.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.2.4": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "8f261b4c6332192d4fe73264a834185fd61fa240400ca5f8f1fef7b74100e637"
+        },
+        "digests": {
+          "blake2b_256": "4d303d95c8b5ec76f70f41da712de7bf23d823cb08d2816d3a8b3b51dd053250",
+          "md5": "60dc946c45fcbd95718f89412fafd949",
+          "sha256": "32faa1157f34ba972cc978e14f4727ce75afbdb1779540c7ea1ce0d044770a41"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.4-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "60dc946c45fcbd95718f89412fafd949",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 29597,
+        "upload_time": "2024-05-31T20:27:00",
+        "upload_time_iso_8601": "2024-05-31T20:27:00.833013Z",
+        "url": "https://files.pythonhosted.org/packages/4d/30/3d95c8b5ec76f70f41da712de7bf23d823cb08d2816d3a8b3b51dd053250/ultralytics_thop-0.2.4-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "dcc049b2fb29e0276b3ca35f1e3c0145661e7e2fcc6fe8f282f71f7331acabc3",
+          "md5": "b09d9919124ddb6631f0d5392848d927",
+          "sha256": "91c29d786cb89fe231e40e7cef61ca09cdbe8a3fa051d781915a962819c0bff8"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.4.tar.gz",
+        "has_sig": false,
+        "md5_digest": "b09d9919124ddb6631f0d5392848d927",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 31004,
+        "upload_time": "2024-05-31T20:27:02",
+        "upload_time_iso_8601": "2024-05-31T20:27:02.722734Z",
+        "url": "https://files.pythonhosted.org/packages/dc/c0/49b2fb29e0276b3ca35f1e3c0145661e7e2fcc6fe8f282f71f7331acabc3/ultralytics_thop-0.2.4.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.2.5": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "bf9b58c758cb8ac6badccead52f1e6dd3d392a667fde67c0057969ca65262bb3"
+        },
+        "digests": {
+          "blake2b_256": "076ec77af63ce3f3c1a87a0857af1e82ec4a7c5cb92e4e7423b146df336dd10d",
+          "md5": "11436b7cd5e6fcae0f6e5e551990dccc",
+          "sha256": "8dda962848b4d1599f71e7194485d01ff803aaacc478319828601d0d70e008b4"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.5-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "11436b7cd5e6fcae0f6e5e551990dccc",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25714,
+        "upload_time": "2024-06-01T01:43:30",
+        "upload_time_iso_8601": "2024-06-01T01:43:30.853811Z",
+        "url": "https://files.pythonhosted.org/packages/07/6e/c77af63ce3f3c1a87a0857af1e82ec4a7c5cb92e4e7423b146df336dd10d/ultralytics_thop-0.2.5-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "a0ec962479f8f7287b820ba39fc83297bba2e584a19f660008df5011063d1b96",
+          "md5": "c16d1fdc9283c747944d569873e2015e",
+          "sha256": "8399fa4721454d9933d41302c73c70d96ce105ee8de423e1c27d5f80ec5a480a"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.5.tar.gz",
+        "has_sig": false,
+        "md5_digest": "c16d1fdc9283c747944d569873e2015e",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 27961,
+        "upload_time": "2024-06-01T01:43:32",
+        "upload_time_iso_8601": "2024-06-01T01:43:32.213801Z",
+        "url": "https://files.pythonhosted.org/packages/a0/ec/962479f8f7287b820ba39fc83297bba2e584a19f660008df5011063d1b96/ultralytics_thop-0.2.5.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.2.6": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "b641537ca73c6124ee83b01ba625836798f9b81ad6d75a222dd81573a72432ba"
+        },
+        "digests": {
+          "blake2b_256": "0a431a5bed1eca77a4aa8a3d78147de1d81cd5a6e15f27acfdfc7f06a7acbe16",
+          "md5": "eb56b5fc06914ba1b3ccabae9db82069",
+          "sha256": "97296262c1d98e716aa2e04bd0dbefcef8792dbd89f9549bc9245a6c3813f38f"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.6-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "eb56b5fc06914ba1b3ccabae9db82069",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25792,
+        "upload_time": "2024-06-01T16:09:49",
+        "upload_time_iso_8601": "2024-06-01T16:09:49.514807Z",
+        "url": "https://files.pythonhosted.org/packages/0a/43/1a5bed1eca77a4aa8a3d78147de1d81cd5a6e15f27acfdfc7f06a7acbe16/ultralytics_thop-0.2.6-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "496e02854a31a1e964afa4df27cb7460d00dce89f0afdc2f4c625d785294c3f5",
+          "md5": "905f1c748647bd5bbe91c144d9ccf89d",
+          "sha256": "6dd8e1a9e57b643321237baaddac079aadf1c1cad2275076b8c9572965eb670d"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.6.tar.gz",
+        "has_sig": false,
+        "md5_digest": "905f1c748647bd5bbe91c144d9ccf89d",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28109,
+        "upload_time": "2024-06-01T16:09:51",
+        "upload_time_iso_8601": "2024-06-01T16:09:51.384744Z",
+        "url": "https://files.pythonhosted.org/packages/49/6e/02854a31a1e964afa4df27cb7460d00dce89f0afdc2f4c625d785294c3f5/ultralytics_thop-0.2.6.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.2.7": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "ed4ddcb9341e3fc21730004d0977665f3bce39af368a76be1cf6e078d9040f02"
+        },
+        "digests": {
+          "blake2b_256": "94b28279f18815e66a7af55531a3c1a4470478c122073b208a82fc9d41db2294",
+          "md5": "45ce5b68f46908318cf06d9b8f43fa8b",
+          "sha256": "520b19f64849ba9b5c3ff356d476b24d1f07fbfce88f9e937881b5417e61fecb"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.7-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "45ce5b68f46908318cf06d9b8f43fa8b",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25792,
+        "upload_time": "2024-06-03T01:35:59",
+        "upload_time_iso_8601": "2024-06-03T01:35:59.640090Z",
+        "url": "https://files.pythonhosted.org/packages/94/b2/8279f18815e66a7af55531a3c1a4470478c122073b208a82fc9d41db2294/ultralytics_thop-0.2.7-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "5f6d542e8ce0034239a65c1244e39c8de1789aa0418c234fe56cb037310f98f4",
+          "md5": "9899a22151a61e414a5ac015e7b53fa9",
+          "sha256": "60f61caf7f27c47c0d18e2fcee7af014fa82b57a67a74d3e3a54889c89ae6d9b"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.7.tar.gz",
+        "has_sig": false,
+        "md5_digest": "9899a22151a61e414a5ac015e7b53fa9",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28111,
+        "upload_time": "2024-06-03T01:36:01",
+        "upload_time_iso_8601": "2024-06-03T01:36:01.835295Z",
+        "url": "https://files.pythonhosted.org/packages/5f/6d/542e8ce0034239a65c1244e39c8de1789aa0418c234fe56cb037310f98f4/ultralytics_thop-0.2.7.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.2.8": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "ac819068bbffceb07a281faa777e59f4bf228172c77fac5a6f831c5bc77e6219"
+        },
+        "digests": {
+          "blake2b_256": "7441671bfcf894a2956f5acec1a44b7b556e4b60e01da461cde8bd97aff22fa7",
+          "md5": "717ca25630f494d4ce4d8a31a1c77769",
+          "sha256": "5bf81f9f359496ca3dbd7f53822c57f973b31dde1c79d7aa8281dc29ea1d7fd3"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.8-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "717ca25630f494d4ce4d8a31a1c77769",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25786,
+        "upload_time": "2024-06-09T23:23:33",
+        "upload_time_iso_8601": "2024-06-09T23:23:33.751310Z",
+        "url": "https://files.pythonhosted.org/packages/74/41/671bfcf894a2956f5acec1a44b7b556e4b60e01da461cde8bd97aff22fa7/ultralytics_thop-0.2.8-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "7d800aa7ed1406e2a23cd153773185ede9db2954a49e90b9657ed0483b92992b",
+          "md5": "93a848bf28687bada93246a62b384c02",
+          "sha256": "92910fd908c06625a4a8c28ab84e2ca904abfd055b14f08dad76707d0c64797c"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.8.tar.gz",
+        "has_sig": false,
+        "md5_digest": "93a848bf28687bada93246a62b384c02",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28109,
+        "upload_time": "2024-06-09T23:23:35",
+        "upload_time_iso_8601": "2024-06-09T23:23:35.322567Z",
+        "url": "https://files.pythonhosted.org/packages/7d/80/0aa7ed1406e2a23cd153773185ede9db2954a49e90b9657ed0483b92992b/ultralytics_thop-0.2.8.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.2.9": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "e0323740fc147cec450979bb23fbfc622fca244ec265358411552bee2ddc243d"
+        },
+        "digests": {
+          "blake2b_256": "ffbdbd16953abb1c161b5acadfb41357fdbba615e64686159e86900040239108",
+          "md5": "c05340b9d0815aab7450772d5b68f635",
+          "sha256": "f8df1e278ccd98df2165c32a0989237bcb554a0606b9310c2dab03bf8bcac131"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.9-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "c05340b9d0815aab7450772d5b68f635",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25729,
+        "upload_time": "2024-06-16T19:45:55",
+        "upload_time_iso_8601": "2024-06-16T19:45:55.832474Z",
+        "url": "https://files.pythonhosted.org/packages/ff/bd/bd16953abb1c161b5acadfb41357fdbba615e64686159e86900040239108/ultralytics_thop-0.2.9-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "db0c11336187640e0ca8064e60daa482990c38b75feabbbf1a207dc5b88319f6",
+          "md5": "16be7f849b577eb16bcc788033cdce8a",
+          "sha256": "825ccbf8bed5fc03136f518325c71e7485448cfae87d25a0d297b8bb39ac4593"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-0.2.9.tar.gz",
+        "has_sig": false,
+        "md5_digest": "16be7f849b577eb16bcc788033cdce8a",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28084,
+        "upload_time": "2024-06-16T19:45:57",
+        "upload_time_iso_8601": "2024-06-16T19:45:57.532301Z",
+        "url": "https://files.pythonhosted.org/packages/db/0c/11336187640e0ca8064e60daa482990c38b75feabbbf1a207dc5b88319f6/ultralytics_thop-0.2.9.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.0": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "25db2b18bc4675fa93d719d9b266b3e5e8d27091b900b9535631388cdab0c50b"
+        },
+        "digests": {
+          "blake2b_256": "8976158d54ca16241e9d7007b89966ec952d224132b99f3a6a669fce5517a8a8",
+          "md5": "83d3cbd11b1bb08ffd91d9cb40e197f9",
+          "sha256": "a3432c5e6f3f5f45470bdcaa7e90bc3a0b7a65a9c9896bd83f381b8fc9030ee9"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.0-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "83d3cbd11b1bb08ffd91d9cb40e197f9",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25726,
+        "upload_time": "2024-06-16T19:54:54",
+        "upload_time_iso_8601": "2024-06-16T19:54:54.558421Z",
+        "url": "https://files.pythonhosted.org/packages/89/76/158d54ca16241e9d7007b89966ec952d224132b99f3a6a669fce5517a8a8/ultralytics_thop-2.0.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "70dd9484a327fa4cd9ff00c617c94815441b1a45ec227fe7a8f20adf64d66b9e",
+          "md5": "b347dd464984b7f8dc3f887abef31ff3",
+          "sha256": "49ee1f2c37d92e2e03b407c610e7184dc3dea68aa3d9127d2694ca1ea4120889"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.0.tar.gz",
+        "has_sig": false,
+        "md5_digest": "b347dd464984b7f8dc3f887abef31ff3",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28088,
+        "upload_time": "2024-06-16T19:54:56",
+        "upload_time_iso_8601": "2024-06-16T19:54:56.124764Z",
+        "url": "https://files.pythonhosted.org/packages/70/dd/9484a327fa4cd9ff00c617c94815441b1a45ec227fe7a8f20adf64d66b9e/ultralytics_thop-2.0.0.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.1": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "0a48f9c14c37ebb8d37081b49c3488ce801a176b7198a2632cbba1a54deeb818"
+        },
+        "digests": {
+          "blake2b_256": "3098d4a77dc7e0c230284bcf919a064751ac93e5b5a4ddb268d11edda9ea60d5",
+          "md5": "b7d58968023e8b197be326183cc1d6c9",
+          "sha256": "c95585b3a859263111e999ac97f33bfd8128123168ef3d88a8ca8ad09bc07871"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.1-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "b7d58968023e8b197be326183cc1d6c9",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25977,
+        "upload_time": "2024-08-17T18:18:10",
+        "upload_time_iso_8601": "2024-08-17T18:18:10.105460Z",
+        "url": "https://files.pythonhosted.org/packages/30/98/d4a77dc7e0c230284bcf919a064751ac93e5b5a4ddb268d11edda9ea60d5/ultralytics_thop-2.0.1-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "d5acaec28f35bbef11d5e6e9efc47ac4c5aae055c07eea8ba2764d2e3cff013f",
+          "md5": "5144ebae363d231dd29a86d389569f22",
+          "sha256": "eb235f4c66a2bdd06c04ea795071ff3c39b93e321497824f11e11744228dee00"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.1.tar.gz",
+        "has_sig": false,
+        "md5_digest": "5144ebae363d231dd29a86d389569f22",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28441,
+        "upload_time": "2024-08-17T18:18:11",
+        "upload_time_iso_8601": "2024-08-17T18:18:11.561429Z",
+        "url": "https://files.pythonhosted.org/packages/d5/ac/aec28f35bbef11d5e6e9efc47ac4c5aae055c07eea8ba2764d2e3cff013f/ultralytics_thop-2.0.1.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.10": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "4c163b7660f7d78a0a35fd910daf6474d69170693950c63a66a9cea31e6b5c1c"
+        },
+        "digests": {
+          "blake2b_256": "59016758cc0854af163f9377e78462ede799b8abe7f0cb6bbb45bf4035088c16",
+          "md5": "b536f95c29909403e93a078793e83df0",
+          "sha256": "bc833ee2716d52e1d01d235a345e301fbb052c1d2c4a2a8e729150dd9a94dc3a"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.10-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "b536f95c29909403e93a078793e83df0",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26081,
+        "upload_time": "2024-10-29T21:39:24",
+        "upload_time_iso_8601": "2024-10-29T21:39:24.109362Z",
+        "url": "https://files.pythonhosted.org/packages/59/01/6758cc0854af163f9377e78462ede799b8abe7f0cb6bbb45bf4035088c16/ultralytics_thop-2.0.10-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "0d8e3cd6e76afaa134817146c93fa0f59abe2f9599557450df96b314d5d36536",
+          "md5": "85c6ffd2cf13aca4a298dd8327d0bc84",
+          "sha256": "abbbf8597a95563e0be3effa98871dfbc421381e578c24f76734d0b62389ff9a"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.10.tar.gz",
+        "has_sig": false,
+        "md5_digest": "85c6ffd2cf13aca4a298dd8327d0bc84",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28756,
+        "upload_time": "2024-10-29T21:39:25",
+        "upload_time_iso_8601": "2024-10-29T21:39:25.627352Z",
+        "url": "https://files.pythonhosted.org/packages/0d/8e/3cd6e76afaa134817146c93fa0f59abe2f9599557450df96b314d5d36536/ultralytics_thop-2.0.10.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.11": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "f6a3c510cce34d34393184046fa998f16b5f35abe428f77131a1f0afbb172e79"
+        },
+        "digests": {
+          "blake2b_256": "d7ec3650362c6cd72f0a2a9d840cbe7a136ceea6e06b02bb7088a4f436accc5c",
+          "md5": "5cce9c2143dc0850cb998cf2d5dc5c8a",
+          "sha256": "49da8b32362a3c3d95cbb89d49311c5ab7f1e5af96a27ded6212a62b2db8549f"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.11-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "5cce9c2143dc0850cb998cf2d5dc5c8a",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26080,
+        "upload_time": "2024-11-07T14:35:28",
+        "upload_time_iso_8601": "2024-11-07T14:35:28.979692Z",
+        "url": "https://files.pythonhosted.org/packages/d7/ec/3650362c6cd72f0a2a9d840cbe7a136ceea6e06b02bb7088a4f436accc5c/ultralytics_thop-2.0.11-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "1f87372e7a1beea2ed84b05a7b096f86ca67cb9a945337923ca6be6f80d4a200",
+          "md5": "d3e7e7f77eae1aab11d7ff192c187875",
+          "sha256": "1be3b6176231479d478b4591ee098368ee04249013123ef9cbd043b9d3a15ddd"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.11.tar.gz",
+        "has_sig": false,
+        "md5_digest": "d3e7e7f77eae1aab11d7ff192c187875",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28765,
+        "upload_time": "2024-11-07T14:35:31",
+        "upload_time_iso_8601": "2024-11-07T14:35:31.057892Z",
+        "url": "https://files.pythonhosted.org/packages/1f/87/372e7a1beea2ed84b05a7b096f86ca67cb9a945337923ca6be6f80d4a200/ultralytics_thop-2.0.11.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.12": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "6d8c237714b099b3f3fb491864c10a8f7cd3d26247070e69c9d72ee070f3cd09"
+        },
+        "digests": {
+          "blake2b_256": "c36a6d31e65cf396a04b89f6f94386cbc5e843588dcca1ed0c634f455334b3c0",
+          "md5": "af1cacadf405862f70d7b05562937245",
+          "sha256": "094e713cb019fee240b381c22a2c1c739ea155d48f8d516275deb10460e9246f"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.12-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "af1cacadf405862f70d7b05562937245",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26085,
+        "upload_time": "2024-11-19T09:50:27",
+        "upload_time_iso_8601": "2024-11-19T09:50:27.735378Z",
+        "url": "https://files.pythonhosted.org/packages/c3/6a/6d31e65cf396a04b89f6f94386cbc5e843588dcca1ed0c634f455334b3c0/ultralytics_thop-2.0.12-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "73459685fce351cf79dfae857b0ca08c18587e82b621cfe702a1558c383a0493",
+          "md5": "da7330599c6a6009c1a9d9a6a854dff9",
+          "sha256": "335860c10191c5b33970eb1f5eb7e472c197095f3a99cfb54687b395171d642d"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.12.tar.gz",
+        "has_sig": false,
+        "md5_digest": "da7330599c6a6009c1a9d9a6a854dff9",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28761,
+        "upload_time": "2024-11-19T09:50:28",
+        "upload_time_iso_8601": "2024-11-19T09:50:28.981536Z",
+        "url": "https://files.pythonhosted.org/packages/73/45/9685fce351cf79dfae857b0ca08c18587e82b621cfe702a1558c383a0493/ultralytics_thop-2.0.12.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.13": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "ec71fda3a0c44b614d5824642be22d05c7403665e3d24f2fec8f299caf34c46c"
+        },
+        "digests": {
+          "blake2b_256": "4a87bfd5285f27c23eeec0f609e814a06fc6c7389f37d8703d98e646a9c5fdc3",
+          "md5": "64ed104b579ac4f308be1aa1f367c4e4",
+          "sha256": "00a2e9916eeb90bfc842f749156c96ad4c25f7c2202ce1889f1e5207781ebf92"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.13-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "64ed104b579ac4f308be1aa1f367c4e4",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26085,
+        "upload_time": "2024-12-08T16:48:24",
+        "upload_time_iso_8601": "2024-12-08T16:48:24.881544Z",
+        "url": "https://files.pythonhosted.org/packages/4a/87/bfd5285f27c23eeec0f609e814a06fc6c7389f37d8703d98e646a9c5fdc3/ultralytics_thop-2.0.13-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "0b88cb42ff5486c7fb3e5044b65a405d920060af52b7d0de20d06021e7ce80e7",
+          "md5": "983f3a8de46e4679bff5d442a2c8995a",
+          "sha256": "afd71619b61aa1d11858d69fff29c1c1e438a1c76bc274e0eaa040548627c384"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.13.tar.gz",
+        "has_sig": false,
+        "md5_digest": "983f3a8de46e4679bff5d442a2c8995a",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28768,
+        "upload_time": "2024-12-08T16:48:26",
+        "upload_time_iso_8601": "2024-12-08T16:48:26.163863Z",
+        "url": "https://files.pythonhosted.org/packages/0b/88/cb42ff5486c7fb3e5044b65a405d920060af52b7d0de20d06021e7ce80e7/ultralytics_thop-2.0.13.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.14": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "2afcbf9caaa7a65e6cec00707d54c0d5205b798868be8958416cb7b0e9415ebd"
+        },
+        "digests": {
+          "blake2b_256": "a610251f036b4c5d77249f9a119cc89dafe8745dc1ad1f1a5f06b6a3988ca454",
+          "md5": "a1f8d6e8a5b9df4cb1eb1316d3bdda39",
+          "sha256": "720b421e2459179fee21ec8f730d242a20774cd4b0a00a58d02351a39ec3881c"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.14-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "a1f8d6e8a5b9df4cb1eb1316d3bdda39",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26517,
+        "upload_time": "2025-01-16T21:38:04",
+        "upload_time_iso_8601": "2025-01-16T21:38:04.722696Z",
+        "url": "https://files.pythonhosted.org/packages/a6/10/251f036b4c5d77249f9a119cc89dafe8745dc1ad1f1a5f06b6a3988ca454/ultralytics_thop-2.0.14-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "c2d8e43a8bfcb03ff036119d098a7ea27be9f0adb715543ed6bd83b16cda83dc",
+          "md5": "aad453c47b130ad23bda240f09b51545",
+          "sha256": "38ebfdbd3cd8dafdc3d26ec3a7d4f604fbeed5e69a74e61a48060b39736c945c"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.14.tar.gz",
+        "has_sig": false,
+        "md5_digest": "aad453c47b130ad23bda240f09b51545",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28793,
+        "upload_time": "2025-01-16T21:38:06",
+        "upload_time_iso_8601": "2025-01-16T21:38:06.290502Z",
+        "url": "https://files.pythonhosted.org/packages/c2/d8/e43a8bfcb03ff036119d098a7ea27be9f0adb715543ed6bd83b16cda83dc/ultralytics_thop-2.0.14.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.15": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "f2944b0a6df6e5c4c71d2a7280bbb40e598ff1747dad047eab0cad2c9e0f613c"
+        },
+        "digests": {
+          "blake2b_256": "019b155181b98afe9f97e12bd1a7194778c77f3781450c57d6d18a07a878da19",
+          "md5": "b50ef5e782cf7a7f579b495cec66c9fb",
+          "sha256": "d643e074754c154a4cb8e97190f00ce57c999b8b6e756d780d730dc3a1e51ef6"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.15-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "b50ef5e782cf7a7f579b495cec66c9fb",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 28657,
+        "upload_time": "2025-08-04T07:51:36",
+        "upload_time_iso_8601": "2025-08-04T07:51:36.434135Z",
+        "url": "https://files.pythonhosted.org/packages/01/9b/155181b98afe9f97e12bd1a7194778c77f3781450c57d6d18a07a878da19/ultralytics_thop-2.0.15-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "e31ecb9e0f59788a93a733b1f9ff182201db2b5bd036303b5b4f423743100b81",
+          "md5": "4ea9a22613a6c2fc7fe6d23e81722ef7",
+          "sha256": "1bcf05dc0172045ce3da289f9125b36f999f5225596cb69fe12e09e139896e41"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.15.tar.gz",
+        "has_sig": false,
+        "md5_digest": "4ea9a22613a6c2fc7fe6d23e81722ef7",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 33036,
+        "upload_time": "2025-08-04T07:51:37",
+        "upload_time_iso_8601": "2025-08-04T07:51:37.940889Z",
+        "url": "https://files.pythonhosted.org/packages/e3/1e/cb9e0f59788a93a733b1f9ff182201db2b5bd036303b5b4f423743100b81/ultralytics_thop-2.0.15.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.16": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "1162612850a20e0374b6e5dea71cb4985f59fdbc5bcce60663375d156c6a2bf9"
+        },
+        "digests": {
+          "blake2b_256": "8b0445d2ee4c85d73c8d26ef360514f0ccd310956c4258858fe2306149901b9b",
+          "md5": "38a66e66bff5eeb8943239870e9d7b39",
+          "sha256": "772a71dfb706fe817bd662a6751a23693efa066938f58ea57772df14617818fe"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.16-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "38a66e66bff5eeb8943239870e9d7b39",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 28727,
+        "upload_time": "2025-08-20T12:07:25",
+        "upload_time_iso_8601": "2025-08-20T12:07:25.056347Z",
+        "url": "https://files.pythonhosted.org/packages/8b/04/45d2ee4c85d73c8d26ef360514f0ccd310956c4258858fe2306149901b9b/ultralytics_thop-2.0.16-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "abb38e0a6bce52976250dd650b340aab6e80b6020e28bf2095d88636149fbcfe",
+          "md5": "a0e4abe60e4e7ff0517781392fa0c9c7",
+          "sha256": "b09d8bdd2ced3d831e9905ed843e742298b967c8445aa56d960264a7f1209672"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.16.tar.gz",
+        "has_sig": false,
+        "md5_digest": "a0e4abe60e4e7ff0517781392fa0c9c7",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 34269,
+        "upload_time": "2025-08-20T12:07:26",
+        "upload_time_iso_8601": "2025-08-20T12:07:26.560220Z",
+        "url": "https://files.pythonhosted.org/packages/ab/b3/8e0a6bce52976250dd650b340aab6e80b6020e28bf2095d88636149fbcfe/ultralytics_thop-2.0.16.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.17": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "bc750e4ac5eb9dc49f38233627b7502dc6b287e7c7543c19655578d2678aef21"
+        },
+        "digests": {
+          "blake2b_256": "b702de5b1f012a9eb319fdd724049902d7b6886b694c281059e5d734296b74af",
+          "md5": "e50de4687647e0c74faa4a7393511847",
+          "sha256": "36ba7bd297b26cfd193531f4b8f42075ecf2059d9c0f04907521fee1db94e8c7"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.17-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "e50de4687647e0c74faa4a7393511847",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 28946,
+        "upload_time": "2025-09-03T14:05:34",
+        "upload_time_iso_8601": "2025-09-03T14:05:34.013199Z",
+        "url": "https://files.pythonhosted.org/packages/b7/02/de5b1f012a9eb319fdd724049902d7b6886b694c281059e5d734296b74af/ultralytics_thop-2.0.17-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "bfdbc4ad478cd83b64bab1c32796dd5b1bf886f80917715225e78c19fd53b1b9",
+          "md5": "831ee72450541534d3e3f4b35f3f916b",
+          "sha256": "f4572aeb7236939f35c72f966e4e0c3d42fd433ae2974d816865d43e29dc981b"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.17.tar.gz",
+        "has_sig": false,
+        "md5_digest": "831ee72450541534d3e3f4b35f3f916b",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 34530,
+        "upload_time": "2025-09-03T14:05:35",
+        "upload_time_iso_8601": "2025-09-03T14:05:35.191108Z",
+        "url": "https://files.pythonhosted.org/packages/bf/db/c4ad478cd83b64bab1c32796dd5b1bf886f80917715225e78c19fd53b1b9/ultralytics_thop-2.0.17.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.18": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "6efcb3878021acf8fc43ccab6cf48d05ee270c6c13cd9f474a580a0c6359bf37"
+        },
+        "digests": {
+          "blake2b_256": "7fc7fb42228bb05473d248c110218ffb8b1ad2f76728ed8699856e5af21112ad",
+          "md5": "51a6c932ea4b8a7b58b50f616469dc5e",
+          "sha256": "2bb44851ad224b116c3995b02dd5e474a5ccf00acf237fe0edb9e1506ede04ec"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.18-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "51a6c932ea4b8a7b58b50f616469dc5e",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 28941,
+        "upload_time": "2025-10-29T16:58:12",
+        "upload_time_iso_8601": "2025-10-29T16:58:12.093228Z",
+        "url": "https://files.pythonhosted.org/packages/7f/c7/fb42228bb05473d248c110218ffb8b1ad2f76728ed8699856e5af21112ad/ultralytics_thop-2.0.18-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "1f6321a32e1facfeee245dbdfb7b4669faf7a36ff7c00b50987932bdab126f4b",
+          "md5": "2944ff596099b87ea759fe81a036c801",
+          "sha256": "21103bcd39cc9928477dc3d9374561749b66a1781b35f46256c8d8c4ac01d9cf"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.18.tar.gz",
+        "has_sig": false,
+        "md5_digest": "2944ff596099b87ea759fe81a036c801",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 34557,
+        "upload_time": "2025-10-29T16:58:13",
+        "upload_time_iso_8601": "2025-10-29T16:58:13.526232Z",
+        "url": "https://files.pythonhosted.org/packages/1f/63/21a32e1facfeee245dbdfb7b4669faf7a36ff7c00b50987932bdab126f4b/ultralytics_thop-2.0.18.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.19": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "3f26cee31ad07e1ea32856d2595f7e083adf7a2cb190278dce23701c0b6a43db"
+        },
+        "digests": {
+          "blake2b_256": "6a74af3e40919305f16968ea3ab88d84b511d710dd281eb5dafaf4897579dd22",
+          "md5": "9a7358fcdcc83d55c917d237a41d8490",
+          "sha256": "a180baeb3b83f0f2ad3f3572338cef406b221a57c6d10ca09cfd90f9c892a739"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.19-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "9a7358fcdcc83d55c917d237a41d8490",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 28952,
+        "upload_time": "2026-04-24T12:21:22",
+        "upload_time_iso_8601": "2026-04-24T12:21:22.207102Z",
+        "url": "https://files.pythonhosted.org/packages/6a/74/af3e40919305f16968ea3ab88d84b511d710dd281eb5dafaf4897579dd22/ultralytics_thop-2.0.19-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "09ab1cc7edfd5241ed9abb2e8ee0d5088d2800c989df9baa43e05706a87f765b",
+          "md5": "827a8e80a84d76087deb3f321d839bd0",
+          "sha256": "df547d93ebdec4c9d2a9375f2e21d483547a462c08814e8810dc73498dd29ba9"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.19.tar.gz",
+        "has_sig": false,
+        "md5_digest": "827a8e80a84d76087deb3f321d839bd0",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 34665,
+        "upload_time": "2026-04-24T12:21:23",
+        "upload_time_iso_8601": "2026-04-24T12:21:23.844251Z",
+        "url": "https://files.pythonhosted.org/packages/09/ab/1cc7edfd5241ed9abb2e8ee0d5088d2800c989df9baa43e05706a87f765b/ultralytics_thop-2.0.19.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.2": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "fbd8b333c49a9aae8f18111dcb71f456e0ccfa58193eee7aaa4aac2e93d85142"
+        },
+        "digests": {
+          "blake2b_256": "9e654783c74eebf34bd26984338629178a5bb859beff2b58dafa8e2bfc6f79e0",
+          "md5": "614caffda5cbe711a6484cb026e5b0d4",
+          "sha256": "f8b991c13b78094ac7e8790f3b1c368f87994dd46bcb7e223c34bf881f48e33a"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.2-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "614caffda5cbe711a6484cb026e5b0d4",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25978,
+        "upload_time": "2024-08-17T18:23:15",
+        "upload_time_iso_8601": "2024-08-17T18:23:15.934435Z",
+        "url": "https://files.pythonhosted.org/packages/9e/65/4783c74eebf34bd26984338629178a5bb859beff2b58dafa8e2bfc6f79e0/ultralytics_thop-2.0.2-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "906208f9ee32d177fe7c8d9eb58e336e3eb36fbd06fd84d45879f746c5fe502d",
+          "md5": "bebf0946904f53b583606fdd50b7c766",
+          "sha256": "88e58333a94e5542e3d7a3dfee27eece68eb12643fc5a807ed73c4330379fcef"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.2.tar.gz",
+        "has_sig": false,
+        "md5_digest": "bebf0946904f53b583606fdd50b7c766",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28446,
+        "upload_time": "2024-08-17T18:23:17",
+        "upload_time_iso_8601": "2024-08-17T18:23:17.459830Z",
+        "url": "https://files.pythonhosted.org/packages/90/62/08f9ee32d177fe7c8d9eb58e336e3eb36fbd06fd84d45879f746c5fe502d/ultralytics_thop-2.0.2.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.20": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "4d36c232f79666efaa67b230da283efae4a2848c5c31641d892b65dafce9bce2"
+        },
+        "digests": {
+          "blake2b_256": "0ea95441a28af447c0ffe193f1f42dfebe2a518ab3e160e9e0d164e8901edead",
+          "md5": "e0eea00930214b2e3693728e21355687",
+          "sha256": "ef1b326404aeb10954f50db58982ec8dcab5946ee04a9b10e1107ec7ba4d5c22"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.20-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "e0eea00930214b2e3693728e21355687",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 28954,
+        "upload_time": "2026-06-06T11:42:40",
+        "upload_time_iso_8601": "2026-06-06T11:42:40.796691Z",
+        "url": "https://files.pythonhosted.org/packages/0e/a9/5441a28af447c0ffe193f1f42dfebe2a518ab3e160e9e0d164e8901edead/ultralytics_thop-2.0.20-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "98c6d25cb53e141242f74950744179c21b8798bb09b9e7161465ecda4f577ddf",
+          "md5": "a5c2a3719ad365c081c91446d1c6144c",
+          "sha256": "f3595e0d8c6fd0b9f62fc2cd9be921755e2649a05c34f1fabaea0bff7295d641"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.20.tar.gz",
+        "has_sig": false,
+        "md5_digest": "a5c2a3719ad365c081c91446d1c6144c",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 34682,
+        "upload_time": "2026-06-06T11:42:42",
+        "upload_time_iso_8601": "2026-06-06T11:42:42.184708Z",
+        "url": "https://files.pythonhosted.org/packages/98/c6/d25cb53e141242f74950744179c21b8798bb09b9e7161465ecda4f577ddf/ultralytics_thop-2.0.20.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.21": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "19b951f81b5c4b364dd558a6b483e907b7fe9c0f1a9d79de46cd9f9633dd58eb"
+        },
+        "digests": {
+          "blake2b_256": "a8934bb06f1b73e78880e7326cffea46512fb1d7db9224b14bea108aa1dfec70",
+          "md5": "04bf19c02332031b02a7f929957461db",
+          "sha256": "5cd0efb976ee356507b8775e424bde1f2ba06ad619c241b382cb78bec38c902a"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.21-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "04bf19c02332031b02a7f929957461db",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 29048,
+        "upload_time": "2026-07-26T12:58:13",
+        "upload_time_iso_8601": "2026-07-26T12:58:13.048356Z",
+        "url": "https://files.pythonhosted.org/packages/a8/93/4bb06f1b73e78880e7326cffea46512fb1d7db9224b14bea108aa1dfec70/ultralytics_thop-2.0.21-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "b4f1fb714e33b29d5ab86623560f220678c1428ada5f60cf5c38bd8913df50f1",
+          "md5": "27caded949085accfc484a6fae53c81d",
+          "sha256": "be533114fc706d203f1eb68e75d3968aa31dd33bcfbd738235f6d19384f8a1bf"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.21.tar.gz",
+        "has_sig": false,
+        "md5_digest": "27caded949085accfc484a6fae53c81d",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 34802,
+        "upload_time": "2026-07-26T12:58:14",
+        "upload_time_iso_8601": "2026-07-26T12:58:14.383485Z",
+        "url": "https://files.pythonhosted.org/packages/b4/f1/fb714e33b29d5ab86623560f220678c1428ada5f60cf5c38bd8913df50f1/ultralytics_thop-2.0.21.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.22": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "fab02e82a8b1601ef414ffc89ba846c617dc6a4d98264d3460570255362953d0"
+        },
+        "digests": {
+          "blake2b_256": "7ba1a762588b3eb137f7fa18ee444dfc5b142ad74b45c59a68187d4f40600e6e",
+          "md5": "bc3dce92116d2b0d8f3ceaa0f6178846",
+          "sha256": "c0062398a44360cfc48fbc322c20b002f885dd416e2782618dd41dddda1bbcd8"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.22-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "bc3dce92116d2b0d8f3ceaa0f6178846",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 29224,
+        "upload_time": "2026-07-26T13:17:06",
+        "upload_time_iso_8601": "2026-07-26T13:17:06.209797Z",
+        "url": "https://files.pythonhosted.org/packages/7b/a1/a762588b3eb137f7fa18ee444dfc5b142ad74b45c59a68187d4f40600e6e/ultralytics_thop-2.0.22-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "1fd1b102fafa04eca1d5cfae4d9879820af5b40a3c7f1f1c75969c41d3c8dc79",
+          "md5": "54d3ba4e5a491530c1f3285792e19cfa",
+          "sha256": "9da2c0be4baa5127f094c0e7ba9e6f81b682c586ac92a4cbac56c8e4671a8758"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.22.tar.gz",
+        "has_sig": false,
+        "md5_digest": "54d3ba4e5a491530c1f3285792e19cfa",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 34986,
+        "upload_time": "2026-07-26T13:17:07",
+        "upload_time_iso_8601": "2026-07-26T13:17:07.561290Z",
+        "url": "https://files.pythonhosted.org/packages/1f/d1/b102fafa04eca1d5cfae4d9879820af5b40a3c7f1f1c75969c41d3c8dc79/ultralytics_thop-2.0.22.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.3": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "4f3109403cfa679da194ea769dd41cdca1563d66ae9cfed1d67ae62629b446ee"
+        },
+        "digests": {
+          "blake2b_256": "e65c65b54c9d96527409a60e23038ab29100e9953390b2e92b805eff1d49a3fb",
+          "md5": "03cb8a441c35902c3197b5351e87ad97",
+          "sha256": "68216a9a9520730259e4735df8808245b7ac81c7f8ac03d9aa70f65454b14788"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.3-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "03cb8a441c35902c3197b5351e87ad97",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25978,
+        "upload_time": "2024-08-18T10:04:50",
+        "upload_time_iso_8601": "2024-08-18T10:04:50.249777Z",
+        "url": "https://files.pythonhosted.org/packages/e6/5c/65b54c9d96527409a60e23038ab29100e9953390b2e92b805eff1d49a3fb/ultralytics_thop-2.0.3-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "c8399c1c8dfd8a007fb757c5e3c7e42fdaa1c22dd6bb3f13b9f7a41abe06c1c5",
+          "md5": "e9514eedeb1676319e7a33470ae7c75e",
+          "sha256": "51aacf4eb073cf745daca89b9422a443df25f5ecef5430a3643b62c822696f57"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.3.tar.gz",
+        "has_sig": false,
+        "md5_digest": "e9514eedeb1676319e7a33470ae7c75e",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28557,
+        "upload_time": "2024-08-18T10:04:51",
+        "upload_time_iso_8601": "2024-08-18T10:04:51.592355Z",
+        "url": "https://files.pythonhosted.org/packages/c8/39/9c1c8dfd8a007fb757c5e3c7e42fdaa1c22dd6bb3f13b9f7a41abe06c1c5/ultralytics_thop-2.0.3.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.4": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "e08f7aef39ae382e8d3ae2f4e9440c668944d65039fa4102bac82bac39a2d77d"
+        },
+        "digests": {
+          "blake2b_256": "201e4807d2d2ff068e989b53a515865380ee79311bb241d354226ba299c60bea",
+          "md5": "36ae36462b8c07be85dbb702ef199bbd",
+          "sha256": "5b041f22aa724e7d9d48fedb626706c88c5e6843d9cf9faed42d113690dec466"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.4-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "36ae36462b8c07be85dbb702ef199bbd",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25976,
+        "upload_time": "2024-08-19T09:10:25",
+        "upload_time_iso_8601": "2024-08-19T09:10:25.755374Z",
+        "url": "https://files.pythonhosted.org/packages/20/1e/4807d2d2ff068e989b53a515865380ee79311bb241d354226ba299c60bea/ultralytics_thop-2.0.4-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "b8068386cc33f01b5cd39e5a382d0653eb27cdc071144f21761121af0bba2ab7",
+          "md5": "ee57dbcfb54348feb5d7abbfc7657023",
+          "sha256": "4af6dbc364ab540f428cc61a0662af30255bf97eb3527365c300d3f8f3f7ffc2"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.4.tar.gz",
+        "has_sig": false,
+        "md5_digest": "ee57dbcfb54348feb5d7abbfc7657023",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28525,
+        "upload_time": "2024-08-19T09:10:27",
+        "upload_time_iso_8601": "2024-08-19T09:10:27.175130Z",
+        "url": "https://files.pythonhosted.org/packages/b8/06/8386cc33f01b5cd39e5a382d0653eb27cdc071144f21761121af0bba2ab7/ultralytics_thop-2.0.4.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.5": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "629c5c92b68403ac5d7b02b01bde3a7c906e6b2e0becefe002b66f618358780d"
+        },
+        "digests": {
+          "blake2b_256": "8f3408f80cc72ece5ecac4a910b6a572d8bef46d4d9dc37be2a4c8425e6cae75",
+          "md5": "d06ba0db3ea51164e66ec9e202f0201a",
+          "sha256": "1ee1ad9df2b5bb672da4d1f21c31473a1dc8c0fc859200148951747c059972e5"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.5-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "d06ba0db3ea51164e66ec9e202f0201a",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25976,
+        "upload_time": "2024-08-19T09:15:22",
+        "upload_time_iso_8601": "2024-08-19T09:15:22.886653Z",
+        "url": "https://files.pythonhosted.org/packages/8f/34/08f80cc72ece5ecac4a910b6a572d8bef46d4d9dc37be2a4c8425e6cae75/ultralytics_thop-2.0.5-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "d65bdad8a70d5f17c80d79bf7c640d62572d8eab4e3234242c7c904d10a6c1b9",
+          "md5": "7e201fe7e7603d0bacd486fad9375270",
+          "sha256": "10f8b590fc992a79ab8ae780a71fbe997a01007aa12c2d55033a00dd8f19585c"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.5.tar.gz",
+        "has_sig": false,
+        "md5_digest": "7e201fe7e7603d0bacd486fad9375270",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28531,
+        "upload_time": "2024-08-19T09:15:24",
+        "upload_time_iso_8601": "2024-08-19T09:15:24.356114Z",
+        "url": "https://files.pythonhosted.org/packages/d6/5b/dad8a70d5f17c80d79bf7c640d62572d8eab4e3234242c7c904d10a6c1b9/ultralytics_thop-2.0.5.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.6": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "20848327337be71e5a69c85c4fbc2d29fe9d72514cb11dc7a0d9891635d48863"
+        },
+        "digests": {
+          "blake2b_256": "123d36ab0be2d46443a591979e4e1a025f18af43ffa07fb244fb5c7a07e82567",
+          "md5": "736f90e516d0add64ac16d82df50c9e1",
+          "sha256": "07a94ac34f503859c36430b3049f8701389e6a5af8c9c683625aad373daeb99c"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.6-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "736f90e516d0add64ac16d82df50c9e1",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26029,
+        "upload_time": "2024-08-31T23:35:20",
+        "upload_time_iso_8601": "2024-08-31T23:35:20.193847Z",
+        "url": "https://files.pythonhosted.org/packages/12/3d/36ab0be2d46443a591979e4e1a025f18af43ffa07fb244fb5c7a07e82567/ultralytics_thop-2.0.6-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "80a42f9ce5d74078892142f528191578d086ff954feaf2601eb6de14d48abbb5",
+          "md5": "bd9b6dfe14605d418444928d95ed5cf7",
+          "sha256": "2194c6f620c09c075f5814f013a36275a49d1102313d7977fc548fade9ead06f"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.6.tar.gz",
+        "has_sig": false,
+        "md5_digest": "bd9b6dfe14605d418444928d95ed5cf7",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28658,
+        "upload_time": "2024-08-31T23:35:21",
+        "upload_time_iso_8601": "2024-08-31T23:35:21.158039Z",
+        "url": "https://files.pythonhosted.org/packages/80/a4/2f9ce5d74078892142f528191578d086ff954feaf2601eb6de14d48abbb5/ultralytics_thop-2.0.6.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.7": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "1113b1b09a9a0d5fc1f45b8a6979b1ede3f06a5d556edf18f5c199f8985fc4d4"
+        },
+        "digests": {
+          "blake2b_256": "a78be1dd9b2c40cb4125dcbc18fe230212451086efe27e1127b6a8b2b8f85d16",
+          "md5": "2fc7ebb4b57cec88b7dce9a26b7db3ad",
+          "sha256": "782d3b334cafbaaa2428f4a4b79c83d848de976b24158e9b7eed7ddc05e8b84a"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.7-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "2fc7ebb4b57cec88b7dce9a26b7db3ad",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26060,
+        "upload_time": "2024-09-22T14:59:55",
+        "upload_time_iso_8601": "2024-09-22T14:59:55.849622Z",
+        "url": "https://files.pythonhosted.org/packages/a7/8b/e1dd9b2c40cb4125dcbc18fe230212451086efe27e1127b6a8b2b8f85d16/ultralytics_thop-2.0.7-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "2048579a56872c4fcec408d83546b846717bc02209cb923563ae5906f0ad4fa5",
+          "md5": "ae4742433a9ccf615fd7564f7723ad4e",
+          "sha256": "d7ff181576a57519e3b4a9e4ff2d5e900cbbd0a60a5ba1a17f72f2221f429738"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.7.tar.gz",
+        "has_sig": false,
+        "md5_digest": "ae4742433a9ccf615fd7564f7723ad4e",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28748,
+        "upload_time": "2024-09-22T14:59:57",
+        "upload_time_iso_8601": "2024-09-22T14:59:57.613327Z",
+        "url": "https://files.pythonhosted.org/packages/20/48/579a56872c4fcec408d83546b846717bc02209cb923563ae5906f0ad4fa5/ultralytics_thop-2.0.7.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.8": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "c0cff449fd3096ea22a92356443aeb1a082a631dd21096a3d73c3ad521ae704b"
+        },
+        "digests": {
+          "blake2b_256": "224b126ba8e757f83fb735d44344491a0ebd814ba90eff0639c56ea90e3b71f0",
+          "md5": "72f73d3e87277211f0ef35cce0df8bc0",
+          "sha256": "dcbeb527378aed3fa2434a6d7faa8a65169cb2a5a5eaaa156eab8582f106c97d"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.8-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "72f73d3e87277211f0ef35cce0df8bc0",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26058,
+        "upload_time": "2024-09-22T15:58:53",
+        "upload_time_iso_8601": "2024-09-22T15:58:53.049145Z",
+        "url": "https://files.pythonhosted.org/packages/22/4b/126ba8e757f83fb735d44344491a0ebd814ba90eff0639c56ea90e3b71f0/ultralytics_thop-2.0.8-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "65d5ba6208db857ce952afe9a963eaef0cdf2bb566031b59fff88e63f15a0702",
+          "md5": "41e87f9a7e6c6cb8136157cd22f6720e",
+          "sha256": "fd098468a5a50609c28906c557240c0d1603175c5420843de5ebefd7c83376ab"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.8.tar.gz",
+        "has_sig": false,
+        "md5_digest": "41e87f9a7e6c6cb8136157cd22f6720e",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28751,
+        "upload_time": "2024-09-22T15:58:54",
+        "upload_time_iso_8601": "2024-09-22T15:58:54.838380Z",
+        "url": "https://files.pythonhosted.org/packages/65/d5/ba6208db857ce952afe9a963eaef0cdf2bb566031b59fff88e63f15a0702/ultralytics_thop-2.0.8.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.0.9": [
+      {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "12fd426ddaa609dfd79f4f941d7d46259682e34e7431682a891159ac435a3080"
+        },
+        "digests": {
+          "blake2b_256": "9b673c4a4495b6398991bc13296ff9ff7f98ceb081d335213f97ceadac512944",
+          "md5": "b1e788b3d8494c9198189a434a4ecfa7",
+          "sha256": "3c3e20ce885dc6f7fa5f1f0d7ac96809c1ce3be662b892dda103d67a61243116"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.9-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "b1e788b3d8494c9198189a434a4ecfa7",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26065,
+        "upload_time": "2024-10-05T13:03:44",
+        "upload_time_iso_8601": "2024-10-05T13:03:44.235510Z",
+        "url": "https://files.pythonhosted.org/packages/9b/67/3c4a4495b6398991bc13296ff9ff7f98ceb081d335213f97ceadac512944/ultralytics_thop-2.0.9-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": "",
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "6116c4b3fac224ded0b01b7b90b6e1a8960936d1f7f269af5ee4f1b4ffb655a4",
+          "md5": "364f2c251d10b29531c25e88d19a0fd9",
+          "sha256": "fd53a15c105e789d9243411fbf6efb430e4c2c42d1606d5edcd21805cc9ac78b"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.0.9.tar.gz",
+        "has_sig": false,
+        "md5_digest": "364f2c251d10b29531c25e88d19a0fd9",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 28774,
+        "upload_time": "2024-10-05T13:03:45",
+        "upload_time_iso_8601": "2024-10-05T13:03:45.939644Z",
+        "url": "https://files.pythonhosted.org/packages/61/16/c4b3fac224ded0b01b7b90b6e1a8960936d1f7f269af5ee4f1b4ffb655a4/ultralytics_thop-2.0.9.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.1.0": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "cd7b199561163197590789af21b1e59bb9f86a93b181e5f2dc6fd0fcb316fde5"
+        },
+        "digests": {
+          "blake2b_256": "fdfa82ef7f70f6b5fdb83f5d804dfba15341d9ce3afc68bc1861052007a3f668",
+          "md5": "ca3da8a73b2761803c8038a88686bf12",
+          "sha256": "4af1561116eb70bb63a0f6172f1aaeb080c2d11180474a01ca3307202d1e113a"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.0-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "ca3da8a73b2761803c8038a88686bf12",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 26290,
+        "upload_time": "2026-07-26T15:52:46",
+        "upload_time_iso_8601": "2026-07-26T15:52:46.899665Z",
+        "url": "https://files.pythonhosted.org/packages/fd/fa/82ef7f70f6b5fdb83f5d804dfba15341d9ce3afc68bc1861052007a3f668/ultralytics_thop-2.1.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "e0346c92350fb1e85c73e9315f1e61f36ae876c1c9cad90c0aeef3ef28682b35",
+          "md5": "75a56d5db2001f4367fb9e087e0713c4",
+          "sha256": "3819e5ad242d0e2d14768fbfd8ed214c9f3531100c0fc81e8f58176faf1c1d28"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.0.tar.gz",
+        "has_sig": false,
+        "md5_digest": "75a56d5db2001f4367fb9e087e0713c4",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 33076,
+        "upload_time": "2026-07-26T15:52:48",
+        "upload_time_iso_8601": "2026-07-26T15:52:48.153152Z",
+        "url": "https://files.pythonhosted.org/packages/e0/34/6c92350fb1e85c73e9315f1e61f36ae876c1c9cad90c0aeef3ef28682b35/ultralytics_thop-2.1.0.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.1.1": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "034e6d80fcfd995feb33a0b3690a80bcf6e57d74ef2094c324f4ab8a57b29470"
+        },
+        "digests": {
+          "blake2b_256": "bef78ef373ddc7821862c669d4897670fec0897c5df55eda72841e2ce9ef6c91",
+          "md5": "31c0cf4a79e74345fbd54542dc2d5b45",
+          "sha256": "bcc7cc361aea32bfb629fa46f1a4909605625999b7a77c43d2c8745d0216e4a6"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.1-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "31c0cf4a79e74345fbd54542dc2d5b45",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 25855,
+        "upload_time": "2026-07-28T15:01:03",
+        "upload_time_iso_8601": "2026-07-28T15:01:03.016663Z",
+        "url": "https://files.pythonhosted.org/packages/be/f7/8ef373ddc7821862c669d4897670fec0897c5df55eda72841e2ce9ef6c91/ultralytics_thop-2.1.1-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "d1bdc49ab753255d89a375723390ced8e46e01d3c41b863557b8ea2bbc9d497c",
+          "md5": "8a49e276669d688541cc9241475743c4",
+          "sha256": "ae54d59adda9ebedf2202daa85bb5424b4b0ad4836647f83ae36d569e51d9567"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.1.tar.gz",
+        "has_sig": false,
+        "md5_digest": "8a49e276669d688541cc9241475743c4",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 31624,
+        "upload_time": "2026-07-28T15:01:04",
+        "upload_time_iso_8601": "2026-07-28T15:01:04.362932Z",
+        "url": "https://files.pythonhosted.org/packages/d1/bd/c49ab753255d89a375723390ced8e46e01d3c41b863557b8ea2bbc9d497c/ultralytics_thop-2.1.1.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.1.2": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "8f201528679ab104f8369e70995a16f5e0e2abb0a9841012906b748c24e98541"
+        },
+        "digests": {
+          "blake2b_256": "f519e22f1ba5edad9ad8c3d0933b70a91444caeccb41b3f6e4741538faa28bb0",
+          "md5": "9f97ebf49d2b7f646b5aaa7e530d9f0a",
+          "sha256": "d74f650a1ce19b69228a0a92c739f000ebe67228f2aac32fd070c664ae7b7b06"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.2-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "9f97ebf49d2b7f646b5aaa7e530d9f0a",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 27065,
+        "upload_time": "2026-07-28T18:27:01",
+        "upload_time_iso_8601": "2026-07-28T18:27:01.841445Z",
+        "url": "https://files.pythonhosted.org/packages/f5/19/e22f1ba5edad9ad8c3d0933b70a91444caeccb41b3f6e4741538faa28bb0/ultralytics_thop-2.1.2-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "7ca9afec62e7a4a0fbda1d2f4f1e5af81b035501ae4da2f289e7cdb6c47c2f02",
+          "md5": "4e9b4a24d739d9fa12382f6b23f96790",
+          "sha256": "c8b6f6585bf2ec0b2532234a9c705dda03a870a3471e2303f0fee206be37754e"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.2.tar.gz",
+        "has_sig": false,
+        "md5_digest": "4e9b4a24d739d9fa12382f6b23f96790",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 32998,
+        "upload_time": "2026-07-28T18:27:03",
+        "upload_time_iso_8601": "2026-07-28T18:27:03.179414Z",
+        "url": "https://files.pythonhosted.org/packages/7c/a9/afec62e7a4a0fbda1d2f4f1e5af81b035501ae4da2f289e7cdb6c47c2f02/ultralytics_thop-2.1.2.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.1.3": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "d256ae04a0926f7d64c3a49d357e7f07a4f937b52b8c03211d93c3976c4ae3f0"
+        },
+        "digests": {
+          "blake2b_256": "c76627354dd11d02604e07f60ddcf35d0917932110cc4761c150b8037b034111",
+          "md5": "1e1762acbed7c47378963ccf101c55b3",
+          "sha256": "88c2dd11bf8a8b4883a0cf4fa21d000a08c06e1308bee83ccba739591669d292"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.3-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "1e1762acbed7c47378963ccf101c55b3",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 29626,
+        "upload_time": "2026-07-29T18:51:17",
+        "upload_time_iso_8601": "2026-07-29T18:51:17.018570Z",
+        "url": "https://files.pythonhosted.org/packages/c7/66/27354dd11d02604e07f60ddcf35d0917932110cc4761c150b8037b034111/ultralytics_thop-2.1.3-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "173c1b38a2d6e7dc593648e3d6be7800943dc8af0beb0f12c8c22e9cf690a6b1",
+          "md5": "97fcf47e8f2f44600f4957c63e39c696",
+          "sha256": "3235a3bda261e8a4b1932ba64053b1d29bce9ee7ca0450de07ca9497edfb33d3"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.3.tar.gz",
+        "has_sig": false,
+        "md5_digest": "97fcf47e8f2f44600f4957c63e39c696",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 35535,
+        "upload_time": "2026-07-29T18:51:18",
+        "upload_time_iso_8601": "2026-07-29T18:51:18.174829Z",
+        "url": "https://files.pythonhosted.org/packages/17/3c/1b38a2d6e7dc593648e3d6be7800943dc8af0beb0f12c8c22e9cf690a6b1/ultralytics_thop-2.1.3.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.1.4": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "3d1dffa7da032b812ad46ad9bea11eb83bb84d113966a26c4e5bbb54933f1eb8"
+        },
+        "digests": {
+          "blake2b_256": "d8c14eaaa3d31897f06ef2c9fb061264de813affc864730a1b664deefce556f0",
+          "md5": "244db23f23f908b8f767fa5a1ac3f918",
+          "sha256": "2da7e0fdfe0e6e4ba4fe6508af46dbbfb8303b329bfec1b90baee020a4ee245f"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.4-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "244db23f23f908b8f767fa5a1ac3f918",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 29683,
+        "upload_time": "2026-07-29T18:57:48",
+        "upload_time_iso_8601": "2026-07-29T18:57:48.677279Z",
+        "url": "https://files.pythonhosted.org/packages/d8/c1/4eaaa3d31897f06ef2c9fb061264de813affc864730a1b664deefce556f0/ultralytics_thop-2.1.4-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "f1eebbf2d88931cb701af6e6fa71e9a685dab39a5e29a7baeef853f1efe6c0fd",
+          "md5": "0247bf5241ffd48e5b834e1b3fbc62bf",
+          "sha256": "107e43eafe739e21390594df2370611109481135f61fa783a4a6867e71e256d5"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.4.tar.gz",
+        "has_sig": false,
+        "md5_digest": "0247bf5241ffd48e5b834e1b3fbc62bf",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 35594,
+        "upload_time": "2026-07-29T18:57:49",
+        "upload_time_iso_8601": "2026-07-29T18:57:49.846744Z",
+        "url": "https://files.pythonhosted.org/packages/f1/ee/bbf2d88931cb701af6e6fa71e9a685dab39a5e29a7baeef853f1efe6c0fd/ultralytics_thop-2.1.4.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.1.5": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "5f0b64d749dcbe7360c05c6bcb53003c3e5809db49488e8a9bc44464e61427be"
+        },
+        "digests": {
+          "blake2b_256": "faf91ce4cafc5ff57fd6cc01fa00eb18ee152ca4e20c184514cc895d901163ae",
+          "md5": "9d4fd765805e1ec6848c94b5b35b99e4",
+          "sha256": "1f2bcd498fe799c67e735a14e07c6831d5e430f14754a1ac38dac2c8ce141da3"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.5-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "9d4fd765805e1ec6848c94b5b35b99e4",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 29681,
+        "upload_time": "2026-07-29T19:12:27",
+        "upload_time_iso_8601": "2026-07-29T19:12:27.299859Z",
+        "url": "https://files.pythonhosted.org/packages/fa/f9/1ce4cafc5ff57fd6cc01fa00eb18ee152ca4e20c184514cc895d901163ae/ultralytics_thop-2.1.5-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "435732d38c8abf22c8867083e25979a6fab223d9a42173987bd621ec45cd8c4e",
+          "md5": "11f2330cafdfba126286c10dd860e53a",
+          "sha256": "443bceee2fa7ba899614590233194eed24fc52deeaa9d56a61cfff00aae88873"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.5.tar.gz",
+        "has_sig": false,
+        "md5_digest": "11f2330cafdfba126286c10dd860e53a",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 35604,
+        "upload_time": "2026-07-29T19:12:28",
+        "upload_time_iso_8601": "2026-07-29T19:12:28.433573Z",
+        "url": "https://files.pythonhosted.org/packages/43/57/32d38c8abf22c8867083e25979a6fab223d9a42173987bd621ec45cd8c4e/ultralytics_thop-2.1.5.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.1.6": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "a79997290caf74b36f984d20923c371659725e1d0a9369254b9f3dc5d0b10f58"
+        },
+        "digests": {
+          "blake2b_256": "5398f1fa3d40d548c8a2a3eec33b7f856063bb6c7d51e16d5198b1f390b2c79d",
+          "md5": "55a43be0cc93afe14f67060f80060cfa",
+          "sha256": "23f7b8ad124fa3432c1a7de9279102c4fdda699216032a7dff49f87ec3d1a3af"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.6-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "55a43be0cc93afe14f67060f80060cfa",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 30479,
+        "upload_time": "2026-07-30T22:31:26",
+        "upload_time_iso_8601": "2026-07-30T22:31:26.874010Z",
+        "url": "https://files.pythonhosted.org/packages/53/98/f1fa3d40d548c8a2a3eec33b7f856063bb6c7d51e16d5198b1f390b2c79d/ultralytics_thop-2.1.6-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "4520d6b6aaa8ecf7dbdeaf0c05f73bdcd04cf8ce468d936bc48dbcd368e75baf",
+          "md5": "7e9b43498c26800ae633bbd3174d4efd",
+          "sha256": "0ec2df8ebd3db35795e1f80cdc8bce6734446dbe989bca1b0c89396353f0f08c"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.1.6.tar.gz",
+        "has_sig": false,
+        "md5_digest": "7e9b43498c26800ae633bbd3174d4efd",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 36364,
+        "upload_time": "2026-07-30T22:31:28",
+        "upload_time_iso_8601": "2026-07-30T22:31:28.143886Z",
+        "url": "https://files.pythonhosted.org/packages/45/20/d6b6aaa8ecf7dbdeaf0c05f73bdcd04cf8ce468d936bc48dbcd368e75baf/ultralytics_thop-2.1.6.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.2.0": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "c07752fba7f688cf1709e39125f97ee1dc0e09f809da99e88fdada004fa3bfc4"
+        },
+        "digests": {
+          "blake2b_256": "26c2d302e88aa1e86b4c5d69ea339b729b039e697d93ccdfc8eee089a84872e5",
+          "md5": "1c9f9dea3ad61f0d373724a9d0c8ea24",
+          "sha256": "b04aafb11f3e46f55c9c5379d29f28753496f554b695d98907ee0f660d5cd25c"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.2.0-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "1c9f9dea3ad61f0d373724a9d0c8ea24",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 31942,
+        "upload_time": "2026-09-27T17:10:41",
+        "upload_time_iso_8601": "2026-09-27T17:10:41.633179Z",
+        "url": "https://files.pythonhosted.org/packages/26/c2/d302e88aa1e86b4c5d69ea339b729b039e697d93ccdfc8eee089a84872e5/ultralytics_thop-2.2.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "5d1c72252116fe94f25d1a5e7504cde08ec8910f5a0909b23516e685d69c004b",
+          "md5": "99d34ff3344d71e2e5df11eb0c64235d",
+          "sha256": "832c5c9aea8744e8eee6f38dd9ed5b3b4d4b29d378bed20e8ab7ad403234a0a3"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.2.0.tar.gz",
+        "has_sig": false,
+        "md5_digest": "99d34ff3344d71e2e5df11eb0c64235d",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 38821,
+        "upload_time": "2026-09-27T17:10:42",
+        "upload_time_iso_8601": "2026-09-27T17:10:42.892445Z",
+        "url": "https://files.pythonhosted.org/packages/5d/1c/72252116fe94f25d1a5e7504cde08ec8910f5a0909b23516e685d69c004b/ultralytics_thop-2.2.0.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.2.1": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "4d5423a0b931920c831e52e6d78afd181cf5fbe8deb20f06bb9125d752671ed6"
+        },
+        "digests": {
+          "blake2b_256": "7d0873eb3c48098ddb2c75c5ecad1476e7dc92df49d12527fcc824d07cfebe81",
+          "md5": "9f33fd6b16e47feb7cc4ada4a9061f88",
+          "sha256": "fcf3a58db5fbbde800079ab09d4915e9cc3f86e0a78b6a4e7b525149b2d18569"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.2.1-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "9f33fd6b16e47feb7cc4ada4a9061f88",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 31996,
+        "upload_time": "2026-09-27T21:54:23",
+        "upload_time_iso_8601": "2026-09-27T21:54:23.791371Z",
+        "url": "https://files.pythonhosted.org/packages/7d/08/73eb3c48098ddb2c75c5ecad1476e7dc92df49d12527fcc824d07cfebe81/ultralytics_thop-2.2.1-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "35d46c6f3a4c6ee61682333a89859aca51e8cef942b636f5e6f875e31558f191",
+          "md5": "2477923d137d15060412d0603921633a",
+          "sha256": "e689ba63d146aacb372fdde593c303da96030abea0a76198c8ac68a5a376eab8"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.2.1.tar.gz",
+        "has_sig": false,
+        "md5_digest": "2477923d137d15060412d0603921633a",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 38877,
+        "upload_time": "2026-09-27T21:54:25",
+        "upload_time_iso_8601": "2026-09-27T21:54:25.068377Z",
+        "url": "https://files.pythonhosted.org/packages/35/d4/6c6f3a4c6ee61682333a89859aca51e8cef942b636f5e6f875e31558f191/ultralytics_thop-2.2.1.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "2.2.2": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "3ab718bbf2f4dd9ff7ca72f5be1fc521a47559a9cff77b03aeebf36e526feb0b"
+        },
+        "digests": {
+          "blake2b_256": "e7530141f38ee122fc25b234ad1318e0c87050f3dfa84158f8dd46cd0c90da1a",
+          "md5": "90a0023f182e0e7c8c255b604d46dac1",
+          "sha256": "10ef0f4ab45261516008660619fef114cddc2b7c8383d9d3bd76c1e551208ca3"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.2.2-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "90a0023f182e0e7c8c255b604d46dac1",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 32582,
+        "upload_time": "2026-10-01T09:34:57",
+        "upload_time_iso_8601": "2026-10-01T09:34:57.074911Z",
+        "url": "https://files.pythonhosted.org/packages/e7/53/0141f38ee122fc25b234ad1318e0c87050f3dfa84158f8dd46cd0c90da1a/ultralytics_thop-2.2.2-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "b1bfb7b993e3b2411fc9894a26b8679931ca07c0d013f05bb620c63ae1911c5f",
+          "md5": "c749165717f8787ebb31dcba0ffb2f1e",
+          "sha256": "149a89c26c2be35b709fa25951f4644dea13d63017025569a193159a5908e3ed"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.2.2.tar.gz",
+        "has_sig": false,
+        "md5_digest": "c749165717f8787ebb31dcba0ffb2f1e",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.8",
+        "size": 39543,
+        "upload_time": "2026-10-01T09:34:58",
+        "upload_time_iso_8601": "2026-10-01T09:34:58.406295Z",
+        "url": "https://files.pythonhosted.org/packages/b1/bf/b7b993e3b2411fc9894a26b8679931ca07c0d013f05bb620c63ae1911c5f/ultralytics_thop-2.2.2.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ]
+  },
+  "urls": [
+    {
+      "comment_text": null,
+      "core-metadata": {
+        "sha256": "3ab718bbf2f4dd9ff7ca72f5be1fc521a47559a9cff77b03aeebf36e526feb0b"
+      },
+      "digests": {
+        "blake2b_256": "e7530141f38ee122fc25b234ad1318e0c87050f3dfa84158f8dd46cd0c90da1a",
+        "md5": "90a0023f182e0e7c8c255b604d46dac1",
+        "sha256": "10ef0f4ab45261516008660619fef114cddc2b7c8383d9d3bd76c1e551208ca3"
+      },
+      "downloads": -1,
+      "filename": "ultralytics_thop-2.2.2-py3-none-any.whl",
+      "has_sig": false,
+      "md5_digest": "90a0023f182e0e7c8c255b604d46dac1",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "requires_python": ">=3.8",
+      "size": 32582,
+      "upload_time": "2026-10-01T09:34:57",
+      "upload_time_iso_8601": "2026-10-01T09:34:57.074911Z",
+      "url": "https://files.pythonhosted.org/packages/e7/53/0141f38ee122fc25b234ad1318e0c87050f3dfa84158f8dd46cd0c90da1a/ultralytics_thop-2.2.2-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    {
+      "comment_text": null,
+      "core-metadata": false,
+      "digests": {
+        "blake2b_256": "b1bfb7b993e3b2411fc9894a26b8679931ca07c0d013f05bb620c63ae1911c5f",
+        "md5": "c749165717f8787ebb31dcba0ffb2f1e",
+        "sha256": "149a89c26c2be35b709fa25951f4644dea13d63017025569a193159a5908e3ed"
+      },
+      "downloads": -1,
+      "filename": "ultralytics_thop-2.2.2.tar.gz",
+      "has_sig": false,
+      "md5_digest": "c749165717f8787ebb31dcba0ffb2f1e",
+      "packagetype": "sdist",
+      "python_version": "source",
+      "requires_python": ">=3.8",
+      "size": 39543,
+      "upload_time": "2026-10-01T09:34:58",
+      "upload_time_iso_8601": "2026-10-01T09:34:58.406295Z",
+      "url": "https://files.pythonhosted.org/packages/b1/bf/b7b993e3b2411fc9894a26b8679931ca07c0d013f05bb620c63ae1911c5f/ultralytics_thop-2.2.2.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

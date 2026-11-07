@@ -1,0 +1,50 @@
+{
+  "method": "Parse all labels to Python floats, then IEEE754 binary32 using struct.pack/unpack and deduplicate all five values (class,cx,cy,w,h) per image; independent of NumPy and Ultralytics. Original files untouched.",
+  "splits": {
+    "train": {
+      "images": 1125,
+      "original_boxes": 9051,
+      "duplicates_exact_numeric": 1,
+      "duplicates_after_float32": 1,
+      "effective_unique_float32_boxes": 9050
+    },
+    "val": {
+      "images": 143,
+      "original_boxes": 1172,
+      "duplicates_exact_numeric": 0,
+      "duplicates_after_float32": 0,
+      "effective_unique_float32_boxes": 1172
+    },
+    "test": {
+      "images": 141,
+      "original_boxes": 1251,
+      "duplicates_exact_numeric": 0,
+      "duplicates_after_float32": 0,
+      "effective_unique_float32_boxes": 1251
+    }
+  },
+  "duplicates": [
+    {
+      "image_path": "datasets/original/images/train/image187.jpg",
+      "label_path": "datasets/original/labels/train/image187.txt",
+      "split": "train",
+      "original_boxes": 6,
+      "effective_boxes": 5,
+      "duplicate_groups": [
+        {
+          "line_numbers_1based": [
+            1,
+            6
+          ],
+          "values_float32": [
+            6.0,
+            0.5001170039176941,
+            0.5172659754753113,
+            0.642765998840332,
+            0.9654690027236938
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{"event": "state_change", "monotonic": 62.899041503, "clock_sim_s": 0.08, "previous": "WAIT_ODOM", "state": "WARMUP"}
+{"event": "state_change", "monotonic": 63.497513707, "clock_sim_s": 0.68, "previous": "WARMUP", "state": "APPROACH"}
+{"event": "injected_odom_loss", "monotonic": 65.965144698, "clock_sim_s": 3.08, "received_stamp_ns": 3080000000, "last_accepted_stamp_ns": 3060000000, "injection": "ignore incoming odom in controller; publisher remains active"}
+{"event": "state_change", "monotonic": 66.457610041, "clock_sim_s": 3.56, "previous": "APPROACH", "state": "ODOM_STALE"}
+{"event": "terminal", "monotonic": 66.458013953, "clock_sim_s": 3.56, "reason": "ODOM_STALE", "trigger": {"clock": "monotonic_wall", "age_s": 0.5129804470000039}, "last_accepted_odom": {"stamp_ns": 3060000000, "t_sim": 3.06, "x": 0.32971884, "y": 0.0, "yaw": 0.0}}

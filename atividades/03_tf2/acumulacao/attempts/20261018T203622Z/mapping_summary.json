@@ -1,0 +1,19 @@
+{
+  "unique_scans_received": 363,
+  "scans_processed": 363,
+  "duplicate_messages": 0,
+  "scan_failures": [],
+  "points_accumulated": 108842,
+  "discarded_beams": {
+    "positive_infinity": 21838
+  },
+  "unique_cells_0p10m": 384,
+  "first_scan_stamp_ns": 100000000,
+  "last_scan_stamp_ns": 36300000000,
+  "wall_elapsed_s": 41.666967585,
+  "map_frame": "odom",
+  "tf_query": "exact per-scan timestamp; no latest fallback",
+  "time_increment_s": 0,
+  "measurement": "instantaneous native Webots fixed Lidar image",
+  "all_scans_transformed": true
+}

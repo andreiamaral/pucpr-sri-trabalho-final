@@ -1,0 +1,8 @@
+{
+  "free": "attempts/20261018T230750Z_free",
+  "avoid_left": "attempts/20261018T230815Z_avoid_left",
+  "avoid_right": "attempts/20261018T230859Z_avoid_right",
+  "scan_loss": "attempts/20261018T230944Z_scan_loss",
+  "odom_loss": "attempts/20261018T230952Z_odom_loss",
+  "short_timeout": "attempts/20261018T231001Z_short_timeout"
+}

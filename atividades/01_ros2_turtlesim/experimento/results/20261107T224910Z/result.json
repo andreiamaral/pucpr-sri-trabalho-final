@@ -1,0 +1,190 @@
+{
+  "executed_at_utc": "2026-11-07T22:49:49.128076+00:00",
+  "ros_domain_id": "186",
+  "discovery": "LOCALHOST",
+  "renderer": "Qt offscreen; no visible GUI",
+  "result_dir": "/mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/01_ros2_turtlesim/experimento/results/20261107T224910Z",
+  "source_hashes": {
+    "pose_observer.py": "b557845e578b787d324eba7bc84abf3d19fd06690dc1e90c83524b04b7ad19b7",
+    "position_controller.py": "de2ac68bef23e35b554568657ff389c1c627659aaef6be55be4c49ae6fd436c8",
+    "run_lab.py": "a315e624e32ff7b2ce8894f1c4883b4e8129cb6757186e22e052c11e93cba023"
+  },
+  "results": [
+    {
+      "name": "quadrado",
+      "namespace": "/aula02_759_quadrado",
+      "status": "completed",
+      "checks": {
+        "expected_status": true,
+        "zero_commands_on_exit": true,
+        "exit_code": true,
+        "stationary_after_stop": true,
+        "pose_observation": true,
+        "all_waypoints_reached": true,
+        "final_error_tolerance": true
+      },
+      "passed": true,
+      "trajectory_samples": 937,
+      "duration_s": 12.271812757000134,
+      "final_error": 0.0466074390810499,
+      "stationary": {
+        "samples": 32,
+        "max_drift": 0.0,
+        "max_velocity_sum": 0.0,
+        "passed": true
+      },
+      "waypoints": [
+        {
+          "index": 1,
+          "target": [
+            7.544444561004639,
+            5.544444561004639
+          ],
+          "error": 0.04905128479003906,
+          "pose": {
+            "x": 7.4953932762146,
+            "y": 5.544444561004639,
+            "theta": 0.0,
+            "linear_velocity": 0.07944631576538086,
+            "angular_velocity": 0.0
+          },
+          "elapsed_s": 2.389276976000019
+        },
+        {
+          "index": 2,
+          "target": [
+            7.544444561004639,
+            7.544444561004639
+          ],
+          "error": 0.049079385120596,
+          "pose": {
+            "x": 7.543729305267334,
+            "y": 7.495370388031006,
+            "theta": 1.556221842765808,
+            "linear_velocity": 0.07949195802211761,
+            "angular_velocity": -2.161693191737868e-05
+          },
+          "elapsed_s": 5.4616027389997726
+        },
+        {
+          "index": 3,
+          "target": [
+            5.544444561004639,
+            7.544444561004639
+          ],
+          "error": 0.04905339135192496,
+          "pose": {
+            "x": 5.5934929847717285,
+            "y": 7.543746471405029,
+            "theta": 3.1273655891418457,
+            "linear_velocity": 0.07945006340742111,
+            "angular_velocity": 2.074853182421066e-05
+          },
+          "elapsed_s": 8.532932191999862
+        },
+        {
+          "index": 4,
+          "target": [
+            5.544444561004639,
+            5.544444561004639
+          ],
+          "error": 0.049054338146140214,
+          "pose": {
+            "x": 5.54514217376709,
+            "y": 5.593493938446045,
+            "theta": -1.5850211381912231,
+            "linear_velocity": 0.07945149391889572,
+            "angular_velocity": 4.475301011552801e-06
+          },
+          "elapsed_s": 11.605166845999975
+        }
+      ],
+      "processes_finished": true
+    },
+    {
+      "name": "posicao",
+      "namespace": "/aula02_759_posicao",
+      "status": "completed",
+      "checks": {
+        "expected_status": true,
+        "zero_commands_on_exit": true,
+        "exit_code": true,
+        "stationary_after_stop": true,
+        "pose_observation": true,
+        "all_waypoints_reached": true,
+        "final_error_tolerance": true
+      },
+      "passed": true,
+      "trajectory_samples": 494,
+      "duration_s": 5.181806196000252,
+      "final_error": 0.04690767708974276,
+      "stationary": {
+        "samples": 32,
+        "max_drift": 0.0,
+        "max_velocity_sum": 0.0,
+        "passed": true
+      },
+      "waypoints": [
+        {
+          "index": 1,
+          "target": [
+            2.0,
+            8.0
+          ],
+          "error": 0.04937024239111696,
+          "pose": {
+            "x": 2.040680408477783,
+            "y": 7.972026348114014,
+            "theta": 2.5392074584960938,
+            "linear_velocity": 0.07996322214603424,
+            "angular_velocity": -4.200509806651098e-07
+          },
+          "elapsed_s": 4.485582013000112
+        }
+      ],
+      "processes_finished": true
+    },
+    {
+      "name": "timeout",
+      "namespace": "/aula02_759_timeout",
+      "status": "timeout",
+      "checks": {
+        "expected_status": true,
+        "zero_commands_on_exit": true,
+        "exit_code": true,
+        "stationary_after_stop": true,
+        "pose_observation": true
+      },
+      "passed": true,
+      "trajectory_samples": 271,
+      "duration_s": 1.6343202689999998,
+      "final_error": 4.15101351423941,
+      "stationary": {
+        "samples": 32,
+        "max_drift": 0.0,
+        "max_velocity_sum": 0.0,
+        "passed": true
+      },
+      "waypoints": [],
+      "processes_finished": true
+    },
+    {
+      "name": "sem_pose",
+      "namespace": "/aula02_759_sem_pose",
+      "status": "pose_unavailable",
+      "checks": {
+        "expected_status": true,
+        "zero_commands_on_exit": true,
+        "exit_code": true
+      },
+      "passed": true,
+      "trajectory_samples": 0,
+      "duration_s": 5.629752516999815,
+      "final_error": null,
+      "stationary": null,
+      "waypoints": [],
+      "processes_finished": true
+    }
+  ],
+  "all_passed": true
+}

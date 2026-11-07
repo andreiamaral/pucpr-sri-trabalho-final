@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "pid_controller.py": {
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\pid_turtlebot3_2026-10-18\\scripts\\pid_controller.py",
+      "sha256": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357"
+    },
+    "pid_odom_driver.py": {
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\pid_turtlebot3_2026-10-18\\scripts\\pid_odom_driver.py",
+      "sha256": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6"
+    },
+    "run_pid.py": {
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\pid_turtlebot3_2026-10-18\\scripts\\run_pid.py",
+      "sha256": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    }
+  },
+  "changes": [
+    "New Mamdani inference in both channels",
+    "New ROS namespace/domain/port",
+    "Same robot physics, encoders, goals and arrival criteria",
+    "Strict JSON nonfinite serialization and explicit invalid-input stop implemented in new controller only"
+  ]
+}

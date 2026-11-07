@@ -1,0 +1,87 @@
+{
+  "started_utc": "2026-10-18T20:20:27.707756+00:00",
+  "environment": {
+    "ROS_DOMAIN_ID": "197",
+    "ROS_AUTOMATIC_DISCOVERY_RANGE": "LOCALHOST",
+    "ROS_LOCALHOST_ONLY": "1",
+    "GZ_PARTITION": "tf_montagem_556",
+    "GZ_IP": "127.0.0.1"
+  },
+  "world_sha256": "c32924f8da41e894579b9c99fedf60700b0bf0fc6c217a297dbfe744227c658a",
+  "snapshot_hashes": {
+    "build_world.py": "83c2d2d06cd5fed36b01026d3ed686e169c1fe39c1ebdd2fcbccb1916d57d5cd",
+    "run_experiment.py": "313805cf9a7198e5499d188d5cbf888c7d62c20978544243f23cc83df9fa6dff",
+    "tf_experiment.py": "a8a3e3ba3014dc640894b888cdc40e502127f528e69337b41baef5207c6ec9f7",
+    "verify_artifacts.py": "67c8d08710b03cce2e87461c47661fa538514cf04d52f2021eff4f95ac3ac839"
+  },
+  "commands": [
+    {
+      "label": "gazebo",
+      "argv": [
+        "gz",
+        "sim",
+        "-s",
+        "-r",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/tf_base_lidar_rodas_2026-10-18/attempts/20261018T202027Z/tf_demo.sdf"
+      ],
+      "pid": 669
+    },
+    {
+      "label": "bridge",
+      "argv": [
+        "ros2",
+        "run",
+        "ros_gz_bridge",
+        "parameter_bridge",
+        "/model/tf_demo_robot/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V",
+        "/world/tf_demo_world/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",
+        "--ros-args",
+        "-r",
+        "__node:=tf_montagem_bridge",
+        "-r",
+        "/model/tf_demo_robot/pose:=/tf_pratica/observed_poses",
+        "-r",
+        "/world/tf_demo_world/clock:=/clock"
+      ],
+      "pid": 670
+    },
+    {
+      "label": "experiment",
+      "argv": [
+        "python3",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/tf_base_lidar_rodas_2026-10-18/attempts/20261018T202027Z/scripts/tf_experiment.py",
+        "--folder",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/tf_base_lidar_rodas_2026-10-18/attempts/20261018T202027Z/captures"
+      ],
+      "pid": 671
+    }
+  ],
+  "gazebo_version": "8.15.0",
+  "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-ros-gz-bridge\t1.0.24-1noble.20260920.234644\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839",
+  "experiment_exit_code": 0,
+  "finished_utc": "2026-10-18T20:20:33.716691+00:00",
+  "cleanup": [
+    {
+      "label": "experiment",
+      "pgid": 671,
+      "initial_poll": 0,
+      "group_killed": false,
+      "exit_code": 0
+    },
+    {
+      "label": "bridge",
+      "pgid": 670,
+      "initial_poll": null,
+      "group_killed": false,
+      "exit_code": -15
+    },
+    {
+      "label": "gazebo",
+      "pgid": 669,
+      "initial_poll": null,
+      "group_killed": false,
+      "exit_code": 0
+    }
+  ],
+  "result_code": 0
+}

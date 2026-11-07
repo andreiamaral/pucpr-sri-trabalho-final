@@ -1,0 +1,8 @@
+Fuzzificação
+ Traduzindo Números para Palavras
+ Nós definimos "variáveis linguísticas" para nossas entradas e 
+saídas. Para cada variável, criamos funções de pertinência 
+que definem o que cada palavra significa.
+ Exemplo para a nossa erro_distancia:
+ Variáveis: PERTO, MÉDIO, LONGE.
+ Um erro de 3 metros pode ser 20% MÉDIO e 80% PERTO.

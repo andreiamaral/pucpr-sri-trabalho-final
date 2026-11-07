@@ -1,0 +1,22 @@
+[
+  {
+    "scenario": "front_exit_left",
+    "exit_code": 0,
+    "folder": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180459Z/front_exit_left"
+  },
+  {
+    "scenario": "front_exit_right",
+    "exit_code": 0,
+    "folder": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180459Z/front_exit_right"
+  },
+  {
+    "scenario": "scan_loss",
+    "exit_code": 0,
+    "folder": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180459Z/scan_loss"
+  },
+  {
+    "scenario": "no_initial_scan",
+    "exit_code": 0,
+    "folder": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180459Z/no_initial_scan"
+  }
+]

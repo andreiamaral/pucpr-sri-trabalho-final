@@ -1,0 +1,74 @@
+{
+  "name": "sympy",
+  "requested_version": "1.14.0",
+  "started_utc": "2026-10-19T00:24:29.471403+00:00",
+  "verified": true,
+  "version": "1.14.0",
+  "metadata_url": "https://pypi.org/pypi/sympy/1.14.0/json",
+  "wheel_metadata": {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595"
+    },
+    "digests": {
+      "blake2b_256": "a20977d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191",
+      "md5": "9f9b6994240343ef1f6889d194399de5",
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+    },
+    "downloads": -1,
+    "filename": "sympy-1.14.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "9f9b6994240343ef1f6889d194399de5",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.9",
+    "size": 6299353,
+    "upload_time": "2025-04-27T18:04:59",
+    "upload_time_iso_8601": "2025-04-27T18:04:59.103806Z",
+    "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\sympy-1.14.0-py3-none-any.whl",
+  "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\sympy-1.14.0-py3-none-any.whl.20261019T002438648579Z.part",
+  "bytes_received": 6299353,
+  "ranges": [
+    {
+      "start": 0,
+      "end": 1048575,
+      "retry": 0
+    },
+    {
+      "start": 1048576,
+      "end": 2097151,
+      "retry": 0
+    },
+    {
+      "start": 3145728,
+      "end": 4194303,
+      "retry": 1
+    },
+    {
+      "start": 6291456,
+      "end": 6299352,
+      "retry": 0
+    },
+    {
+      "start": 4194304,
+      "end": 5242879,
+      "retry": 0
+    },
+    {
+      "start": 2097152,
+      "end": 3145727,
+      "retry": 0
+    },
+    {
+      "start": 5242880,
+      "end": 6291455,
+      "retry": 1
+    }
+  ],
+  "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+  "elapsed_s": 94.58256570005324
+}

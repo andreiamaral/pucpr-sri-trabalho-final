@@ -1,0 +1,8 @@
+O Controlador PID
+ D - O Vidente: Foco no FUTURO
+ Como funciona? Reage à taxa de variação do erro.
+ Intuição: É um freio preditivo. Se você está se 
+aproximando muito rápido, ele "freia" antes para evitar o 
+overshoot.
+ Efeito: Reduz o overshoot e amortece as oscilações.
+ Problema: Sensível a ruído nos sensores.

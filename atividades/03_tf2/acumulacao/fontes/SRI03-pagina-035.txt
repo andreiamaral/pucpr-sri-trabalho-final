@@ -1,0 +1,15 @@
+LiDAR
+ Uma varredura de laser é publicada como uma mensagem do tipo 
+sensor_msgs/msg/LaserScan.
+ # header: Timestamp e frame_id (de onde o scan foi feito)
+ std_msgs/Header header
+ # angle_min/max: Ângulo do primeiro e do último raio do scan (em radianos)
+ float32 angle_min   # ex: -3.14159 (-180 graus)
+ float32 angle_max   # ex:  3.14159 (+180 graus)
+ # angle_increment: A separação angular entre um raio e o próximo (em radianos)
+ float32 angle_increment
+ # range_min/max: As distâncias mínimas e máximas que o sensor pode medir
+ float32 range_min   # ex: 0.1 (metros)
+ float32 range_max   # ex: 12.0 (metros)
+ # ranges: O mais importante! É um array de distâncias (em metros).
+ float32[] ranges

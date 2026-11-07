@@ -1,0 +1,72 @@
+{
+  "checked_at_utc": "2026-11-07T22:47:06.501374+00:00",
+  "kind": "fresh_audit_of_historical_simulation_data",
+  "new_simulation_runs": false,
+  "results": [
+    {
+      "name": "02_cartesiano",
+      "script": "atividades/02_lidar_navegacao/cartesiano/audit_independent.py",
+      "exit_code": 0,
+      "all_passed": true,
+      "check_count": null,
+      "failed": []
+    },
+    {
+      "name": "02_reativa",
+      "script": "atividades/02_lidar_navegacao/reativa/audit_navigation.py",
+      "exit_code": 0,
+      "all_passed": true,
+      "check_count": null,
+      "failed": []
+    },
+    {
+      "name": "03_frames",
+      "script": "atividades/03_tf2/frames/audit_tf.py",
+      "exit_code": 0,
+      "all_passed": true,
+      "check_count": 50,
+      "failed": []
+    },
+    {
+      "name": "03_acumulacao",
+      "script": "atividades/03_tf2/acumulacao/audit_mapping.py",
+      "exit_code": 0,
+      "all_passed": true,
+      "check_count": 46,
+      "failed": []
+    },
+    {
+      "name": "04_pid",
+      "script": "atividades/04_pid_fuzzy/pid/audit_pid.py",
+      "exit_code": 0,
+      "all_passed": true,
+      "check_count": 160,
+      "failed": []
+    },
+    {
+      "name": "04_fuzzy",
+      "script": "atividades/04_pid_fuzzy/fuzzy/audit_fuzzy.py",
+      "exit_code": 0,
+      "all_passed": true,
+      "check_count": 214,
+      "failed": []
+    },
+    {
+      "name": "04_hibrido",
+      "script": "atividades/04_pid_fuzzy/hibrido/audit_hibrido.py",
+      "exit_code": 1,
+      "all_passed": false,
+      "check_count": 242,
+      "failed": []
+    },
+    {
+      "name": "05_visao",
+      "script": "atividades/05_visao_yolo/experimento/audit_detection.py",
+      "exit_code": 0,
+      "all_passed": true,
+      "check_count": 42,
+      "failed": []
+    }
+  ],
+  "all_passed": false
+}

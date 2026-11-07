@@ -1,0 +1,10 @@
+LiDAR
+ O campo ranges é uma lista ordenada de medições de distância. A 
+"mágica" é saber a qual ângulo cada medição corresponde.
+ A relação é direta:
+ ranges[0] é a distância medida no ângulo angle_min.
+ ranges[1] é a distância medida no ângulo angle_min + angle_increment.
+ ranges[2] é a distância medida no ângulo angle_min + 2 * angle_increment.
+ ... e assim por diante, até o angle_max.
+ Com essa informação, um algoritmo pode reconstruir uma "nuvem de 
+pontos" 2D ao redor do robô.

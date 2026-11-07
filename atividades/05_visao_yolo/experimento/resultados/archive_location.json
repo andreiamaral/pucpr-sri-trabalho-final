@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-10-18T23:51:16.465367+00:00",
+  "original_download_path": "datasets/construction-ppe.zip",
+  "current_archive_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\deteccao_objetos_2026-10-18\\datasets\\construction-ppe.zip",
+  "sha256": "bef8dcb599aa4e9d9f5e602cb6fa7143d3c84d7f6a0ff40463d7f2a4c2632ccc",
+  "size_bytes": 178415813,
+  "operation": "Original ZIP preserved without moving or deleting; excluded only from portable synchronization to avoid duplication. Proposed relocation was not executed after automatic approval review rejected removal.",
+  "portable_dataset": "datasets/original",
+  "exclude_from_portable_copy": [
+    "datasets/construction-ppe.zip"
+  ]
+}

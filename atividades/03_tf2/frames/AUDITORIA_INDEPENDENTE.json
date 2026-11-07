@@ -1,0 +1,2022 @@
+{
+  "audit_script": "audit_tf.py",
+  "independent_method": "4x4 matrix algebra; offsets transcribed from inspected slides; no executor modules imported",
+  "selected_run": {
+    "folder": "attempts/20261018T202027Z",
+    "captures": "attempts/20261018T202027Z/captures",
+    "sdf": "attempts/20261018T202027Z/tf_demo.sdf"
+  },
+  "all_passed": true,
+  "checks_passed": 50,
+  "checks_total": 50,
+  "check_count": 50,
+  "failed_count": 0,
+  "checks": [
+    {
+      "name": "execution_completed",
+      "passed": true
+    },
+    {
+      "name": "world_hash",
+      "passed": true
+    },
+    {
+      "name": "executed_snapshot_hashes",
+      "passed": true,
+      "detail": {
+        "build_world.py": true,
+        "run_experiment.py": true,
+        "tf_experiment.py": true,
+        "verify_artifacts.py": true
+      }
+    },
+    {
+      "name": "result_copies_byte_identical",
+      "passed": true,
+      "detail": {
+        "late_static_subscriber.json": true,
+        "lookups.csv": true,
+        "lookups.json": true,
+        "poses_testadas.json": true,
+        "summary.json": true
+      }
+    },
+    {
+      "name": "sdf_exact_enunciado_offsets",
+      "passed": true,
+      "detail": {
+        "base_footprint": true,
+        "lidar_link": true,
+        "wheel_fl_link": true,
+        "wheel_fr_link": true,
+        "wheel_rl_link": true,
+        "wheel_rr_link": true
+      }
+    },
+    {
+      "name": "sdf_model_base_coincident",
+      "passed": true
+    },
+    {
+      "name": "sdf_initial_pose",
+      "passed": true
+    },
+    {
+      "name": "sdf_seven_links",
+      "passed": true
+    },
+    {
+      "name": "sdf_six_fixed_joints",
+      "passed": true
+    },
+    {
+      "name": "sdf_static_representation",
+      "passed": true
+    },
+    {
+      "name": "wheel_visual_rotation_not_link_rotation",
+      "passed": true
+    },
+    {
+      "name": "one_static_message_six_transforms",
+      "passed": true
+    },
+    {
+      "name": "static_values_match_slides",
+      "passed": true
+    },
+    {
+      "name": "dynamic_only_world_to_base",
+      "passed": true
+    },
+    {
+      "name": "tree_eight_frames_seven_edges",
+      "passed": true
+    },
+    {
+      "name": "one_parent_no_cycle",
+      "passed": true
+    },
+    {
+      "name": "dynamic_capture_count_complete",
+      "passed": true
+    },
+    {
+      "name": "raw_poses_present",
+      "passed": true
+    },
+    {
+      "name": "dynamic_stamps_unique",
+      "passed": true
+    },
+    {
+      "name": "dynamic_equal_observed_simulator",
+      "passed": true
+    },
+    {
+      "name": "clock_monotone_simulated",
+      "passed": true
+    },
+    {
+      "name": "dynamic_time_within_clock_observation",
+      "passed": true
+    },
+    {
+      "name": "all_transforms_finite_normalized_rigid",
+      "passed": true
+    },
+    {
+      "name": "all_raw_link_geometry_matches",
+      "passed": true
+    },
+    {
+      "name": "late_subscriber_after_initial_static_reception",
+      "passed": true
+    },
+    {
+      "name": "late_subscriber_receives_original_six",
+      "passed": true
+    },
+    {
+      "name": "late_subscriber_without_republication",
+      "passed": true
+    },
+    {
+      "name": "late_latency_recomputed",
+      "passed": true
+    },
+    {
+      "name": "three_distinct_pose_tests",
+      "passed": true
+    },
+    {
+      "name": "168_queries_total",
+      "passed": true
+    },
+    {
+      "name": "identity_planar: requested_pose_observed",
+      "passed": true
+    },
+    {
+      "name": "identity_planar: observation_is_raw",
+      "passed": true
+    },
+    {
+      "name": "identity_planar: exact_clock_and_dynamic_sample",
+      "passed": true
+    },
+    {
+      "name": "identity_planar: complete_ordered_pairs",
+      "passed": true
+    },
+    {
+      "name": "identity_planar: every_lookup_independent_algebra",
+      "passed": true
+    },
+    {
+      "name": "translation: requested_pose_observed",
+      "passed": true
+    },
+    {
+      "name": "translation: observation_is_raw",
+      "passed": true
+    },
+    {
+      "name": "translation: exact_clock_and_dynamic_sample",
+      "passed": true
+    },
+    {
+      "name": "translation: complete_ordered_pairs",
+      "passed": true
+    },
+    {
+      "name": "translation: every_lookup_independent_algebra",
+      "passed": true
+    },
+    {
+      "name": "yaw_90: requested_pose_observed",
+      "passed": true
+    },
+    {
+      "name": "yaw_90: observation_is_raw",
+      "passed": true
+    },
+    {
+      "name": "yaw_90: exact_clock_and_dynamic_sample",
+      "passed": true
+    },
+    {
+      "name": "yaw_90: complete_ordered_pairs",
+      "passed": true
+    },
+    {
+      "name": "yaw_90: every_lookup_independent_algebra",
+      "passed": true
+    },
+    {
+      "name": "168_inverse_products_identity",
+      "passed": true
+    },
+    {
+      "name": "168_nonzero_point_roundtrips",
+      "passed": true
+    },
+    {
+      "name": "1008_three_frame_compositions",
+      "passed": true
+    },
+    {
+      "name": "csv_consistent_with_json",
+      "passed": true
+    },
+    {
+      "name": "executor_pass_count_consistent",
+      "passed": true
+    }
+  ],
+  "counts": {
+    "poses": 3,
+    "lookups": 168,
+    "frames": 8,
+    "edges": 7,
+    "observed_pose_batches": 47,
+    "clock_messages": 1915,
+    "static_messages": 1,
+    "static_transforms": 6,
+    "dynamic_messages": 41,
+    "dynamic_transforms": 41,
+    "dynamic_sends_reported": 41,
+    "pairwise_inverse_products": 168,
+    "point_roundtrips": 168,
+    "three_frame_compositions": 1008
+  },
+  "metrics": {
+    "max_lookup_translation_error_m": 3.554447978966673e-16,
+    "max_lookup_rotation_matrix_error": 0.0,
+    "max_raw_link_matrix_error": 1.1102230246251565e-16,
+    "max_inverse_product_matrix_error": 1.5099033134902128e-16,
+    "max_nonzero_point_roundtrip_error_m": 2.3714374201337736e-16,
+    "max_three_frame_composition_matrix_error": 2.220446049250313e-16,
+    "late_subscriber_latency_wall_s": 0.0007979129999995394,
+    "late_subscription_after_first_static_reception_s": 0.999712777,
+    "clock_first_ns": 2000000,
+    "clock_last_ns": 2352000000,
+    "observed_stamps_not_individually_captured_in_clock": [
+      1100000000,
+      1150000000,
+      1200000000,
+      1300000000,
+      1350000000,
+      1700000000,
+      1750000000
+    ]
+  },
+  "pose_results": [
+    {
+      "name": "identity_planar",
+      "simulation_stamp_ns": 1250000000,
+      "lookups": 56,
+      "observed_base_translation": [
+        0.0,
+        0.0,
+        0.16
+      ],
+      "observed_base_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "world_origins": {
+        "world": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_link": [
+          0.0,
+          0.0,
+          0.16
+        ],
+        "base_footprint": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lidar_link": [
+          0.0,
+          0.0,
+          0.36
+        ],
+        "wheel_fl_link": [
+          0.18,
+          0.14,
+          0.13
+        ],
+        "wheel_fr_link": [
+          0.18,
+          -0.14,
+          0.13
+        ],
+        "wheel_rl_link": [
+          -0.18,
+          0.14,
+          0.13
+        ],
+        "wheel_rr_link": [
+          -0.18,
+          -0.14,
+          0.13
+        ]
+      },
+      "max_raw_global_link_error": 0.0,
+      "max_lookup_translation_error_m": 2.7755575615628914e-17,
+      "max_lookup_rotation_matrix_error": 0.0
+    },
+    {
+      "name": "translation",
+      "simulation_stamp_ns": 1650000000,
+      "lookups": 56,
+      "observed_base_translation": [
+        1.0,
+        -0.5,
+        0.16
+      ],
+      "observed_base_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "world_origins": {
+        "world": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_link": [
+          1.0,
+          -0.5,
+          0.16
+        ],
+        "base_footprint": [
+          1.0,
+          -0.5,
+          0.0
+        ],
+        "lidar_link": [
+          1.0,
+          -0.5,
+          0.36
+        ],
+        "wheel_fl_link": [
+          1.18,
+          -0.36,
+          0.13
+        ],
+        "wheel_fr_link": [
+          1.18,
+          -0.64,
+          0.13
+        ],
+        "wheel_rl_link": [
+          0.8200000000000001,
+          -0.36,
+          0.13
+        ],
+        "wheel_rr_link": [
+          0.8200000000000001,
+          -0.64,
+          0.13
+        ]
+      },
+      "max_raw_global_link_error": 0.0,
+      "max_lookup_translation_error_m": 5.551115123125783e-17,
+      "max_lookup_rotation_matrix_error": 0.0
+    },
+    {
+      "name": "yaw_90",
+      "simulation_stamp_ns": 2050000000,
+      "lookups": 56,
+      "observed_base_translation": [
+        1.0,
+        -0.5,
+        0.16
+      ],
+      "observed_base_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "world_origins": {
+        "world": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_link": [
+          1.0,
+          -0.5,
+          0.16
+        ],
+        "base_footprint": [
+          1.0,
+          -0.5,
+          0.0
+        ],
+        "lidar_link": [
+          1.0,
+          -0.5,
+          0.36
+        ],
+        "wheel_fl_link": [
+          0.86,
+          -0.31999999999999995,
+          0.13
+        ],
+        "wheel_fr_link": [
+          1.1400000000000001,
+          -0.32000000000000006,
+          0.13
+        ],
+        "wheel_rl_link": [
+          0.86,
+          -0.6799999999999999,
+          0.13
+        ],
+        "wheel_rr_link": [
+          1.14,
+          -0.68,
+          0.13
+        ]
+      },
+      "max_raw_global_link_error": 1.1102230246251565e-16,
+      "max_lookup_translation_error_m": 3.554447978966673e-16,
+      "max_lookup_rotation_matrix_error": 0.0
+    }
+  ],
+  "lookup_results": [
+    {
+      "pose": "identity_planar",
+      "target": "world",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "world",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "world",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "world",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "world",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "world",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "world",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_link",
+      "source": "lidar_link",
+      "translation_error_m": 2.7755575615628914e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_footprint",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_footprint",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_footprint",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_footprint",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_footprint",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_footprint",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "base_footprint",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "lidar_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "lidar_link",
+      "source": "base_link",
+      "translation_error_m": 2.7755575615628914e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "lidar_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "lidar_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "lidar_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "lidar_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "lidar_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fl_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fl_link",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fl_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fl_link",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fl_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fl_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fl_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fr_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fr_link",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fr_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fr_link",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fr_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fr_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_fr_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rl_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rl_link",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rl_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rl_link",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rl_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rl_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rl_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rr_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rr_link",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rr_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rr_link",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rr_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rr_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "identity_planar",
+      "target": "wheel_rr_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "world",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "world",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "world",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "world",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "world",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "world",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "world",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_link",
+      "source": "lidar_link",
+      "translation_error_m": 2.7755575615628914e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_footprint",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_footprint",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_footprint",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_footprint",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_footprint",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_footprint",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "base_footprint",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "lidar_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "lidar_link",
+      "source": "base_link",
+      "translation_error_m": 2.7755575615628914e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "lidar_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "lidar_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "lidar_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "lidar_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "lidar_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fl_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fl_link",
+      "source": "base_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fl_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fl_link",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fl_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fl_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fl_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fr_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fr_link",
+      "source": "base_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fr_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fr_link",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fr_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fr_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_fr_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rl_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rl_link",
+      "source": "base_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rl_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rl_link",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rl_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rl_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rl_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rr_link",
+      "source": "world",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rr_link",
+      "source": "base_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rr_link",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rr_link",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rr_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rr_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "translation",
+      "target": "wheel_rr_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "world",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "world",
+      "source": "base_footprint",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "world",
+      "source": "lidar_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "world",
+      "source": "wheel_fl_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "world",
+      "source": "wheel_fr_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "world",
+      "source": "wheel_rl_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "world",
+      "source": "wheel_rr_link",
+      "translation_error_m": 1.1102230246251565e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_link",
+      "source": "world",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_link",
+      "source": "base_footprint",
+      "translation_error_m": 1.1102230246251565e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_link",
+      "source": "lidar_link",
+      "translation_error_m": 1.1443916996305594e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 8.777083671441753e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 1.962615573354719e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 1.415262216750919e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 3.925231146709438e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_footprint",
+      "source": "world",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_footprint",
+      "source": "base_link",
+      "translation_error_m": 1.1102230246251565e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_footprint",
+      "source": "lidar_link",
+      "translation_error_m": 1.1102230246251565e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_footprint",
+      "source": "wheel_fl_link",
+      "translation_error_m": 8.777083671441753e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_footprint",
+      "source": "wheel_fr_link",
+      "translation_error_m": 8.777083671441753e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_footprint",
+      "source": "wheel_rl_link",
+      "translation_error_m": 1.6184142622847344e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "base_footprint",
+      "source": "wheel_rr_link",
+      "translation_error_m": 1.962615573354719e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "lidar_link",
+      "source": "world",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "lidar_link",
+      "source": "base_link",
+      "translation_error_m": 1.1443916996305594e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "lidar_link",
+      "source": "base_footprint",
+      "translation_error_m": 1.1102230246251565e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "lidar_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 8.777083671441753e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "lidar_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 8.777083671441753e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "lidar_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 1.6184142622847344e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "lidar_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 1.962615573354719e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fl_link",
+      "source": "world",
+      "translation_error_m": 1.1102230246251565e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fl_link",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fl_link",
+      "source": "base_footprint",
+      "translation_error_m": 1.2412670766236366e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fl_link",
+      "source": "lidar_link",
+      "translation_error_m": 1.2412670766236366e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fl_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 6.064704420326655e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fl_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 2.247920624934596e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fl_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 2.3551386880256624e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fr_link",
+      "source": "world",
+      "translation_error_m": 1.1102230246251565e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fr_link",
+      "source": "base_link",
+      "translation_error_m": 0.0,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fr_link",
+      "source": "base_footprint",
+      "translation_error_m": 1.2412670766236366e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fr_link",
+      "source": "lidar_link",
+      "translation_error_m": 1.2412670766236366e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fr_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 6.064704420326656e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fr_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 2.3551386880256624e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_fr_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 2.247920624934596e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rl_link",
+      "source": "world",
+      "translation_error_m": 1.1102230246251565e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rl_link",
+      "source": "base_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rl_link",
+      "source": "base_footprint",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rl_link",
+      "source": "lidar_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rl_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 1.8741406512043207e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rl_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 1.2412670766236366e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rl_link",
+      "source": "wheel_rr_link",
+      "translation_error_m": 9.732040507164865e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rr_link",
+      "source": "world",
+      "translation_error_m": 2.482534153247273e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rr_link",
+      "source": "base_link",
+      "translation_error_m": 5.551115123125783e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rr_link",
+      "source": "base_footprint",
+      "translation_error_m": 2.0014830212433605e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rr_link",
+      "source": "lidar_link",
+      "translation_error_m": 2.0014830212433605e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rr_link",
+      "source": "wheel_fl_link",
+      "translation_error_m": 3.554447978966673e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rr_link",
+      "source": "wheel_fr_link",
+      "translation_error_m": 2.685179449072268e-16,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    },
+    {
+      "pose": "yaw_90",
+      "target": "wheel_rr_link",
+      "source": "wheel_rl_link",
+      "translation_error_m": 9.732040507164863e-17,
+      "rotation_matrix_max_error": 0.0,
+      "timestamps_exact": true,
+      "passed": true
+    }
+  ],
+  "history": [
+    {
+      "folder": "attempts/20261018T201734Z",
+      "declared_dynamic_sends": 41,
+      "captured_dynamic_transforms": 40,
+      "lookups": 168,
+      "passed_lookups_reported_by_executor": 168,
+      "note": "Earlier attempt preserved; not the selected evidence."
+    }
+  ],
+  "source_sha256": {
+    "attempts/20261018T202027Z/bridge.log": "8b56b8a63df758477b5fcce8687710ea41748d139432e04b9ca5efc0adf20caf",
+    "attempts/20261018T202027Z/captures/clock.jsonl": "3e48e2ec11563591ed9a839b4f236b01aacd7dde282e74a363ee7e3aa8cef8c3",
+    "attempts/20261018T202027Z/captures/identity_planar_set_pose.log": "46eeeedc969f106320d874ff0cb0c5c1ea169952665865f64b8f5318d626c8a3",
+    "attempts/20261018T202027Z/captures/late_static_subscriber.json": "d44e76a8e4bd7d8d26b6e85515cf489386777e1de56dfb16488dcd56e7af9830",
+    "attempts/20261018T202027Z/captures/lookups.csv": "d92dfefaa49ca1e9cc6c829e4f5cd9c57d4195662146805ececee639361d3fe5",
+    "attempts/20261018T202027Z/captures/lookups.json": "326cafc2dc5f9202b2574c31deb9721b2bde2f72b95edf6f644521329a68eada",
+    "attempts/20261018T202027Z/captures/observed_poses.jsonl": "4deef940fd7f266d6ddc279deae4ae098d1675bdc5ecf47f8df26f2d2e4a1e41",
+    "attempts/20261018T202027Z/captures/poses_testadas.json": "a5daf5cd08efd0a33bca425bbe96fca7db3d929067bb1937a815ac98a7b5e395",
+    "attempts/20261018T202027Z/captures/summary.json": "f419db2f987d114c09b5e7ce12e4d81f4cb83cc0ebbe220b31e30a15ebed6e90",
+    "attempts/20261018T202027Z/captures/tf_messages.jsonl": "51220ad8eb1d8b6559f14287eb57a62d4533dbc9f7b3830596785cd9282f4b3a",
+    "attempts/20261018T202027Z/captures/tf_static_messages.jsonl": "f9a5ecbb747f964ed410d730da4bd99274a6a0a9e351d5c7a79ba3fcbcd45d7f",
+    "attempts/20261018T202027Z/captures/translation_set_pose.log": "46eeeedc969f106320d874ff0cb0c5c1ea169952665865f64b8f5318d626c8a3",
+    "attempts/20261018T202027Z/captures/yaw_90_set_pose.log": "46eeeedc969f106320d874ff0cb0c5c1ea169952665865f64b8f5318d626c8a3",
+    "attempts/20261018T202027Z/execution.json": "bf0687acad6a370758a424a6a002adf94f675dd22af00f7aa81aa1b8c8452e21",
+    "attempts/20261018T202027Z/experiment.log": "bcc90d28a7b4f300c425cdbd3e5c3ff3150538ae438c1d97d66bb29c38533b82",
+    "attempts/20261018T202027Z/gazebo.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T202027Z/gazebo_version.log": "6e9006c0320daca3fd7c6d3b7ea321b1bd09c4f35016de6d1b5a6cf35d0a1ade",
+    "attempts/20261018T202027Z/package_versions.log": "5c107bbe94080d9f2d29d299bc4d48f2646f4febd27bc2cd0f4eae5d6cab7c2a",
+    "attempts/20261018T202027Z/scripts/build_world.py": "83c2d2d06cd5fed36b01026d3ed686e169c1fe39c1ebdd2fcbccb1916d57d5cd",
+    "attempts/20261018T202027Z/scripts/run_experiment.py": "313805cf9a7198e5499d188d5cbf888c7d62c20978544243f23cc83df9fa6dff",
+    "attempts/20261018T202027Z/scripts/tf_experiment.py": "a8a3e3ba3014dc640894b888cdc40e502127f528e69337b41baef5207c6ec9f7",
+    "attempts/20261018T202027Z/scripts/verify_artifacts.py": "67c8d08710b03cce2e87461c47661fa538514cf04d52f2021eff4f95ac3ac839",
+    "attempts/20261018T202027Z/sdf_validation.log": "581e1adf70bd048b67b37b74d7e86c4914095ff3f6ca4164e452e18465907d34",
+    "attempts/20261018T202027Z/tf_demo.sdf": "c32924f8da41e894579b9c99fedf60700b0bf0fc6c217a297dbfe744227c658a",
+    "fontes/SRI4-pagina-027.png": "05d7e0f19a911ea2d0f2e776e90db797c1e1f07825c22633662bbd746161dcd8",
+    "fontes/SRI4-pagina-027.txt": "57130283ca7cc12d445353bb5a1954d8f416a6e548f02ab7a89d7572b1dd2b7e",
+    "fontes/SRI4-TF-pagina-034.png": "5c6fa7ab6089d0b5bb1f49768aa4a3a102a6436b5d424e683688428849654498",
+    "fontes/SRI4-TF-pagina-034.txt": "08bc0650983fba8161ebcfa05e712f83b42fa3927c79219b3039af37a1588364",
+    "resultados/selected_run.json": "ec23c813158af0404972a81f8ee73df9770a3a43c96a6f8db2717ab9ab62fe19"
+  },
+  "limitations": [
+    "Static didactic model, no collision/sensor elements or moving wheel joints; no physical motion validation.",
+    "Three poses were imposed by a service; no navigation, odometry or SLAM was performed.",
+    "Only planar poses and yaw 0/90 degrees were exercised; interpolating across the imposed jump is not evidence of a physical path.",
+    "Clock capture may omit intermediate ticks during blocking service calls; exact query timestamps are separately checked.",
+    "Finite scenario checks validate numerical results at captured timestamps, not all possible configurations or operational safety.",
+    "No new simulation or external process was executed by this audit; executor code and results were read only."
+  ]
+}

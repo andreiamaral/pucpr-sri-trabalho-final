@@ -1,0 +1,94 @@
+{
+  "all_passed": true,
+  "check_count": 12,
+  "checks": [
+    {
+      "name": "published_expected_frames",
+      "passed": true
+    },
+    {
+      "name": "received_expected_frames",
+      "passed": true
+    },
+    {
+      "name": "detections_and_annotation_for_each_valid_frame",
+      "passed": true
+    },
+    {
+      "name": "all_status_received",
+      "passed": true
+    },
+    {
+      "name": "detector_executed_on_cuda",
+      "passed": true
+    },
+    {
+      "name": "unique_published_stamps",
+      "passed": true
+    },
+    {
+      "name": "received_pixels_identical",
+      "passed": true
+    },
+    {
+      "name": "valid_inputs_inferred_and_delivered",
+      "passed": true
+    },
+    {
+      "name": "headers_and_sizes_preserved",
+      "passed": true
+    },
+    {
+      "name": "boxes_classes_scores_valid",
+      "passed": true
+    },
+    {
+      "name": "invalid_encoding_rejected_without_detections",
+      "passed": true
+    },
+    {
+      "name": "no_duplicate_delivery_records",
+      "passed": true
+    }
+  ],
+  "valid_images": 12,
+  "invalid_messages": 1,
+  "detection_count": 78,
+  "model_sha256": "68770796523e4048db953e429b666ceada66f6363c4293d56a0f82cf8ca58456",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "device": "cuda:0",
+  "classes": {
+    "0": "helmet",
+    "1": "gloves",
+    "2": "vest",
+    "3": "boots",
+    "4": "goggles",
+    "5": "none",
+    "6": "Person",
+    "7": "no_helmet",
+    "8": "no_goggle",
+    "9": "no_gloves",
+    "10": "no_boots"
+  },
+  "inference_parameters": {
+    "imgsz": 416,
+    "confidence": 0.25,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "rect": false,
+    "half": false
+  },
+  "predict_synchronized_wall_s": {
+    "min": 0.013660751999850618,
+    "max": 0.01964664199977051,
+    "mean": 0.017633988750048957
+  },
+  "source_sha256": {
+    "published.json": "511af1e55dfc5e66801c673d27f544e6347b015b88f230d5c1dfc9fe8ccfbadf",
+    "observed.json": "b9c87c4dc6d011c626d1070bcf500cc0fa6a46bba1e0de03d316b1d2f4e83dd8",
+    "detector.jsonl": "f964a1887dc13b1dc5eaaf8e4c2df19f2a99a59c12131895b9e10fec235c787a",
+    "publisher.jsonl": "0ce4a4dcabf6028f58a24cc8d2b2c759419079dee19c9365b1824ee905d997b5",
+    "observer.jsonl": "b068a1d61d5a8707c514591483b6e2707e257d2f5aeaef5b787075a64f48e60f"
+  },
+  "scope": "Twelve deterministic held-out dataset images replayed through actual ROS 2 topics; fresh GPU inference in detector process. One additional invalid-encoding message. No physical camera, tracking, 3D pose, safety deployment or robot motion."
+}

@@ -1,0 +1,19 @@
+[INFO] [1794091751.703526545] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794091752.206473620] [behavior_server]: Configuring
+[INFO] [1794091752.210496544] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[INFO] [1794091752.214907975] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[INFO] [1794091752.218977885] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[INFO] [1794091752.224138492] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[INFO] [1794091752.228854006] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[INFO] [1794091752.241638755] [behavior_server]: Configuring spin
+[INFO] [1794091752.249094305] [behavior_server]: Configuring backup
+[INFO] [1794091752.253304185] [behavior_server]: Configuring drive_on_heading
+[INFO] [1794091752.258964221] [behavior_server]: Configuring wait
+[INFO] [1794091752.263225585] [behavior_server]: Configuring assisted_teleop
+[INFO] [1794091878.785916610] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794091878.786002711] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1794091878.786043875] [behavior_server]: Cleaning up
+[INFO] [1794091878.788492109] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.

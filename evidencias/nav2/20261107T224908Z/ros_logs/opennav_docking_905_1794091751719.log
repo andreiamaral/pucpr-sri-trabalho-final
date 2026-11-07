@@ -1,0 +1,14 @@
+[INFO] [1794091751.753444578] [docking_server]: 
+	docking_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794091751.754868612] [docking_server]: Creating docking_server
+[INFO] [1794091752.476561355] [docking_server]: Configuring docking_server
+[INFO] [1794091752.476590546] [docking_server]: Controller frequency set to 50.0000Hz
+[INFO] [1794091752.504960699] [docking_server]: Created charging dock plugin nova_carter_dock of type opennav_docking::SimpleChargingDock
+[INFO] [1794091752.509044323] [docking_server]: Loading docks from parameter file.
+[INFO] [1794091752.510386959] [docking_server]: Docking Server has 1 dock types and 3 dock instances available.
+[INFO] [1794091878.785960573] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794091878.786025285] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[INFO] [1794091878.786183145] [docking_server]: Cleaning up docking_server
+[INFO] [1794091878.806026554] [docking_server]: Destroying bond (docking_server) to lifecycle manager.

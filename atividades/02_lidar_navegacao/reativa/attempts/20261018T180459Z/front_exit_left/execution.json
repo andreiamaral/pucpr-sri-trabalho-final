@@ -1,0 +1,85 @@
+{
+  "started_utc": "2026-10-18T18:04:59.303364+00:00",
+  "scenario": "front_exit_left",
+  "ros_domain_id": 188,
+  "webots_port": 14880,
+  "commands": [
+    {
+      "label": "webots",
+      "argv": [
+        "xvfb-run",
+        "-a",
+        "/home/andre/puc_simulators/webots/webots",
+        "--batch",
+        "--mode=realtime",
+        "--no-rendering",
+        "--stdout",
+        "--stderr",
+        "--port=14880",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180459Z/front_exit_left/scenario.wbt"
+      ],
+      "pid": 665
+    },
+    {
+      "label": "driver",
+      "argv": [
+        "/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots-controller",
+        "--robot-name=TurtleBot3Burger",
+        "--protocol=ipc",
+        "--port=14880",
+        "ros2",
+        "--ros-args",
+        "-p",
+        "robot_description:=/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180459Z/front_exit_left/robot.urdf",
+        "-p",
+        "set_robot_state_publisher:=false"
+      ],
+      "pid": 667
+    },
+    {
+      "label": "controller",
+      "argv": [
+        "python3",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180459Z/scripts/reactive_controller.py",
+        "--folder",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180459Z/front_exit_left",
+        "--scenario",
+        "front_exit_left",
+        "--duration",
+        "25.0"
+      ],
+      "pid": 670
+    }
+  ],
+  "hashes": {
+    "config.json": "c564a778d647983994dec13b85269c281242c37cb091bef88a6f5866cea92073",
+    "robot.urdf": "45a3630d24491109fb30ec85091574cd036209a6a7b1d8b172b05a12a9909b0f",
+    "scenario.wbt": "523648f695a47196045db9c667d342b713f4a87636f91acb11b271e48ce7ca2d"
+  },
+  "controller_exit_code": 0,
+  "finished_utc": "2026-10-18T18:05:30.858166+00:00",
+  "cleanup": [
+    {
+      "label": "controller",
+      "pgid": 670,
+      "initial_poll": 0,
+      "group_killed": false,
+      "exit_code": 0
+    },
+    {
+      "label": "driver",
+      "pgid": 667,
+      "initial_poll": null,
+      "group_killed": false,
+      "exit_code": -15
+    },
+    {
+      "label": "webots",
+      "pgid": 665,
+      "initial_poll": null,
+      "group_killed": false,
+      "exit_code": -15
+    }
+  ],
+  "result_code": 0
+}

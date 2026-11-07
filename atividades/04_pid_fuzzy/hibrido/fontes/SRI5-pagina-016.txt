@@ -1,0 +1,10 @@
+A Base de Regras
+ O Coração do Sistema: A Lógica Humana
+ Aqui nós escrevemos o nosso conhecimento especialista em formato de regras 
+simples. É a parte mais intuitiva!
+ Exemplos de regras para a Turtlesim:
+ REGRA 1: SE a erro_distancia é PERTO E o erro_angular é ZERO, ENTÃO a 
+velocidade_linear é LENTA.
+ REGRA 2: SE a erro_distancia é LONGE, ENTÃO a velocidade_linear é RÁPIDA.
+ REGRA 3: SE o erro_angular é POSITIVO_GRANDE, ENTÃO a velocidade_angular é 
+NEGATIVA_RÁPIDA.

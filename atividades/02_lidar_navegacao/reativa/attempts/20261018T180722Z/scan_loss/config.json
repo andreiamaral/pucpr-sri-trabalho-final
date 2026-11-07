@@ -1,0 +1,16 @@
+{
+  "duration": 8.0,
+  "obstacles": [],
+  "expected_turn": null,
+  "drop_after": 4.0,
+  "name": "scan_loss",
+  "model": "official Webots R2025a TurtleBot3Burger",
+  "sensor_noise": 0,
+  "conservative_base_radius_m": 0.12,
+  "scan_sensor_translation_in_base": [
+    -0.03,
+    0,
+    0.173
+  ],
+  "pose_used_by_controller": false
+}

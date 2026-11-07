@@ -1,0 +1,98 @@
+{
+  "scope": "Descriptive comparison of one selected arrival run per controller/scenario; no statistical superiority claim.",
+  "timing_definition": "Last /clock received at terminal minus simulated stamp of first recorded PID/Fuzzy calculation; includes settling, excludes initial warmup.",
+  "position_reference": "Truth XY aligned to first encoder origin; goal is XY without final heading.",
+  "rows": [
+    {
+      "scenario": "straight",
+      "target_odom_xy": [
+        1.2,
+        0.0
+      ],
+      "pid_run": "attempts/20261018T210056Z_straight",
+      "fuzzy_run": "attempts/20261018T224904Z_straight",
+      "pid": {
+        "control_to_terminal_s": 9.3,
+        "final_odom_error_m": 0.028265040000005293,
+        "final_truth_error_m": 0.02811171686669711,
+        "truth_path_m": 1.1718890544510563,
+        "truth_yaw_travel_rad": 7.720311570924565e-05
+      },
+      "fuzzy": {
+        "final_odom_error_m": 0.02826503999999974,
+        "final_truth_error_m": 0.027992490862663633,
+        "truth_path_m": 1.1720082255691768,
+        "truth_yaw_travel_rad": 7.690325805853604e-05,
+        "control_to_terminal_s": 11.520000000000001
+      },
+      "fuzzy_minus_pid": {
+        "control_to_terminal_s": 2.2200000000000006,
+        "final_odom_error_m": -5.551115123125783e-15,
+        "final_truth_error_m": -0.000119226004033475,
+        "truth_path_m": 0.00011917111812054237,
+        "truth_yaw_travel_rad": -2.998576507096118e-07
+      }
+    },
+    {
+      "scenario": "diagonal",
+      "target_odom_xy": [
+        1.2,
+        1.0
+      ],
+      "pid_run": "attempts/20261018T210113Z_diagonal",
+      "fuzzy_run": "attempts/20261018T224923Z_diagonal",
+      "pid": {
+        "control_to_terminal_s": 12.600000000000001,
+        "final_odom_error_m": 0.027512052739688268,
+        "final_truth_error_m": 0.026766884648859218,
+        "truth_path_m": 1.53578834648862,
+        "truth_yaw_travel_rad": 0.7232207212342008
+      },
+      "fuzzy": {
+        "final_odom_error_m": 0.02897520935237155,
+        "final_truth_error_m": 0.028372756103226145,
+        "truth_path_m": 1.534130140769676,
+        "truth_yaw_travel_rad": 1.2836863510727112,
+        "control_to_terminal_s": 15.540000000000003
+      },
+      "fuzzy_minus_pid": {
+        "control_to_terminal_s": 2.9400000000000013,
+        "final_odom_error_m": 0.0014631566126832828,
+        "final_truth_error_m": 0.0016058714543669278,
+        "truth_path_m": -0.0016582057189440391,
+        "truth_yaw_travel_rad": 0.5604656298385104
+      }
+    },
+    {
+      "scenario": "behind",
+      "target_odom_xy": [
+        -0.8,
+        -0.6
+      ],
+      "pid_run": "attempts/20261018T210132Z_behind",
+      "fuzzy_run": "attempts/20261018T224945Z_behind",
+      "pid": {
+        "control_to_terminal_s": 11.4,
+        "final_odom_error_m": 0.028060665289946315,
+        "final_truth_error_m": 0.027273602818636368,
+        "truth_path_m": 0.9732640634776163,
+        "truth_yaw_travel_rad": 2.526068469507464
+      },
+      "fuzzy": {
+        "final_odom_error_m": 0.02900688610752129,
+        "final_truth_error_m": 0.028330551872550708,
+        "truth_path_m": 0.9721884590811296,
+        "truth_yaw_travel_rad": 2.924679837644154,
+        "control_to_terminal_s": 14.320000000000002
+      },
+      "fuzzy_minus_pid": {
+        "control_to_terminal_s": 2.9200000000000017,
+        "final_odom_error_m": 0.0009462208175749741,
+        "final_truth_error_m": 0.0010569490539143397,
+        "truth_path_m": -0.0010756043964866846,
+        "truth_yaw_travel_rad": 0.39861136813668985
+      }
+    }
+  ],
+  "baseline_manifest_sha256": "8a9546f4e0d48e1bfca2de8c295ae5d2a097027804107155e9ee9c8131e09027"
+}

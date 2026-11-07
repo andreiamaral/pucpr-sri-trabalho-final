@@ -1,0 +1,30 @@
+{
+  "all_five_latest_passed": true,
+  "latest": {
+    "free": {
+      "folder": "attempts\\20261018T180323Z\\free",
+      "passed": true,
+      "failed_checks": []
+    },
+    "front_exit_left": {
+      "folder": "attempts\\20261018T180459Z\\front_exit_left",
+      "passed": true,
+      "failed_checks": []
+    },
+    "front_exit_right": {
+      "folder": "attempts\\20261018T180459Z\\front_exit_right",
+      "passed": true,
+      "failed_checks": []
+    },
+    "scan_loss": {
+      "folder": "attempts\\20261018T180722Z\\scan_loss",
+      "passed": true,
+      "failed_checks": []
+    },
+    "no_initial_scan": {
+      "folder": "attempts\\20261018T180722Z\\no_initial_scan",
+      "passed": true,
+      "failed_checks": []
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "terminal": "TIMEOUT",
+  "terminal_clock": 2.06,
+  "finished_clock": 3.2600000000000002,
+  "last_accepted_odom": {
+    "stamp_ns": 3260000000,
+    "t_sim": 3.2600000000000002,
+    "x": 0.20993412000000003,
+    "y": 0.0,
+    "yaw": 0.0
+  },
+  "wall_elapsed_s": 5.978954337999994
+}

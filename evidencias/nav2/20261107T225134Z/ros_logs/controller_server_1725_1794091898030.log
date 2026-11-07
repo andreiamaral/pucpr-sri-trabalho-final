@@ -1,0 +1,57 @@
+[INFO] [1794091898.547794546] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794091898.647664087] [controller_server]: Creating controller server
+[INFO] [1794091898.657708079] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794091898.666515208] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1794091899.624293680] [controller_server]: Configuring controller interface
+[INFO] [1794091899.624313675] [controller_server]: getting progress checker plugins..
+[INFO] [1794091899.624467355] [controller_server]: getting goal checker plugins..
+[INFO] [1794091899.624694249] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1794091899.624718619] [local_costmap.local_costmap]: Configuring
+[INFO] [1794091899.631171056] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[INFO] [1794091899.637081091] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1794091899.638989204] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1794091899.639004535] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1794091899.639153680] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1794091899.645830795] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1794091899.645850380] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1794091899.646076095] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1794091899.658908980] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1794091899.659069230] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[INFO] [1794091899.662126523] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1794091899.662366616] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[INFO] [1794091899.682124968] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1794091899.682550343] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1794091899.695365202] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1794091899.695652044] [controller_server]: Critic plugin initialized
+[INFO] [1794091899.695754021] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1794091899.696073415] [controller_server]: Critic plugin initialized
+[INFO] [1794091899.696172455] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1794091899.696299507] [controller_server]: Critic plugin initialized
+[INFO] [1794091899.696337555] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1794091899.696499107] [controller_server]: Critic plugin initialized
+[INFO] [1794091899.696653401] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1794091899.696833962] [controller_server]: Critic plugin initialized
+[INFO] [1794091899.697036875] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1794091899.697206738] [controller_server]: Critic plugin initialized
+[INFO] [1794091899.697284994] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1794091899.697368265] [controller_server]: Critic plugin initialized
+[INFO] [1794091899.697376111] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1794091903.257263496] [controller_server]: Activating
+[INFO] [1794091903.257296150] [local_costmap.local_costmap]: Activating
+[INFO] [1794091903.257302335] [local_costmap.local_costmap]: Checking transform
+[INFO] [1794091903.257798102] [local_costmap.local_costmap]: start
+[INFO] [1794091903.460135987] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1794091905.121308396] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794091905.121357710] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1794091905.121387801] [controller_server]: Deactivating
+[INFO] [1794091905.121413318] [local_costmap.local_costmap]: Deactivating
+[INFO] [1794091905.258074776] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1794091905.268328481] [controller_server]: Cleaning up
+[INFO] [1794091905.268435600] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1794091905.279050521] [controller_server]: Destroying bond (controller_server) to lifecycle manager.

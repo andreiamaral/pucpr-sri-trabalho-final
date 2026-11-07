@@ -1,0 +1,41 @@
+{
+  "scenario": "short_timeout",
+  "rho_tolerance_m": 0.035,
+  "truth_diagnostic_tolerance_m": 0.08,
+  "settle_s": 0.5,
+  "terminal_hold_s": 1.2,
+  "warmup_s": 0.6,
+  "odom_stale_wall_s": 0.5,
+  "odom_stale_sim_s": 0.5,
+  "max_control_dt_s": 0.2,
+  "sim_timeout_s": 2.0,
+  "wall_timeout_s": 85.0,
+  "turn_enter_rad": 0.55,
+  "turn_release_rad": 0.2,
+  "pid_linear": {
+    "kp": 0.8,
+    "ki": 0.03,
+    "kd": 0.08,
+    "derivative_tau_s": 0.12,
+    "integral_limit": 1.0,
+    "output_min": 0.0,
+    "output_max": 0.15
+  },
+  "pid_angular": {
+    "kp": 2.2,
+    "ki": 0.05,
+    "kd": 0.15,
+    "derivative_tau_s": 0.12,
+    "integral_limit": 1.0,
+    "output_min": -0.8,
+    "output_max": 0.8
+  },
+  "target_odom_xy": [
+    3.0,
+    0.0
+  ],
+  "expected_terminal": "TIMEOUT",
+  "seed": 199,
+  "target_frame": "odom",
+  "sensor_feedback": "wheel encoder odometry only; truth evaluation separate"
+}

@@ -1,0 +1,10 @@
+{
+  "source_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\lidar_odom_2026-10-18\\scripts\\odom_driver.py",
+  "source_sha256": "0c4a75b0384c10df96b51a3b05943c67d9ba618478d51ac0fcb1cff0233725f5",
+  "output": "scripts/pid_odom_driver.py",
+  "changes": [
+    "new ROS namespace and run environment variable",
+    "LiDAR acquisition disabled; physical sensor retained",
+    "encoder integration and motor actuation unchanged"
+  ]
+}

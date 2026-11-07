@@ -1,0 +1,7 @@
+[WARN] [1792346699.791765012] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1792346699.792966844] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+WARMUP 0.16 {'front': 0.9647997617721558, 'left': 3.5, 'right': 0.4012398421764374}
+ADVANCE 0.64 {'front': 0.9647954106330872, 'left': 3.5, 'right': 0.4012380540370941}
+TURN_LEFT 4.3 {'front': 0.5851008892059326, 'left': 3.5, 'right': 0.39997705817222595}
+ADVANCE 6.0600000000000005 {'front': 3.5, 'left': 3.5, 'right': 0.4622858464717865}
+FINISHED 25.02 {'front': 3.5, 'left': 3.5, 'right': 3.5}

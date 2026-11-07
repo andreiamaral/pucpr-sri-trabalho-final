@@ -1,0 +1,42 @@
+{
+  "all_passed": true,
+  "checks": "50/50",
+  "counts": {
+    "poses": 3,
+    "lookups": 168,
+    "frames": 8,
+    "edges": 7,
+    "observed_pose_batches": 47,
+    "clock_messages": 1915,
+    "static_messages": 1,
+    "static_transforms": 6,
+    "dynamic_messages": 41,
+    "dynamic_transforms": 41,
+    "dynamic_sends_reported": 41,
+    "pairwise_inverse_products": 168,
+    "point_roundtrips": 168,
+    "three_frame_compositions": 1008
+  },
+  "metrics": {
+    "max_lookup_translation_error_m": 3.554447978966673e-16,
+    "max_lookup_rotation_matrix_error": 0.0,
+    "max_raw_link_matrix_error": 1.1102230246251565e-16,
+    "max_inverse_product_matrix_error": 1.5099033134902128e-16,
+    "max_nonzero_point_roundtrip_error_m": 2.3714374201337736e-16,
+    "max_three_frame_composition_matrix_error": 2.220446049250313e-16,
+    "late_subscriber_latency_wall_s": 0.0007979129999995394,
+    "late_subscription_after_first_static_reception_s": 0.999712777,
+    "clock_first_ns": 2000000,
+    "clock_last_ns": 2352000000,
+    "observed_stamps_not_individually_captured_in_clock": [
+      1100000000,
+      1150000000,
+      1200000000,
+      1300000000,
+      1350000000,
+      1700000000,
+      1750000000
+    ]
+  },
+  "failed_checks": []
+}

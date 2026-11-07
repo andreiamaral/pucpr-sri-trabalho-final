@@ -1,0 +1,2186 @@
+{
+  "all_passed": true,
+  "check_count": 214,
+  "failed_count": 0,
+  "checks": [
+    {
+      "name": "six_prespecified_scenarios",
+      "passed": true
+    },
+    {
+      "name": "official_assets_hashes",
+      "passed": true
+    },
+    {
+      "name": "calibration_source_hash",
+      "passed": true
+    },
+    {
+      "name": "official_calibration_values",
+      "passed": true
+    },
+    {
+      "name": "straight: configuration_matches_predeclared",
+      "passed": true
+    },
+    {
+      "name": "straight: protocol_declared_before_execution",
+      "passed": true
+    },
+    {
+      "name": "straight: successful_process_and_expected_terminal",
+      "passed": true
+    },
+    {
+      "name": "straight: executed_snapshot_hashes",
+      "passed": true
+    },
+    {
+      "name": "straight: world_and_scenario_hashes",
+      "passed": true
+    },
+    {
+      "name": "straight: world_free_and_native_motion",
+      "passed": true
+    },
+    {
+      "name": "straight: native_times_unique_regular",
+      "passed": true
+    },
+    {
+      "name": "straight: native_origin_preserved",
+      "passed": true
+    },
+    {
+      "name": "straight: calibration_and_frames",
+      "passed": true
+    },
+    {
+      "name": "straight: ros_native_encoder_truth_exact",
+      "passed": true
+    },
+    {
+      "name": "straight: no_internal_ros_encoder_gaps",
+      "passed": true
+    },
+    {
+      "name": "straight: encoder_arc_independent",
+      "passed": true
+    },
+    {
+      "name": "straight: all_odometry_recalculated",
+      "passed": true
+    },
+    {
+      "name": "straight: all_dynamic_tf_recalculated",
+      "passed": true
+    },
+    {
+      "name": "straight: fuzzy_uses_accepted_odom_and_clock",
+      "passed": true
+    },
+    {
+      "name": "straight: valid_control_dt",
+      "passed": true
+    },
+    {
+      "name": "straight: errors_pose_recomputed",
+      "passed": true
+    },
+    {
+      "name": "straight: fuzzy_memberships_all_rules_area_moment_output_recomputed",
+      "passed": true,
+      "detail": {
+        "max_error": 4.996003610813204e-16
+      }
+    },
+    {
+      "name": "straight: gate_and_settle_states_recomputed",
+      "passed": true
+    },
+    {
+      "name": "straight: fuzzy_output_matches_published_commands",
+      "passed": true
+    },
+    {
+      "name": "straight: commands_bounded_and_finite",
+      "passed": true
+    },
+    {
+      "name": "straight: applied_wheel_rates_within_model_limits",
+      "passed": true,
+      "detail": {
+        "max_observed_rad_s": 3.9394360269360256,
+        "model_limit_rad_s": 6.67
+      }
+    },
+    {
+      "name": "straight: applied_twist_wheel_conversion",
+      "passed": true
+    },
+    {
+      "name": "straight: actual_motion_without_teleport",
+      "passed": true,
+      "detail": {
+        "path_m": 1.1720082255691768,
+        "max_step_m": 0.002600129766830233
+      }
+    },
+    {
+      "name": "straight: terminal_commands_zero",
+      "passed": true
+    },
+    {
+      "name": "straight: terminal_hold_duration",
+      "passed": true
+    },
+    {
+      "name": "straight: final_physical_stop",
+      "passed": true
+    },
+    {
+      "name": "straight: physical_stop_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "straight: sustained_odom_arrival",
+      "passed": true
+    },
+    {
+      "name": "straight: truth_diagnostic_arrival",
+      "passed": true,
+      "detail": {
+        "final_truth_error_m": 0.027992490862663633
+      }
+    },
+    {
+      "name": "diagonal: configuration_matches_predeclared",
+      "passed": true
+    },
+    {
+      "name": "diagonal: protocol_declared_before_execution",
+      "passed": true
+    },
+    {
+      "name": "diagonal: successful_process_and_expected_terminal",
+      "passed": true
+    },
+    {
+      "name": "diagonal: executed_snapshot_hashes",
+      "passed": true
+    },
+    {
+      "name": "diagonal: world_and_scenario_hashes",
+      "passed": true
+    },
+    {
+      "name": "diagonal: world_free_and_native_motion",
+      "passed": true
+    },
+    {
+      "name": "diagonal: native_times_unique_regular",
+      "passed": true
+    },
+    {
+      "name": "diagonal: native_origin_preserved",
+      "passed": true
+    },
+    {
+      "name": "diagonal: calibration_and_frames",
+      "passed": true
+    },
+    {
+      "name": "diagonal: ros_native_encoder_truth_exact",
+      "passed": true
+    },
+    {
+      "name": "diagonal: no_internal_ros_encoder_gaps",
+      "passed": true
+    },
+    {
+      "name": "diagonal: encoder_arc_independent",
+      "passed": true
+    },
+    {
+      "name": "diagonal: all_odometry_recalculated",
+      "passed": true
+    },
+    {
+      "name": "diagonal: all_dynamic_tf_recalculated",
+      "passed": true
+    },
+    {
+      "name": "diagonal: fuzzy_uses_accepted_odom_and_clock",
+      "passed": true
+    },
+    {
+      "name": "diagonal: valid_control_dt",
+      "passed": true
+    },
+    {
+      "name": "diagonal: errors_pose_recomputed",
+      "passed": true
+    },
+    {
+      "name": "diagonal: fuzzy_memberships_all_rules_area_moment_output_recomputed",
+      "passed": true,
+      "detail": {
+        "max_error": 1.5543122344752192e-15
+      }
+    },
+    {
+      "name": "diagonal: gate_and_settle_states_recomputed",
+      "passed": true
+    },
+    {
+      "name": "diagonal: fuzzy_output_matches_published_commands",
+      "passed": true
+    },
+    {
+      "name": "diagonal: commands_bounded_and_finite",
+      "passed": true
+    },
+    {
+      "name": "diagonal: applied_wheel_rates_within_model_limits",
+      "passed": true,
+      "detail": {
+        "max_observed_rad_s": 4.647541302023915,
+        "model_limit_rad_s": 6.67
+      }
+    },
+    {
+      "name": "diagonal: applied_twist_wheel_conversion",
+      "passed": true
+    },
+    {
+      "name": "diagonal: actual_motion_without_teleport",
+      "passed": true,
+      "detail": {
+        "path_m": 1.534130140769676,
+        "max_step_m": 0.0026005528894827356
+      }
+    },
+    {
+      "name": "diagonal: terminal_commands_zero",
+      "passed": true
+    },
+    {
+      "name": "diagonal: terminal_hold_duration",
+      "passed": true
+    },
+    {
+      "name": "diagonal: final_physical_stop",
+      "passed": true
+    },
+    {
+      "name": "diagonal: physical_stop_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "diagonal: sustained_odom_arrival",
+      "passed": true
+    },
+    {
+      "name": "diagonal: truth_diagnostic_arrival",
+      "passed": true,
+      "detail": {
+        "final_truth_error_m": 0.028372756103226145
+      }
+    },
+    {
+      "name": "behind: configuration_matches_predeclared",
+      "passed": true
+    },
+    {
+      "name": "behind: protocol_declared_before_execution",
+      "passed": true
+    },
+    {
+      "name": "behind: successful_process_and_expected_terminal",
+      "passed": true
+    },
+    {
+      "name": "behind: executed_snapshot_hashes",
+      "passed": true
+    },
+    {
+      "name": "behind: world_and_scenario_hashes",
+      "passed": true
+    },
+    {
+      "name": "behind: world_free_and_native_motion",
+      "passed": true
+    },
+    {
+      "name": "behind: native_times_unique_regular",
+      "passed": true
+    },
+    {
+      "name": "behind: native_origin_preserved",
+      "passed": true
+    },
+    {
+      "name": "behind: calibration_and_frames",
+      "passed": true
+    },
+    {
+      "name": "behind: ros_native_encoder_truth_exact",
+      "passed": true
+    },
+    {
+      "name": "behind: no_internal_ros_encoder_gaps",
+      "passed": true
+    },
+    {
+      "name": "behind: encoder_arc_independent",
+      "passed": true
+    },
+    {
+      "name": "behind: all_odometry_recalculated",
+      "passed": true
+    },
+    {
+      "name": "behind: all_dynamic_tf_recalculated",
+      "passed": true
+    },
+    {
+      "name": "behind: fuzzy_uses_accepted_odom_and_clock",
+      "passed": true
+    },
+    {
+      "name": "behind: valid_control_dt",
+      "passed": true
+    },
+    {
+      "name": "behind: errors_pose_recomputed",
+      "passed": true
+    },
+    {
+      "name": "behind: fuzzy_memberships_all_rules_area_moment_output_recomputed",
+      "passed": true,
+      "detail": {
+        "max_error": 5.329070518200751e-15
+      }
+    },
+    {
+      "name": "behind: gate_and_settle_states_recomputed",
+      "passed": true
+    },
+    {
+      "name": "behind: fuzzy_output_matches_published_commands",
+      "passed": true
+    },
+    {
+      "name": "behind: commands_bounded_and_finite",
+      "passed": true
+    },
+    {
+      "name": "behind: applied_wheel_rates_within_model_limits",
+      "passed": true,
+      "detail": {
+        "max_observed_rad_s": 4.642979755357056,
+        "model_limit_rad_s": 6.67
+      }
+    },
+    {
+      "name": "behind: applied_twist_wheel_conversion",
+      "passed": true
+    },
+    {
+      "name": "behind: actual_motion_without_teleport",
+      "passed": true,
+      "detail": {
+        "path_m": 0.9721884590811296,
+        "max_step_m": 0.0026004594810233564
+      }
+    },
+    {
+      "name": "behind: terminal_commands_zero",
+      "passed": true
+    },
+    {
+      "name": "behind: terminal_hold_duration",
+      "passed": true
+    },
+    {
+      "name": "behind: final_physical_stop",
+      "passed": true
+    },
+    {
+      "name": "behind: physical_stop_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "behind: sustained_odom_arrival",
+      "passed": true
+    },
+    {
+      "name": "behind: truth_diagnostic_arrival",
+      "passed": true,
+      "detail": {
+        "final_truth_error_m": 0.028330551872550708
+      }
+    },
+    {
+      "name": "odom_loss: configuration_matches_predeclared",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: protocol_declared_before_execution",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: successful_process_and_expected_terminal",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: executed_snapshot_hashes",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: world_and_scenario_hashes",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: world_free_and_native_motion",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: native_times_unique_regular",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: native_origin_preserved",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: calibration_and_frames",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: ros_native_encoder_truth_exact",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: no_internal_ros_encoder_gaps",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: encoder_arc_independent",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: all_odometry_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: all_dynamic_tf_recalculated",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: fuzzy_uses_accepted_odom_and_clock",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: valid_control_dt",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: errors_pose_recomputed",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: fuzzy_memberships_all_rules_area_moment_output_recomputed",
+      "passed": true,
+      "detail": {
+        "max_error": 2.7755575615628914e-17
+      }
+    },
+    {
+      "name": "odom_loss: gate_and_settle_states_recomputed",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: fuzzy_output_matches_published_commands",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: commands_bounded_and_finite",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: applied_wheel_rates_within_model_limits",
+      "passed": true,
+      "detail": {
+        "max_observed_rad_s": 3.9394360269360256,
+        "model_limit_rad_s": 6.67
+      }
+    },
+    {
+      "name": "odom_loss: applied_twist_wheel_conversion",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: actual_motion_without_teleport",
+      "passed": true,
+      "detail": {
+        "path_m": 0.37435047886299894,
+        "max_step_m": 0.002600129766830233
+      }
+    },
+    {
+      "name": "odom_loss: terminal_commands_zero",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: terminal_hold_duration",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: final_physical_stop",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: physical_stop_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: loss_injected_and_publisher_retained",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: stale_condition_observed",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: failure_did_not_claim_arrival",
+      "passed": true
+    },
+    {
+      "name": "odom_loss: watchdog_trigger_consistent",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: configuration_matches_predeclared",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: protocol_declared_before_execution",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: successful_process_and_expected_terminal",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: executed_snapshot_hashes",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: world_and_scenario_hashes",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: world_free_and_native_motion",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: native_times_unique_regular",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: native_origin_preserved",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: calibration_and_frames",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: ros_native_encoder_truth_exact",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: no_internal_ros_encoder_gaps",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: encoder_arc_independent",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: all_odometry_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: all_dynamic_tf_recalculated",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: fuzzy_uses_accepted_odom_and_clock",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: valid_control_dt",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: errors_pose_recomputed",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: fuzzy_memberships_all_rules_area_moment_output_recomputed",
+      "passed": true,
+      "detail": {
+        "max_error": 2.7755575615628914e-17
+      }
+    },
+    {
+      "name": "short_timeout: gate_and_settle_states_recomputed",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: fuzzy_output_matches_published_commands",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: commands_bounded_and_finite",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: applied_wheel_rates_within_model_limits",
+      "passed": true,
+      "detail": {
+        "max_observed_rad_s": 3.9394360269360256,
+        "model_limit_rad_s": 6.67
+      }
+    },
+    {
+      "name": "short_timeout: applied_twist_wheel_conversion",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: actual_motion_without_teleport",
+      "passed": true,
+      "detail": {
+        "path_m": 0.18194842331064756,
+        "max_step_m": 0.0026001297668302365
+      }
+    },
+    {
+      "name": "short_timeout: terminal_commands_zero",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: terminal_hold_duration",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: final_physical_stop",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: physical_stop_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: timeout_at_prespecified_deadline",
+      "passed": true
+    },
+    {
+      "name": "short_timeout: timeout_did_not_claim_arrival",
+      "passed": true
+    },
+    {
+      "name": "nan_input: configuration_matches_predeclared",
+      "passed": true
+    },
+    {
+      "name": "nan_input: protocol_declared_before_execution",
+      "passed": true
+    },
+    {
+      "name": "nan_input: successful_process_and_expected_terminal",
+      "passed": true
+    },
+    {
+      "name": "nan_input: executed_snapshot_hashes",
+      "passed": true
+    },
+    {
+      "name": "nan_input: world_and_scenario_hashes",
+      "passed": true
+    },
+    {
+      "name": "nan_input: world_free_and_native_motion",
+      "passed": true
+    },
+    {
+      "name": "nan_input: native_times_unique_regular",
+      "passed": true
+    },
+    {
+      "name": "nan_input: native_origin_preserved",
+      "passed": true
+    },
+    {
+      "name": "nan_input: calibration_and_frames",
+      "passed": true
+    },
+    {
+      "name": "nan_input: ros_native_encoder_truth_exact",
+      "passed": true
+    },
+    {
+      "name": "nan_input: no_internal_ros_encoder_gaps",
+      "passed": true
+    },
+    {
+      "name": "nan_input: encoder_arc_independent",
+      "passed": true
+    },
+    {
+      "name": "nan_input: all_odometry_recalculated",
+      "passed": true
+    },
+    {
+      "name": "nan_input: all_dynamic_tf_recalculated",
+      "passed": true
+    },
+    {
+      "name": "nan_input: fuzzy_uses_accepted_odom_and_clock",
+      "passed": true
+    },
+    {
+      "name": "nan_input: valid_control_dt",
+      "passed": true
+    },
+    {
+      "name": "nan_input: errors_pose_recomputed",
+      "passed": true
+    },
+    {
+      "name": "nan_input: fuzzy_memberships_all_rules_area_moment_output_recomputed",
+      "passed": true,
+      "detail": {
+        "max_error": 2.7755575615628914e-17
+      }
+    },
+    {
+      "name": "nan_input: gate_and_settle_states_recomputed",
+      "passed": true
+    },
+    {
+      "name": "nan_input: fuzzy_output_matches_published_commands",
+      "passed": true
+    },
+    {
+      "name": "nan_input: commands_bounded_and_finite",
+      "passed": true
+    },
+    {
+      "name": "nan_input: applied_wheel_rates_within_model_limits",
+      "passed": true,
+      "detail": {
+        "max_observed_rad_s": 3.9394360269360256,
+        "model_limit_rad_s": 6.67
+      }
+    },
+    {
+      "name": "nan_input: applied_twist_wheel_conversion",
+      "passed": true
+    },
+    {
+      "name": "nan_input: actual_motion_without_teleport",
+      "passed": true,
+      "detail": {
+        "path_m": 0.3067497563555223,
+        "max_step_m": 0.0026001297602834504
+      }
+    },
+    {
+      "name": "nan_input: terminal_commands_zero",
+      "passed": true
+    },
+    {
+      "name": "nan_input: terminal_hold_duration",
+      "passed": true
+    },
+    {
+      "name": "nan_input: final_physical_stop",
+      "passed": true
+    },
+    {
+      "name": "nan_input: physical_stop_stable_window_observed",
+      "passed": true
+    },
+    {
+      "name": "nan_input: nan_injected_logged_and_rejected",
+      "passed": true
+    },
+    {
+      "name": "nan_input: nan_terminal_controlled",
+      "passed": true
+    },
+    {
+      "name": "same_controller_and_driver_all_scenarios",
+      "passed": true
+    },
+    {
+      "name": "linear: continuous_partition_knots_covered",
+      "passed": true
+    },
+    {
+      "name": "linear: membership_and_output_bounds",
+      "passed": true
+    },
+    {
+      "name": "linear: all_declared_rules_activated_on_test_grid",
+      "passed": true
+    },
+    {
+      "name": "linear: input_clipping_preserves_endpoint_response",
+      "passed": true
+    },
+    {
+      "name": "linear: refined_quadrature_error_small",
+      "passed": true,
+      "detail": {
+        "max_abs_difference_from_exact": 9.471642779812495e-08
+      }
+    },
+    {
+      "name": "linear: monotone_sampled_response",
+      "passed": true
+    },
+    {
+      "name": "angular: continuous_partition_knots_covered",
+      "passed": true
+    },
+    {
+      "name": "angular: membership_and_output_bounds",
+      "passed": true
+    },
+    {
+      "name": "angular: all_declared_rules_activated_on_test_grid",
+      "passed": true
+    },
+    {
+      "name": "angular: input_clipping_preserves_endpoint_response",
+      "passed": true
+    },
+    {
+      "name": "angular: refined_quadrature_error_small",
+      "passed": true,
+      "detail": {
+        "max_abs_difference_from_exact": 1.2593860098109033e-06
+      }
+    },
+    {
+      "name": "angular: sign_and_zero",
+      "passed": true
+    },
+    {
+      "name": "angular: odd_symmetry",
+      "passed": true,
+      "detail": {
+        "max_symmetry_error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "name": "baseline_copies_have_original_hashes",
+      "passed": true
+    },
+    {
+      "name": "baseline_was_approved_and_raw_match_audit",
+      "passed": true
+    },
+    {
+      "name": "same_official_model_assets_as_baseline",
+      "passed": true
+    },
+    {
+      "name": "straight: comparison_common_conditions",
+      "passed": true
+    },
+    {
+      "name": "straight: comparison_same_geometry_and_odometry",
+      "passed": true
+    },
+    {
+      "name": "straight: baseline_encoder_recalculation",
+      "passed": true
+    },
+    {
+      "name": "diagonal: comparison_common_conditions",
+      "passed": true
+    },
+    {
+      "name": "diagonal: comparison_same_geometry_and_odometry",
+      "passed": true
+    },
+    {
+      "name": "diagonal: baseline_encoder_recalculation",
+      "passed": true
+    },
+    {
+      "name": "behind: comparison_common_conditions",
+      "passed": true
+    },
+    {
+      "name": "behind: comparison_same_geometry_and_odometry",
+      "passed": true
+    },
+    {
+      "name": "behind: baseline_encoder_recalculation",
+      "passed": true
+    },
+    {
+      "name": "plot_sources_hashes_match_audited_capture",
+      "passed": true
+    },
+    {
+      "name": "plot_outputs_hashes_match_manifest",
+      "passed": true
+    }
+  ],
+  "selected_runs": {
+    "straight": "attempts/20261018T224904Z_straight",
+    "diagonal": "attempts/20261018T224923Z_diagonal",
+    "behind": "attempts/20261018T224945Z_behind",
+    "odom_loss": "attempts/20261018T225006Z_odom_loss",
+    "short_timeout": "attempts/20261018T225015Z_short_timeout",
+    "nan_input": "attempts/20261018T225022Z_nan_input"
+  },
+  "counts": {
+    "straight": {
+      "native_encoder": 687,
+      "native_truth": 687,
+      "odom_received": 667,
+      "odom_accepted": 667,
+      "ros_encoder": 666,
+      "ros_truth": 666,
+      "clock": 667,
+      "dynamic_tf": 667,
+      "static_tf": 1,
+      "fuzzy_steps": 562,
+      "settling_steps": 23,
+      "commands": 874,
+      "events": 5
+    },
+    "diagonal": {
+      "native_encoder": 882,
+      "native_truth": 882,
+      "odom_received": 869,
+      "odom_accepted": 869,
+      "ros_encoder": 869,
+      "ros_truth": 869,
+      "clock": 869,
+      "dynamic_tf": 869,
+      "static_tf": 1,
+      "fuzzy_steps": 762,
+      "settling_steps": 27,
+      "commands": 1029,
+      "events": 6
+    },
+    "behind": {
+      "native_encoder": 827,
+      "native_truth": 827,
+      "odom_received": 807,
+      "odom_accepted": 807,
+      "ros_encoder": 807,
+      "ros_truth": 807,
+      "clock": 807,
+      "dynamic_tf": 807,
+      "static_tf": 1,
+      "fuzzy_steps": 713,
+      "settling_steps": 26,
+      "commands": 966,
+      "events": 6
+    },
+    "odom_loss": {
+      "native_encoder": 245,
+      "native_truth": 245,
+      "odom_received": 235,
+      "odom_accepted": 150,
+      "ros_encoder": 235,
+      "ros_truth": 235,
+      "clock": 235,
+      "dynamic_tf": 235,
+      "static_tf": 1,
+      "fuzzy_steps": 118,
+      "settling_steps": 0,
+      "commands": 383,
+      "events": 5
+    },
+    "short_timeout": {
+      "native_encoder": 182,
+      "native_truth": 182,
+      "odom_received": 161,
+      "odom_accepted": 161,
+      "ros_encoder": 161,
+      "ros_truth": 162,
+      "clock": 162,
+      "dynamic_tf": 161,
+      "static_tf": 1,
+      "fuzzy_steps": 69,
+      "settling_steps": 0,
+      "commands": 299,
+      "events": 4
+    },
+    "nan_input": {
+      "native_encoder": 229,
+      "native_truth": 229,
+      "odom_received": 211,
+      "odom_accepted": 210,
+      "ros_encoder": 211,
+      "ros_truth": 211,
+      "clock": 211,
+      "dynamic_tf": 211,
+      "static_tf": 1,
+      "fuzzy_steps": 117,
+      "settling_steps": 0,
+      "commands": 354,
+      "events": 5
+    }
+  },
+  "metrics": {
+    "straight": {
+      "terminal": "ARRIVED",
+      "target_odom_xy": [
+        1.2,
+        0.0
+      ],
+      "final_odom_xy": [
+        1.1717349600000002,
+        0.0
+      ],
+      "final_truth_xy_aligned": [
+        1.1720076495719853,
+        -8.86691126413227e-05
+      ],
+      "final_odom_error_m": 0.02826503999999974,
+      "final_truth_error_m": 0.027992490862663633,
+      "truth_path_m": 1.1720082255691768,
+      "truth_net_displacement_m": 1.1720076529261492,
+      "encoder_truth_drift_m": {
+        "count": 687,
+        "min": 0.0,
+        "max": 0.00044777405879408463,
+        "mean": 0.00020822971713687976,
+        "median": 0.00023635048558784586,
+        "p95": 0.0004008214590156564
+      },
+      "max_encoder_arc_error": 0.0,
+      "max_odom_error": 0.0,
+      "max_fuzzy_recalculation_error": 4.996003610813204e-16,
+      "max_pose_error_recalculation": 0.0,
+      "settling_duration_s": 0.5,
+      "first_fuzzy_sim_s": 0.7000000000000001,
+      "terminal_sim_s": 12.22,
+      "terminal_command_latency_wall_s": 0.0009339879999998857,
+      "final_half_second_max_xy_speed_m_s": 1.0329142591128936e-10,
+      "final_half_second_max_yaw_speed_rad_s": 7.695609115919891e-14,
+      "max_wheel_rate_rad_s": 3.9394360269360256,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 438,
+          "near": 206,
+          "very_near": 64
+        },
+        "angular": {
+          "zero": 539
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 539,
+          "min": 0.0,
+          "max": 3.583578299118373e-06,
+          "mean": 1.152417004182286e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.610891645663358e-06
+        },
+        "angular": {
+          "count": 539,
+          "min": 8.829471442179107e-19,
+          "max": 8.829471442179107e-19,
+          "mean": 8.829471442179107e-19,
+          "median": 8.829471442179107e-19,
+          "p95": 8.829471442179107e-19
+        }
+      },
+      "failure": {},
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 12.22,
+        "first_applied_zero_sim_s": 12.22,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "first_stable_half_second_sim_s": 12.22,
+        "received_clock_to_stable_window_s": 0.0,
+        "truth_path_after_received_terminal_clock_m": 7.152335414756466e-09,
+        "truth_net_displacement_after_received_terminal_clock_m": 7.152335412433818e-09,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000,
+          80000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          13420000000,
+          13440000000,
+          13460000000,
+          13480000000,
+          13500000000,
+          13520000000,
+          13540000000,
+          13560000000,
+          13580000000,
+          13600000000,
+          13620000000,
+          13640000000,
+          13660000000,
+          13680000000,
+          13700000000,
+          13720000000,
+          13740000000
+        ]
+      },
+      "truth_yaw_travel_rad": 7.690325805853604e-05
+    },
+    "diagonal": {
+      "terminal": "ARRIVED",
+      "target_odom_xy": [
+        1.2,
+        1.0
+      ],
+      "final_odom_xy": [
+        1.1777822040811488,
+        0.9814007445976448
+      ],
+      "final_truth_xy_aligned": [
+        1.176728343154151,
+        0.9837690642123686
+      ],
+      "final_odom_error_m": 0.02897520935237155,
+      "final_truth_error_m": 0.028372756103226145,
+      "truth_path_m": 1.534130140769676,
+      "truth_net_displacement_m": 1.5337832849798543,
+      "encoder_truth_drift_m": {
+        "count": 882,
+        "min": 0.0,
+        "max": 0.0025979015929132186,
+        "mean": 0.0014825554995535892,
+        "median": 0.0015906520405867355,
+        "p95": 0.0025922117597496474
+      },
+      "max_encoder_arc_error": 2.7755575615628914e-17,
+      "max_odom_error": 1.1102230246251565e-16,
+      "max_fuzzy_recalculation_error": 1.5543122344752192e-15,
+      "max_pose_error_recalculation": 4.440892098500626e-16,
+      "settling_duration_s": 0.5200000000000014,
+      "first_fuzzy_sim_s": 0.68,
+      "terminal_sim_s": 16.220000000000002,
+      "terminal_command_latency_wall_s": 0.0009116139999960637,
+      "final_half_second_max_xy_speed_m_s": 1.9776378459507444e-10,
+      "final_half_second_max_yaw_speed_rad_s": 1.0562041914854905e-10,
+      "max_wheel_rate_rad_s": 4.647541302023915,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 633,
+          "near": 209,
+          "very_near": 64
+        },
+        "angular": {
+          "positive_big": 68,
+          "positive": 400,
+          "zero": 667,
+          "negative": 318
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 735,
+          "min": 0.0,
+          "max": 3.1323152934192855e-06,
+          "mean": 1.212250375354709e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.4054356913185959e-06
+        },
+        "angular": {
+          "count": 735,
+          "min": 5.430939295503201e-09,
+          "max": 3.356732270796449e-05,
+          "mean": 1.2926545828048688e-05,
+          "median": 1.1902244317379528e-05,
+          "p95": 2.815275903862087e-05
+        }
+      },
+      "failure": {},
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 16.220000000000002,
+        "first_applied_zero_sim_s": 16.22,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "first_stable_half_second_sim_s": 16.22,
+        "received_clock_to_stable_window_s": 0.0,
+        "truth_path_after_received_terminal_clock_m": 4.937638793746508e-08,
+        "truth_net_displacement_after_received_terminal_clock_m": 4.937637770119515e-08,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          17460000000,
+          17480000000,
+          17500000000,
+          17520000000,
+          17540000000,
+          17560000000,
+          17580000000,
+          17600000000,
+          17620000000,
+          17640000000
+        ]
+      },
+      "truth_yaw_travel_rad": 1.2836863510727112
+    },
+    "behind": {
+      "terminal": "ARRIVED",
+      "target_odom_xy": [
+        -0.8,
+        -0.6
+      ],
+      "final_odom_xy": [
+        -0.7767208614254008,
+        -0.5826944763477289
+      ],
+      "final_truth_xy_aligned": [
+        -0.7791058608265493,
+        -0.58086743306287
+      ],
+      "final_odom_error_m": 0.02900688610752129,
+      "final_truth_error_m": 0.028330551872550708,
+      "truth_path_m": 0.9721884590811296,
+      "truth_net_displacement_m": 0.9718090950219216,
+      "encoder_truth_drift_m": {
+        "count": 827,
+        "min": 0.0,
+        "max": 0.003005884287151636,
+        "mean": 0.0015283617340860463,
+        "median": 0.0015850047583763494,
+        "p95": 0.003004381881424013
+      },
+      "max_encoder_arc_error": 5.551115123125783e-17,
+      "max_odom_error": 1.1102230246251565e-16,
+      "max_fuzzy_recalculation_error": 5.329070518200751e-15,
+      "max_pose_error_recalculation": 4.440892098500626e-16,
+      "settling_duration_s": 0.5,
+      "first_fuzzy_sim_s": 0.7000000000000001,
+      "terminal_sim_s": 15.020000000000001,
+      "terminal_command_latency_wall_s": 0.0002986530000015364,
+      "final_half_second_max_xy_speed_m_s": 8.647567756600685e-11,
+      "final_half_second_max_yaw_speed_rad_s": 4.498844227206253e-11,
+      "max_wheel_rate_rad_s": 4.642979755357056,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 583,
+          "near": 212,
+          "very_near": 66
+        },
+        "angular": {
+          "negative_big": 224,
+          "negative": 292,
+          "zero": 463,
+          "positive": 222
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 687,
+          "min": 0.0,
+          "max": 3.6346040979129413e-06,
+          "mean": 1.198715784925465e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.42359322124752e-06
+        },
+        "angular": {
+          "count": 687,
+          "min": 4.735531203281518e-09,
+          "max": 3.356548991895886e-05,
+          "mean": 1.1932625511484096e-05,
+          "median": 9.785408633389281e-06,
+          "p95": 2.6979248410590767e-05
+        }
+      },
+      "failure": {},
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 15.020000000000001,
+        "first_applied_zero_sim_s": 15.02,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "first_stable_half_second_sim_s": 15.02,
+        "received_clock_to_stable_window_s": 0.0,
+        "truth_path_after_received_terminal_clock_m": 5.7081662285864977e-08,
+        "truth_net_displacement_after_received_terminal_clock_m": 5.708164838638257e-08,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000,
+          80000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          16240000000,
+          16260000000,
+          16280000000,
+          16300000000,
+          16320000000,
+          16340000000,
+          16360000000,
+          16380000000,
+          16400000000,
+          16420000000,
+          16440000000,
+          16460000000,
+          16480000000,
+          16500000000,
+          16520000000,
+          16540000000
+        ]
+      },
+      "truth_yaw_travel_rad": 2.924679837644154
+    },
+    "odom_loss": {
+      "terminal": "ODOM_STALE",
+      "target_odom_xy": [
+        1.2,
+        0.0
+      ],
+      "final_odom_xy": [
+        0.3742754399999998,
+        0.0
+      ],
+      "final_truth_xy_aligned": [
+        0.37434907766290804,
+        -2.8250307875479135e-05
+      ],
+      "final_odom_error_m": 0.8257245600000002,
+      "final_truth_error_m": 0.8256509228203954,
+      "truth_path_m": 0.37435047886299894,
+      "truth_net_displacement_m": 0.37434907872886486,
+      "encoder_truth_drift_m": {
+        "count": 245,
+        "min": 0.0,
+        "max": 0.00026381122323116025,
+        "mean": 7.381929619652722e-05,
+        "median": 7.887069403018264e-05,
+        "p95": 0.0001868966497410382
+      },
+      "max_encoder_arc_error": 0.0,
+      "max_odom_error": 0.0,
+      "max_fuzzy_recalculation_error": 2.7755575615628914e-17,
+      "max_pose_error_recalculation": 0.0,
+      "settling_duration_s": 0.0,
+      "first_fuzzy_sim_s": 0.68,
+      "terminal_sim_s": 3.56,
+      "terminal_command_latency_wall_s": 0.000437086000005138,
+      "final_half_second_max_xy_speed_m_s": 9.107064448577716e-07,
+      "final_half_second_max_yaw_speed_rad_s": 6.106598705116204e-10,
+      "max_wheel_rate_rad_s": 3.9394360269360256,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 118
+        },
+        "angular": {
+          "zero": 118
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 118,
+          "min": 1.3888888888702322e-06,
+          "max": 1.3888888888702322e-06,
+          "mean": 1.3888888888702322e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.3888888888702322e-06
+        },
+        "angular": {
+          "count": 118,
+          "min": 8.829471442179107e-19,
+          "max": 8.829471442179107e-19,
+          "mean": 8.829471442179107e-19,
+          "median": 8.829471442179107e-19,
+          "p95": 8.829471442179107e-19
+        }
+      },
+      "failure": {
+        "last_received_clock_at_injection_s": 3.06,
+        "injected_message_stamp_ns": 3080000000,
+        "injected_message_sim_s": 3.08,
+        "last_accepted_sim_s": 3.06,
+        "wall_age_at_terminal_s": 0.5199724879999934,
+        "sim_age_at_terminal_s": 0.5,
+        "injection_to_terminal_wall_s": 0.49879796400000487,
+        "watchdog_trigger": {
+          "clock": "monotonic_wall",
+          "age_s": 0.5195646049999993
+        },
+        "last_accepted_odom_to_zero_command_wall_s": 0.5204095739999985
+      },
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 3.56,
+        "first_applied_zero_sim_s": 3.7800000000000002,
+        "received_clock_to_first_applied_zero_s": 0.22,
+        "first_stable_half_second_sim_s": 3.8200000000000003,
+        "received_clock_to_stable_window_s": 0.26,
+        "truth_path_after_received_terminal_clock_m": 0.028715624639563436,
+        "truth_net_displacement_after_received_terminal_clock_m": 0.028714543590006154,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          4780000000,
+          4800000000,
+          4820000000,
+          4840000000,
+          4860000000,
+          4880000000,
+          4900000000
+        ]
+      },
+      "truth_yaw_travel_rad": 0.0001494388100620192
+    },
+    "short_timeout": {
+      "terminal": "TIMEOUT",
+      "target_odom_xy": [
+        3.0,
+        0.0
+      ],
+      "final_odom_xy": [
+        0.18195671999999996,
+        0.0
+      ],
+      "final_truth_xy_aligned": [
+        0.18194702265753168,
+        -1.3680855425734826e-05
+      ],
+      "final_odom_error_m": 2.81804328,
+      "final_truth_error_m": 2.818052977375677,
+      "truth_path_m": 0.18194842331064756,
+      "truth_net_displacement_m": 0.18194702317187317,
+      "encoder_truth_drift_m": {
+        "count": 182,
+        "min": 0.0,
+        "max": 0.00026381122323114985,
+        "mean": 5.554575569934874e-05,
+        "median": 1.6769120759192842e-05,
+        "p95": 0.00020373678254115144
+      },
+      "max_encoder_arc_error": 0.0,
+      "max_odom_error": 0.0,
+      "max_fuzzy_recalculation_error": 2.7755575615628914e-17,
+      "max_pose_error_recalculation": 0.0,
+      "settling_duration_s": 0.0,
+      "first_fuzzy_sim_s": 0.7000000000000001,
+      "terminal_sim_s": 2.1,
+      "terminal_command_latency_wall_s": 0.00024462300000038795,
+      "final_half_second_max_xy_speed_m_s": 7.55152250539373e-08,
+      "final_half_second_max_yaw_speed_rad_s": 4.354701249859462e-11,
+      "max_wheel_rate_rad_s": 3.9394360269360256,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 69
+        },
+        "angular": {
+          "zero": 69
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 69,
+          "min": 1.3888888888702322e-06,
+          "max": 1.3888888888702322e-06,
+          "mean": 1.3888888888702322e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.3888888888702322e-06
+        },
+        "angular": {
+          "count": 69,
+          "min": 8.829471442179107e-19,
+          "max": 8.829471442179107e-19,
+          "mean": 8.829471442179107e-19,
+          "median": 8.829471442179107e-19,
+          "p95": 8.829471442179107e-19
+        }
+      },
+      "failure": {
+        "elapsed_sim_at_timeout_s": 2.0
+      },
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 2.1,
+        "first_applied_zero_sim_s": 2.3000000000000003,
+        "received_clock_to_first_applied_zero_s": 0.2,
+        "first_stable_half_second_sim_s": 2.34,
+        "received_clock_to_stable_window_s": 0.24,
+        "truth_path_after_received_terminal_clock_m": 0.02611559686564045,
+        "truth_net_displacement_after_received_terminal_clock_m": 0.026114515811429793,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000,
+          80000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          3320000000,
+          3340000000,
+          3360000000,
+          3380000000,
+          3400000000,
+          3420000000,
+          3440000000,
+          3460000000,
+          3480000000,
+          3500000000,
+          3520000000,
+          3540000000,
+          3560000000,
+          3580000000,
+          3600000000,
+          3620000000,
+          3640000000
+        ]
+      },
+      "truth_yaw_travel_rad": 0.00014925466210424787
+    },
+    "nan_input": {
+      "terminal": "INVALID_ODOM",
+      "target_odom_xy": [
+        1.2,
+        0.0
+      ],
+      "final_odom_xy": [
+        0.30671519999999985,
+        0.0
+      ],
+      "final_truth_xy_aligned": [
+        0.3067483553446694,
+        -2.3129885526582012e-05
+      ],
+      "final_odom_error_m": 0.8932848000000001,
+      "final_truth_error_m": 0.8932516449547936,
+      "truth_path_m": 0.3067497563555223,
+      "truth_net_displacement_m": 0.306748356216706,
+      "encoder_truth_drift_m": {
+        "count": 229,
+        "min": 0.0,
+        "max": 0.0002638114701052677,
+        "mean": 6.442181739281077e-05,
+        "median": 4.0429680324464565e-05,
+        "p95": 0.00019581235619399814
+      },
+      "max_encoder_arc_error": 0.0,
+      "max_odom_error": 0.0,
+      "max_fuzzy_recalculation_error": 2.7755575615628914e-17,
+      "max_pose_error_recalculation": 0.0,
+      "settling_duration_s": 0.0,
+      "first_fuzzy_sim_s": 0.7000000000000001,
+      "terminal_sim_s": 3.1,
+      "terminal_command_latency_wall_s": 0.0007240049999950315,
+      "final_half_second_max_xy_speed_m_s": 1.187522528040592e-07,
+      "final_half_second_max_yaw_speed_rad_s": 5.38569844371261e-11,
+      "max_wheel_rate_rad_s": 3.9394360269360256,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 117
+        },
+        "angular": {
+          "zero": 117
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 117,
+          "min": 1.3888888888702322e-06,
+          "max": 1.3888888888702322e-06,
+          "mean": 1.3888888888702322e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.3888888888702322e-06
+        },
+        "angular": {
+          "count": 117,
+          "min": 8.829471442179107e-19,
+          "max": 8.829471442179107e-19,
+          "mean": 8.829471442179107e-19,
+          "median": 8.829471442179107e-19,
+          "p95": 8.829471442179107e-19
+        }
+      },
+      "failure": {
+        "last_received_clock_at_nan_injection_s": 3.1,
+        "injected_message_stamp_ns": 3100000000,
+        "nan_control_x": "NaN",
+        "original_ros_x": 0.28329707999999987,
+        "nan_injection_to_terminal_wall_s": 0.002418461000004868,
+        "nan_injection_to_zero_command_wall_s": 0.0031424659999998994
+      },
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 3.1,
+        "first_applied_zero_sim_s": 3.2800000000000002,
+        "received_clock_to_first_applied_zero_s": 0.18,
+        "first_stable_half_second_sim_s": 3.3200000000000003,
+        "received_clock_to_stable_window_s": 0.22,
+        "truth_path_after_received_terminal_clock_m": 0.023515569086689187,
+        "truth_net_displacement_after_received_terminal_clock_m": 0.023514488032448377,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000,
+          80000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          4320000000,
+          4340000000,
+          4360000000,
+          4380000000,
+          4400000000,
+          4420000000,
+          4440000000,
+          4460000000,
+          4480000000,
+          4500000000,
+          4520000000,
+          4540000000,
+          4560000000,
+          4580000000
+        ]
+      },
+      "truth_yaw_travel_rad": 0.00014934882857309262
+    }
+  },
+  "rule_activation_counts": {
+    "linear": {
+      "far": 1958,
+      "near": 627,
+      "very_near": 194
+    },
+    "angular": {
+      "zero": 1973,
+      "positive_big": 68,
+      "positive": 622,
+      "negative": 610,
+      "negative_big": 224
+    }
+  },
+  "centroid_quadrature_error_vs_exact": {
+    "linear": {
+      "count": 2265,
+      "min": 0.0,
+      "max": 3.6346040979129413e-06,
+      "mean": 1.2176144625166924e-06,
+      "median": 1.3888888888702322e-06,
+      "p95": 1.3947571104760967e-06
+    },
+    "angular": {
+      "count": 2265,
+      "min": 8.829471442179107e-19,
+      "max": 3.356732270796449e-05,
+      "mean": 7.814006582784151e-06,
+      "median": 6.071092236298314e-06,
+      "p95": 2.4895523655515947e-05
+    }
+  },
+  "inference_contract": {
+    "linear": {
+      "domain_samples": 1004,
+      "coverage_min_max_membership": 0.36999999999999983,
+      "output_min": 0.02,
+      "output_max": 0.13000138888888887,
+      "coarse_grid_error_vs_exact_centroid": {
+        "count": 1004,
+        "min": 0.0,
+        "max": 3.7495349660687793e-06,
+        "mean": 1.3312389725965977e-06,
+        "median": 1.3888888888702322e-06,
+        "p95": 1.3888888888702322e-06
+      },
+      "refined_grid_factor": 4,
+      "refined_input_samples": 106,
+      "refined_error_vs_exact_centroid": {
+        "count": 106,
+        "min": 0.0,
+        "max": 9.471642779812495e-08,
+        "mean": 7.82436639986887e-08,
+        "median": 8.680555554918534e-08,
+        "p95": 8.680555554918534e-08
+      },
+      "observed_rule_labels": [
+        "far",
+        "near",
+        "very_near"
+      ],
+      "unobserved_rule_labels": []
+    },
+    "angular": {
+      "domain_samples": 1005,
+      "coverage_min_max_membership": 0.5026548245743653,
+      "output_min": -0.6530400884389365,
+      "output_max": 0.6530400884389365,
+      "coarse_grid_error_vs_exact_centroid": {
+        "count": 1005,
+        "min": 0.0,
+        "max": 2.9248344553450822e-05,
+        "mean": 1.0054953107465837e-05,
+        "median": 9.785408633389281e-06,
+        "p95": 1.463377333155158e-05
+      },
+      "refined_grid_factor": 4,
+      "refined_input_samples": 105,
+      "refined_error_vs_exact_centroid": {
+        "count": 105,
+        "min": 0.0,
+        "max": 1.2593860098109033e-06,
+        "mean": 5.774467084990465e-07,
+        "median": 6.0606060614532e-07,
+        "p95": 6.284173934112402e-07
+      },
+      "observed_rule_labels": [
+        "negative",
+        "negative_big",
+        "positive",
+        "positive_big",
+        "zero"
+      ],
+      "unobserved_rule_labels": [],
+      "max_symmetry_error": 1.6653345369377348e-16
+    }
+  },
+  "comparison_pid_fuzzy": {
+    "scope": "Descriptive comparison of one selected arrival run per controller/scenario; no statistical superiority claim.",
+    "timing_definition": "Last /clock received at terminal minus simulated stamp of first recorded PID/Fuzzy calculation; includes settling, excludes initial warmup.",
+    "position_reference": "Truth XY aligned to first encoder origin; goal is XY without final heading.",
+    "rows": [
+      {
+        "scenario": "straight",
+        "target_odom_xy": [
+          1.2,
+          0.0
+        ],
+        "pid_run": "attempts/20261018T210056Z_straight",
+        "fuzzy_run": "attempts/20261018T224904Z_straight",
+        "pid": {
+          "control_to_terminal_s": 9.3,
+          "final_odom_error_m": 0.028265040000005293,
+          "final_truth_error_m": 0.02811171686669711,
+          "truth_path_m": 1.1718890544510563,
+          "truth_yaw_travel_rad": 7.720311570924565e-05
+        },
+        "fuzzy": {
+          "final_odom_error_m": 0.02826503999999974,
+          "final_truth_error_m": 0.027992490862663633,
+          "truth_path_m": 1.1720082255691768,
+          "truth_yaw_travel_rad": 7.690325805853604e-05,
+          "control_to_terminal_s": 11.520000000000001
+        },
+        "fuzzy_minus_pid": {
+          "control_to_terminal_s": 2.2200000000000006,
+          "final_odom_error_m": -5.551115123125783e-15,
+          "final_truth_error_m": -0.000119226004033475,
+          "truth_path_m": 0.00011917111812054237,
+          "truth_yaw_travel_rad": -2.998576507096118e-07
+        }
+      },
+      {
+        "scenario": "diagonal",
+        "target_odom_xy": [
+          1.2,
+          1.0
+        ],
+        "pid_run": "attempts/20261018T210113Z_diagonal",
+        "fuzzy_run": "attempts/20261018T224923Z_diagonal",
+        "pid": {
+          "control_to_terminal_s": 12.600000000000001,
+          "final_odom_error_m": 0.027512052739688268,
+          "final_truth_error_m": 0.026766884648859218,
+          "truth_path_m": 1.53578834648862,
+          "truth_yaw_travel_rad": 0.7232207212342008
+        },
+        "fuzzy": {
+          "final_odom_error_m": 0.02897520935237155,
+          "final_truth_error_m": 0.028372756103226145,
+          "truth_path_m": 1.534130140769676,
+          "truth_yaw_travel_rad": 1.2836863510727112,
+          "control_to_terminal_s": 15.540000000000003
+        },
+        "fuzzy_minus_pid": {
+          "control_to_terminal_s": 2.9400000000000013,
+          "final_odom_error_m": 0.0014631566126832828,
+          "final_truth_error_m": 0.0016058714543669278,
+          "truth_path_m": -0.0016582057189440391,
+          "truth_yaw_travel_rad": 0.5604656298385104
+        }
+      },
+      {
+        "scenario": "behind",
+        "target_odom_xy": [
+          -0.8,
+          -0.6
+        ],
+        "pid_run": "attempts/20261018T210132Z_behind",
+        "fuzzy_run": "attempts/20261018T224945Z_behind",
+        "pid": {
+          "control_to_terminal_s": 11.4,
+          "final_odom_error_m": 0.028060665289946315,
+          "final_truth_error_m": 0.027273602818636368,
+          "truth_path_m": 0.9732640634776163,
+          "truth_yaw_travel_rad": 2.526068469507464
+        },
+        "fuzzy": {
+          "final_odom_error_m": 0.02900688610752129,
+          "final_truth_error_m": 0.028330551872550708,
+          "truth_path_m": 0.9721884590811296,
+          "truth_yaw_travel_rad": 2.924679837644154,
+          "control_to_terminal_s": 14.320000000000002
+        },
+        "fuzzy_minus_pid": {
+          "control_to_terminal_s": 2.9200000000000017,
+          "final_odom_error_m": 0.0009462208175749741,
+          "final_truth_error_m": 0.0010569490539143397,
+          "truth_path_m": -0.0010756043964866846,
+          "truth_yaw_travel_rad": 0.39861136813668985
+        }
+      }
+    ],
+    "baseline_manifest_sha256": "8a9546f4e0d48e1bfca2de8c295ae5d2a097027804107155e9ee9c8131e09027"
+  },
+  "source_sha256": {
+    "attempts/20261018T224904Z_straight/scenario.json": "314e8753ef8e13c8ee5e7e851bed6e18ff7ed6c32ecbb9a061eceb7089f4d3a1",
+    "attempts/20261018T224904Z_straight/scenario.wbt": "7c95582cd44cc232e0488239a20bd7be6e3586ee8d3a68214e7eed7ac86eb254",
+    "attempts/20261018T224904Z_straight/execution.json": "4d3ff131551376e73ecf235ac6ef85a4807cb9932c7af385c00ba51f319e336a",
+    "attempts/20261018T224904Z_straight/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "attempts/20261018T224904Z_straight/robot.urdf": "18eed755f3c46493f25fca7328b1f00042572efe703333e16583b14a6b3984c0",
+    "attempts/20261018T224904Z_straight/odom_origin.json": "f3dc8e8a8f877e370ffe596b797dad95085f4dd336cb4acb890e47ba1cbe22be",
+    "attempts/20261018T224904Z_straight/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "attempts/20261018T224904Z_straight/controller_summary.json": "01caee846fafd9bb49e90b1bac4a5f00fc40cb3436347250c00b8406d0301e81",
+    "attempts/20261018T224904Z_straight/encoders_native.jsonl": "e40c814753a6ad6887e5e4b30934d5bc392327d2d59e161517ca43ce2fdd5bf7",
+    "attempts/20261018T224904Z_straight/truth_native.jsonl": "6f9fa615c1d0120ab4549f82b4733b02138eec2d8020436a00fa5595a7f756f5",
+    "attempts/20261018T224904Z_straight/encoders_ros.jsonl": "b89ea07d80f7ee1bdab326a252380e5e46cdead27d1a6d257d673a6c86df44ea",
+    "attempts/20261018T224904Z_straight/truth_ros.jsonl": "6cd284b38fc1de371e333339fc699037804647ad05d9e6056f83399e2011b5dd",
+    "attempts/20261018T224904Z_straight/odom.jsonl": "9529b9695d09d4b2ad49395d4301d8854b85ba8b176ebb8da60afb446f3d68cc",
+    "attempts/20261018T224904Z_straight/clock.jsonl": "9271fd26005086941ae36aa4506eda25874615ad58ab8cd03e61c98dbaffa9e4",
+    "attempts/20261018T224904Z_straight/tf.jsonl": "f7d48618aacbd0b9712822fa03966158447047baa282137bb3976bb99fab1d8d",
+    "attempts/20261018T224904Z_straight/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T224904Z_straight/commands.jsonl": "6103142d5a5d534ca5a7f83abed92f54508723e4c3e1cdca606e49fa3c9134d4",
+    "attempts/20261018T224904Z_straight/fuzzy_steps.jsonl": "d9d91f46b0635a9477c95bca930f42db44747e56f1ba2ab2da162a52b4683859",
+    "attempts/20261018T224904Z_straight/events.jsonl": "f273c1919764ae62051bafb74a9fe3e5a96070f6f892d1c02af2ecc4c1c5b533",
+    "attempts/20261018T224904Z_straight/driver_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T224904Z_straight/scripts/check_fuzzy_contract.py": "555385168eb223b20b5f02844fbdc56af4b9a543724421dc717f5fddfb9a41a6",
+    "attempts/20261018T224904Z_straight/scripts/fuzzy_controller.py": "c80ca7efae06ed435c2217dc11ba4da9d7247bdba361b24b54fee92b65418772",
+    "attempts/20261018T224904Z_straight/scripts/fuzzy_engine.py": "3290ead3d2a95e9ab44fb4d106abe37305f0bc916fe8c85cd15b9634918c7a2f",
+    "attempts/20261018T224904Z_straight/scripts/fuzzy_odom_driver.py": "f713dcc593e9eb279d39480f991e9abd66b3659796b51343bb35528d4d9e00db",
+    "attempts/20261018T224904Z_straight/scripts/prepare_practice.py": "db4f4f9c7f2cee709cc04dea9c52b98ce0e1f6b5c5c60f3b23ace73d2baa826a",
+    "attempts/20261018T224904Z_straight/scripts/run_fuzzy.py": "6b0c518af58b334d367fe226318a647801bccd308d3958de8b8d84df034d9527",
+    "attempts/20261018T224923Z_diagonal/scenario.json": "0d422709e3e7f3d89894b262565faa88ca5c665921a29f11ee96bd65a2d05a90",
+    "attempts/20261018T224923Z_diagonal/scenario.wbt": "7c95582cd44cc232e0488239a20bd7be6e3586ee8d3a68214e7eed7ac86eb254",
+    "attempts/20261018T224923Z_diagonal/execution.json": "55107fcfdff638a6a5d87291953f2f7c7ec72f7d9ddbbde2227af20850cf5b5a",
+    "attempts/20261018T224923Z_diagonal/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "attempts/20261018T224923Z_diagonal/robot.urdf": "18eed755f3c46493f25fca7328b1f00042572efe703333e16583b14a6b3984c0",
+    "attempts/20261018T224923Z_diagonal/odom_origin.json": "13cf9bcaddd8199cffdacd4ae341e5d7479f0d841d5464a860b1737d6a81fe5e",
+    "attempts/20261018T224923Z_diagonal/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "attempts/20261018T224923Z_diagonal/controller_summary.json": "562bf90131dafd277d101ae1644ffd55232521f2e6e28ccd9383297a492519cd",
+    "attempts/20261018T224923Z_diagonal/encoders_native.jsonl": "c2b3fa8f7f0e852833b1552757a7e30a54ec8abfe904982d7bb80c056c0720b9",
+    "attempts/20261018T224923Z_diagonal/truth_native.jsonl": "8ae01321edf3809c4ff9af709fc936373cba31d1cb22e9b8fb05301e8117b0f9",
+    "attempts/20261018T224923Z_diagonal/encoders_ros.jsonl": "7be70115f692d5fc7f5c56a5e586d974b47b3c6e51f760ca70ff650c5eee7230",
+    "attempts/20261018T224923Z_diagonal/truth_ros.jsonl": "7169830efd11a3cc8aa3d05b16c0b7fbb4c990e9dd943bf8258ed8821625236d",
+    "attempts/20261018T224923Z_diagonal/odom.jsonl": "351e4b5e4c238fa7435aa4efd3bcdbe39e491c4afcb62cc46bd68ebc15ecd321",
+    "attempts/20261018T224923Z_diagonal/clock.jsonl": "bd191d25db99431b775d0ea38c38895c1f8ce288d412cf2519aab8e1bf6f7a0c",
+    "attempts/20261018T224923Z_diagonal/tf.jsonl": "8bd79fff571ba92be9263675a374a85db5619269bcc5d6f49bb949b1b9eaa0ac",
+    "attempts/20261018T224923Z_diagonal/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T224923Z_diagonal/commands.jsonl": "2399917ecd3c1fcb17e419f2e4cc4dbd658fbcd6064a55acffbc1a9f3934339a",
+    "attempts/20261018T224923Z_diagonal/fuzzy_steps.jsonl": "6cc1ed3144e812438115890e8a1024f57b97d7cefdbc42b651b63cddde7154d3",
+    "attempts/20261018T224923Z_diagonal/events.jsonl": "c9aca0b758d031bac4ac705fdbd8a2f23143ac3476e87a2baa1855a1bf9e80d4",
+    "attempts/20261018T224923Z_diagonal/driver_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T224923Z_diagonal/scripts/check_fuzzy_contract.py": "555385168eb223b20b5f02844fbdc56af4b9a543724421dc717f5fddfb9a41a6",
+    "attempts/20261018T224923Z_diagonal/scripts/fuzzy_controller.py": "c80ca7efae06ed435c2217dc11ba4da9d7247bdba361b24b54fee92b65418772",
+    "attempts/20261018T224923Z_diagonal/scripts/fuzzy_engine.py": "3290ead3d2a95e9ab44fb4d106abe37305f0bc916fe8c85cd15b9634918c7a2f",
+    "attempts/20261018T224923Z_diagonal/scripts/fuzzy_odom_driver.py": "f713dcc593e9eb279d39480f991e9abd66b3659796b51343bb35528d4d9e00db",
+    "attempts/20261018T224923Z_diagonal/scripts/prepare_practice.py": "db4f4f9c7f2cee709cc04dea9c52b98ce0e1f6b5c5c60f3b23ace73d2baa826a",
+    "attempts/20261018T224923Z_diagonal/scripts/run_fuzzy.py": "6b0c518af58b334d367fe226318a647801bccd308d3958de8b8d84df034d9527",
+    "attempts/20261018T224945Z_behind/scenario.json": "097e0541fca24e69eb3addbcf1818084658c4bbf79951ad300bbe859a9c9d408",
+    "attempts/20261018T224945Z_behind/scenario.wbt": "7c95582cd44cc232e0488239a20bd7be6e3586ee8d3a68214e7eed7ac86eb254",
+    "attempts/20261018T224945Z_behind/execution.json": "69c084312407555c837040c6d2a85e88288801d3e22317cbb5cf9efe41d855d7",
+    "attempts/20261018T224945Z_behind/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "attempts/20261018T224945Z_behind/robot.urdf": "18eed755f3c46493f25fca7328b1f00042572efe703333e16583b14a6b3984c0",
+    "attempts/20261018T224945Z_behind/odom_origin.json": "551ea6e79a49167c1eea00b3471f54daef3ac4805277e643a0068f98ae7f87be",
+    "attempts/20261018T224945Z_behind/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "attempts/20261018T224945Z_behind/controller_summary.json": "39dc61731d679231e3ee9a8469d5789451471fe8d92cb10f0ba75753275278ac",
+    "attempts/20261018T224945Z_behind/encoders_native.jsonl": "4975b430ae911b83193d4514ea5d4f38d5d1838436dd854a4bb2b2667ec733ef",
+    "attempts/20261018T224945Z_behind/truth_native.jsonl": "98ec3106333d35e6698ebcd16227cc83c576103c3f54a87d1c358a36165375c2",
+    "attempts/20261018T224945Z_behind/encoders_ros.jsonl": "6b004d110089cdf926a6478b34cf253b9a7f31787949aca05be55c9f710ebf94",
+    "attempts/20261018T224945Z_behind/truth_ros.jsonl": "bfd2033280b267d02ca1d97454efc4ef4d1859eec275f2d6dcc30621909fed67",
+    "attempts/20261018T224945Z_behind/odom.jsonl": "845bbf6d81571d43c4565056c964f3d783b3cdd0e0fe510aa3499f443073a9c2",
+    "attempts/20261018T224945Z_behind/clock.jsonl": "9dd82c46350f70ceefb5908bf2f22727827fc7ae13f2ceeacccbbdcb343a1d34",
+    "attempts/20261018T224945Z_behind/tf.jsonl": "c575d4b605a956dd0ae18e3a6118490f6656af1f4df90b09d76b8cc761ce9bfa",
+    "attempts/20261018T224945Z_behind/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T224945Z_behind/commands.jsonl": "50aa604b4f4180e94007e06e7d6436e483d99a63a304729ea2499ed71e2a3852",
+    "attempts/20261018T224945Z_behind/fuzzy_steps.jsonl": "6ee3666e571d9f44835f10b10e72a3ab0b4bea3722a45c074f8af31a425e27d1",
+    "attempts/20261018T224945Z_behind/events.jsonl": "394acc7007c18d897d007bbe4a2bd338b13e27064d8d8c13f248202b514c83de",
+    "attempts/20261018T224945Z_behind/driver_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T224945Z_behind/scripts/check_fuzzy_contract.py": "555385168eb223b20b5f02844fbdc56af4b9a543724421dc717f5fddfb9a41a6",
+    "attempts/20261018T224945Z_behind/scripts/fuzzy_controller.py": "c80ca7efae06ed435c2217dc11ba4da9d7247bdba361b24b54fee92b65418772",
+    "attempts/20261018T224945Z_behind/scripts/fuzzy_engine.py": "3290ead3d2a95e9ab44fb4d106abe37305f0bc916fe8c85cd15b9634918c7a2f",
+    "attempts/20261018T224945Z_behind/scripts/fuzzy_odom_driver.py": "f713dcc593e9eb279d39480f991e9abd66b3659796b51343bb35528d4d9e00db",
+    "attempts/20261018T224945Z_behind/scripts/prepare_practice.py": "db4f4f9c7f2cee709cc04dea9c52b98ce0e1f6b5c5c60f3b23ace73d2baa826a",
+    "attempts/20261018T224945Z_behind/scripts/run_fuzzy.py": "6b0c518af58b334d367fe226318a647801bccd308d3958de8b8d84df034d9527",
+    "attempts/20261018T225006Z_odom_loss/scenario.json": "0c1d4db2929f25093c8643cf53469c55a892ec13d577cecfe960ddcc5fb4b055",
+    "attempts/20261018T225006Z_odom_loss/scenario.wbt": "7c95582cd44cc232e0488239a20bd7be6e3586ee8d3a68214e7eed7ac86eb254",
+    "attempts/20261018T225006Z_odom_loss/execution.json": "823a986bc0e051e8231dbbe5cf8063f77c9eb9a02b94999067f4c81bbac3091a",
+    "attempts/20261018T225006Z_odom_loss/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "attempts/20261018T225006Z_odom_loss/robot.urdf": "18eed755f3c46493f25fca7328b1f00042572efe703333e16583b14a6b3984c0",
+    "attempts/20261018T225006Z_odom_loss/odom_origin.json": "23f0222d48a4edd36d1e3f574b9d533c76b0751607c72fdc4c888946b022fcc6",
+    "attempts/20261018T225006Z_odom_loss/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "attempts/20261018T225006Z_odom_loss/controller_summary.json": "452e270aee93db7cc37ff764f2943e89b62bdd1c6c5ddb7aa9e7eec42ad922a9",
+    "attempts/20261018T225006Z_odom_loss/encoders_native.jsonl": "4019a82225b97fd33dc5cd8060b166c7ef1c52e25c0a5a1b1df22b95c3dded7c",
+    "attempts/20261018T225006Z_odom_loss/truth_native.jsonl": "0bacba50b3631389552e3397e43c9e2011c1b637e09515653344b46d93f4be64",
+    "attempts/20261018T225006Z_odom_loss/encoders_ros.jsonl": "4371c960ddf7114711ec5fd7c614144aa1e3158bfd28506868f21f5068f0f704",
+    "attempts/20261018T225006Z_odom_loss/truth_ros.jsonl": "8113b2e41764f09f26a9663ec382f77da222978b34d0cf3d177f906db8b8a398",
+    "attempts/20261018T225006Z_odom_loss/odom.jsonl": "b58038d0ebe82de318d3c36199396233954ca80321f9421d5a420e207d69594a",
+    "attempts/20261018T225006Z_odom_loss/clock.jsonl": "e47c9c62f554718d33b4c326431e647866d20bcb210213a9b71bf3321a9af411",
+    "attempts/20261018T225006Z_odom_loss/tf.jsonl": "3ec0f9277796e47fd9e2e330e0af8de495d10a6ac0a4f170e76fd24e40bbb7c1",
+    "attempts/20261018T225006Z_odom_loss/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T225006Z_odom_loss/commands.jsonl": "7cccb375b6a082a23289e41a14b59588b2a6c677a0ff0b64755aa6db44ed2843",
+    "attempts/20261018T225006Z_odom_loss/fuzzy_steps.jsonl": "43b12de2749f5b7491091b0b23d2338365c0455f3c5968f2d8807545cf46785f",
+    "attempts/20261018T225006Z_odom_loss/events.jsonl": "3c1161be028d6a9a20e1adfd49337dc4417372686337abe0672c77be4233cf93",
+    "attempts/20261018T225006Z_odom_loss/driver_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T225006Z_odom_loss/scripts/check_fuzzy_contract.py": "555385168eb223b20b5f02844fbdc56af4b9a543724421dc717f5fddfb9a41a6",
+    "attempts/20261018T225006Z_odom_loss/scripts/fuzzy_controller.py": "c80ca7efae06ed435c2217dc11ba4da9d7247bdba361b24b54fee92b65418772",
+    "attempts/20261018T225006Z_odom_loss/scripts/fuzzy_engine.py": "3290ead3d2a95e9ab44fb4d106abe37305f0bc916fe8c85cd15b9634918c7a2f",
+    "attempts/20261018T225006Z_odom_loss/scripts/fuzzy_odom_driver.py": "f713dcc593e9eb279d39480f991e9abd66b3659796b51343bb35528d4d9e00db",
+    "attempts/20261018T225006Z_odom_loss/scripts/prepare_practice.py": "db4f4f9c7f2cee709cc04dea9c52b98ce0e1f6b5c5c60f3b23ace73d2baa826a",
+    "attempts/20261018T225006Z_odom_loss/scripts/run_fuzzy.py": "6b0c518af58b334d367fe226318a647801bccd308d3958de8b8d84df034d9527",
+    "attempts/20261018T225006Z_odom_loss/scripts/summarize_fuzzy.py": "eddb09350d4dc2098f313a62896fbd824475da12eb1ae43adaf0db9929b30350",
+    "attempts/20261018T225015Z_short_timeout/scenario.json": "912c1c044b78cf6f91b751ca8dec00e3d618436cc79592a497e793d64b91ecaf",
+    "attempts/20261018T225015Z_short_timeout/scenario.wbt": "7c95582cd44cc232e0488239a20bd7be6e3586ee8d3a68214e7eed7ac86eb254",
+    "attempts/20261018T225015Z_short_timeout/execution.json": "ec8d42b187c8978f0cd5883916a8a7c23bfcf28fd6e5ed0ba71ad563fd94e73c",
+    "attempts/20261018T225015Z_short_timeout/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "attempts/20261018T225015Z_short_timeout/robot.urdf": "18eed755f3c46493f25fca7328b1f00042572efe703333e16583b14a6b3984c0",
+    "attempts/20261018T225015Z_short_timeout/odom_origin.json": "797f45a81a67aa3522fd104ced41e4a8c4c074f121f154dadd70005143b17e30",
+    "attempts/20261018T225015Z_short_timeout/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "attempts/20261018T225015Z_short_timeout/controller_summary.json": "7494e29fe9a841db2f36ca9f1b029920983f5f2b565464e0f1019cc3e7fb2e3e",
+    "attempts/20261018T225015Z_short_timeout/encoders_native.jsonl": "159d67b904aa9ef25d5a11201b57a3095a8a4f90a20f4113cfd293244691929d",
+    "attempts/20261018T225015Z_short_timeout/truth_native.jsonl": "e4be9d7e3f326e5502a64b3dac4f09fb05f87ba25869ded0697759c0cb0b3b5a",
+    "attempts/20261018T225015Z_short_timeout/encoders_ros.jsonl": "500d244c043a31a91499ccfc0d4931004a50cb0063b37f46b3ddfdb499056d7c",
+    "attempts/20261018T225015Z_short_timeout/truth_ros.jsonl": "d5d70098a7d96a8c9f0e8f4fd8611d7bead3afa9a86c5a2f56d5848037356a24",
+    "attempts/20261018T225015Z_short_timeout/odom.jsonl": "53e9d76aded01b5c9b7fdc4216209094a98d1914b1489a0c4937e8d47a589112",
+    "attempts/20261018T225015Z_short_timeout/clock.jsonl": "86033cb93c08d381ec67368a49de832978ab5766f958ff07f5b21e90c75c3554",
+    "attempts/20261018T225015Z_short_timeout/tf.jsonl": "ad28890fbc50ce11dad558ced7bf81e97ae2ada416297c3f6f4be9a34c7be22b",
+    "attempts/20261018T225015Z_short_timeout/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T225015Z_short_timeout/commands.jsonl": "f7f47049d18c7b3f3eb63fdb570cc1c9e238173dfd43aa8d51d644930b3e488c",
+    "attempts/20261018T225015Z_short_timeout/fuzzy_steps.jsonl": "847b8e4486b6155eba2eac4ad457a2a4a056f87a2f571cf4c81f87fae0ede658",
+    "attempts/20261018T225015Z_short_timeout/events.jsonl": "8ef380c03387592ca509ec9f493bf0da9d939e6456bd419fc303375a30526f41",
+    "attempts/20261018T225015Z_short_timeout/driver_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T225015Z_short_timeout/scripts/check_fuzzy_contract.py": "555385168eb223b20b5f02844fbdc56af4b9a543724421dc717f5fddfb9a41a6",
+    "attempts/20261018T225015Z_short_timeout/scripts/fuzzy_controller.py": "c80ca7efae06ed435c2217dc11ba4da9d7247bdba361b24b54fee92b65418772",
+    "attempts/20261018T225015Z_short_timeout/scripts/fuzzy_engine.py": "3290ead3d2a95e9ab44fb4d106abe37305f0bc916fe8c85cd15b9634918c7a2f",
+    "attempts/20261018T225015Z_short_timeout/scripts/fuzzy_odom_driver.py": "f713dcc593e9eb279d39480f991e9abd66b3659796b51343bb35528d4d9e00db",
+    "attempts/20261018T225015Z_short_timeout/scripts/prepare_practice.py": "db4f4f9c7f2cee709cc04dea9c52b98ce0e1f6b5c5c60f3b23ace73d2baa826a",
+    "attempts/20261018T225015Z_short_timeout/scripts/run_fuzzy.py": "6b0c518af58b334d367fe226318a647801bccd308d3958de8b8d84df034d9527",
+    "attempts/20261018T225015Z_short_timeout/scripts/summarize_fuzzy.py": "eddb09350d4dc2098f313a62896fbd824475da12eb1ae43adaf0db9929b30350",
+    "attempts/20261018T225022Z_nan_input/scenario.json": "854cb9c08b351a32ef7f1528b5ab01a9f39a52b81a3def5c26983f273c22958b",
+    "attempts/20261018T225022Z_nan_input/scenario.wbt": "7c95582cd44cc232e0488239a20bd7be6e3586ee8d3a68214e7eed7ac86eb254",
+    "attempts/20261018T225022Z_nan_input/execution.json": "5e9a34574a9f7345d88e58ed113fda64c6720ebef2e8fd35558fa47eb4823a48",
+    "attempts/20261018T225022Z_nan_input/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "attempts/20261018T225022Z_nan_input/robot.urdf": "18eed755f3c46493f25fca7328b1f00042572efe703333e16583b14a6b3984c0",
+    "attempts/20261018T225022Z_nan_input/odom_origin.json": "01d2acf53631739c9e1578eaa411b54fd1b25ff6df260586bc6f2ca60c5eb44e",
+    "attempts/20261018T225022Z_nan_input/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "attempts/20261018T225022Z_nan_input/controller_summary.json": "904d0e24e62fe2d4b15f8fb2e480268ca7dcb84ea92754d8dc7db530786e5f7d",
+    "attempts/20261018T225022Z_nan_input/encoders_native.jsonl": "4a13eb667ae759129c790b15b3cb85fa682ddddf8d1975ed96b482561d660d53",
+    "attempts/20261018T225022Z_nan_input/truth_native.jsonl": "95d1deec146b1fac3334fa6c6098f8498af189bd81bdd1d201148eb5fc867ab9",
+    "attempts/20261018T225022Z_nan_input/encoders_ros.jsonl": "68313da46413a0bdbdfe12271924cfdfcd8a9c9d18db878a7bd41794aa03a24e",
+    "attempts/20261018T225022Z_nan_input/truth_ros.jsonl": "093fd4810d8234860d9228c299423585224e674de1b26ff1c442200e179827d5",
+    "attempts/20261018T225022Z_nan_input/odom.jsonl": "05619f9c74da6ebd4ab3bb6972ce836b72ff6594f5fcc0498238e6600227b7cb",
+    "attempts/20261018T225022Z_nan_input/clock.jsonl": "e520fdb0b0ac5683c6c84ad2d4ff5a313059cb4075604196e116010e7a8ba6bb",
+    "attempts/20261018T225022Z_nan_input/tf.jsonl": "95b034aef9d3b76495fca3e01a74c7a8c20b1dec1a6934ffa26cedb0f61e70ed",
+    "attempts/20261018T225022Z_nan_input/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T225022Z_nan_input/commands.jsonl": "433d837fd0b04d46ecda38caf60cbecf366b04e151dd3d4d0d80e56eb0d420ed",
+    "attempts/20261018T225022Z_nan_input/fuzzy_steps.jsonl": "ec505405e9a2e3f5d74870dd8579c34435a413445362ff223a4cb0fa61348bed",
+    "attempts/20261018T225022Z_nan_input/events.jsonl": "5fab75ce4293b2770aa11b40d25b4fe44918fb9d2b4b72bfc2c4b0fc4580f660",
+    "attempts/20261018T225022Z_nan_input/driver_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempts/20261018T225022Z_nan_input/scripts/check_fuzzy_contract.py": "555385168eb223b20b5f02844fbdc56af4b9a543724421dc717f5fddfb9a41a6",
+    "attempts/20261018T225022Z_nan_input/scripts/fuzzy_controller.py": "c80ca7efae06ed435c2217dc11ba4da9d7247bdba361b24b54fee92b65418772",
+    "attempts/20261018T225022Z_nan_input/scripts/fuzzy_engine.py": "3290ead3d2a95e9ab44fb4d106abe37305f0bc916fe8c85cd15b9634918c7a2f",
+    "attempts/20261018T225022Z_nan_input/scripts/fuzzy_odom_driver.py": "f713dcc593e9eb279d39480f991e9abd66b3659796b51343bb35528d4d9e00db",
+    "attempts/20261018T225022Z_nan_input/scripts/prepare_practice.py": "db4f4f9c7f2cee709cc04dea9c52b98ce0e1f6b5c5c60f3b23ace73d2baa826a",
+    "attempts/20261018T225022Z_nan_input/scripts/run_fuzzy.py": "6b0c518af58b334d367fe226318a647801bccd308d3958de8b8d84df034d9527",
+    "attempts/20261018T225022Z_nan_input/scripts/summarize_fuzzy.py": "eddb09350d4dc2098f313a62896fbd824475da12eb1ae43adaf0db9929b30350",
+    "resultados/comparacao_pid_fuzzy.json": "7b976765a75a42cbdba224a124784b788071c93ec144068a334f8a94a2b529ab",
+    "baseline_pid/attempts/20261018T210056Z_straight/scenario.json": "2e350e95101291842f03ac6b077e0ee9a314a4bb068d51751acd4d2099c04f64",
+    "baseline_pid/attempts/20261018T210056Z_straight/odom_origin.json": "23f0222d48a4edd36d1e3f574b9d533c76b0751607c72fdc4c888946b022fcc6",
+    "baseline_pid/attempts/20261018T210056Z_straight/encoders_native.jsonl": "9f4ea8d68993f814ad0b853fd079d4563e15c61bf1cf0572bac0253e74e52265",
+    "baseline_pid/attempts/20261018T210056Z_straight/truth_native.jsonl": "701185ab5419c82e93b6d5f7ddbd4980e1ecf5f6d8a342e959fbcce91d36b6c5",
+    "baseline_pid/attempts/20261018T210056Z_straight/pid_steps.jsonl": "4d0f822062c30bbf9fdc3085bc91b89b705b009994ab5f12e6119bd5e7259460",
+    "baseline_pid/attempts/20261018T210056Z_straight/commands.jsonl": "1437c21f64feb4b08ffda21980a715a84fa9aebebed4de5f6b67d2591857e7dd",
+    "baseline_pid/attempts/20261018T210056Z_straight/events.jsonl": "0b9c3e44d06dcbfecd97b09ce6c8196878eb2f4ebece9bdacfcbdad9030e2aec",
+    "baseline_pid/attempts/20261018T210056Z_straight/controller_summary.json": "3c65c924bb45852f5c13d7ac062520f10ff6f35864ebf2cf2a0cf825762eb106",
+    "baseline_pid/attempts/20261018T210056Z_straight/execution.json": "55f67a59c365120da5b5eba8f6574797997ae0e0b8d81457868506120994449a",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/scenario.json": "084e114b50e8069f6ea36584577a10bae5af08964b64b63efc3b529fb64df91a",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/odom_origin.json": "501ae134d65eef14fd43db76b45c5060e256cacdafd792b63490878d66cafbd7",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/encoders_native.jsonl": "0511bc2525c617d9a61b9c42610c3a1fea3e5a97a292344c0bda0b71435d1ed3",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/truth_native.jsonl": "55c261f7709d3d881aa5c8ae1f6fbacbf51927180025b07a41908c99035ddad7",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/pid_steps.jsonl": "79a54353c440c86b186ee68086211684ee5f43ba09f1084b2b46d3de739b5db5",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/commands.jsonl": "ebb76710579f5b8ce82b25fcac1e9d06d51a298bd4ff5fa0c0b3dc36f6a55ec7",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/events.jsonl": "c63e54765bd665d3bfad1aab07c41850c0762b01178d2ae153935bdf1ecfe962",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/controller_summary.json": "82d5fb21c140f0b0ba779d2b48de17daa82a67a14a1b96b2deadfada694b18a6",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/execution.json": "51eb202b421b6395693e8581b62a1f187b388205d5c533d17857de0bbcecdaed",
+    "baseline_pid/attempts/20261018T210132Z_behind/scenario.json": "ae13de23828dc1c5379b3b864ff8fa9764cc2f9ee38db14725eb877a56faa3ed",
+    "baseline_pid/attempts/20261018T210132Z_behind/odom_origin.json": "501ae134d65eef14fd43db76b45c5060e256cacdafd792b63490878d66cafbd7",
+    "baseline_pid/attempts/20261018T210132Z_behind/encoders_native.jsonl": "5b95f3e4bbef4797c7124e2030b843c6b0a2bef98126f3598146628bd596496c",
+    "baseline_pid/attempts/20261018T210132Z_behind/truth_native.jsonl": "4d3fe894a1c4bde71a784cc4a51c99233170f701e16debef8a9b94917e7d1b6e",
+    "baseline_pid/attempts/20261018T210132Z_behind/pid_steps.jsonl": "ee309af076d209d2222e5567f1078a1842fe1152c4badfd694a25795f801c4a3",
+    "baseline_pid/attempts/20261018T210132Z_behind/commands.jsonl": "ffb4ba6dfae6fc4ce5321a459716e8b0986a3a2eee2c8d1ec709bf6f37910b59",
+    "baseline_pid/attempts/20261018T210132Z_behind/events.jsonl": "9ab5667c80eb96020f7c0220314fe35e791284659e35441a7af47aff30169df5",
+    "baseline_pid/attempts/20261018T210132Z_behind/controller_summary.json": "d0ebac8a40edcca46d0360a0eadbeb2d625017e9cc6389c687973f96d78b54da",
+    "baseline_pid/attempts/20261018T210132Z_behind/execution.json": "8f539c5e0274f67c4cdbf67ad46629c1d4ff0932c2f3e98859843fd14349765e",
+    "baseline_pid/registro_original/summary.json": "69f2afbb66be9bb4f9980fb3e9398407e067bde0cb812e62698951374d90b5b0",
+    "baseline_pid/registro_original/predeclared_protocol.json": "0c4e0f4d4a2a48e75ac478afb7a1b2aabb7a8b23e9423d9b86e4d2f4259d309e",
+    "baseline_pid/registro_original/AUDITORIA_INDEPENDENTE.json": "dedc14e88e6b2f04221f18ca53140e2437f6cc4382275842dd08d2cad0e845fb",
+    "baseline_pid/registro_original/AUDITORIA_INDEPENDENTE.md.txt": "133be4fda71df69d398bd5548ae30c5abc5f34ff83a1476b3803b498d87b44e9",
+    "baseline_pid/registro_original/METODO_E_CRITERIOS.md.txt": "5f0899e86ed66a6187d868b8acd957820d682e87a8d33a1273b67d433df5e382",
+    "baseline_pid/registro_original/README_EXECUCAO.md.txt": "33ef340131ef34ee4b35ae55f425482961ba8fe2831c2d425be0e6c15dc5bb44",
+    "baseline_pid/attempts/20261018T210056Z_straight/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "baseline_pid/attempts/20261018T210056Z_straight/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "baseline_pid/attempts/20261018T210056Z_straight/scenario.wbt": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "baseline_pid/attempts/20261018T210113Z_diagonal/scenario.wbt": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477",
+    "baseline_pid/attempts/20261018T210132Z_behind/geometry.json": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8",
+    "baseline_pid/attempts/20261018T210132Z_behind/odometry_config.json": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963",
+    "baseline_pid/attempts/20261018T210132Z_behind/scenario.wbt": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477",
+    "baseline_pid/source_manifest.json": "8a9546f4e0d48e1bfca2de8c295ae5d2a097027804107155e9ee9c8131e09027",
+    "baseline_pid/resultados/selected_runs.json": "1e193cc69da92687f87ae5625dc3597ddb68c4b659472585783d962e98aa1c5b",
+    "resultados/comparacao_pid_fuzzy.png": "3dcebccc158b4bfdd14f90c2216fd17f575f60806315ca67cb1e95a21711d6a1",
+    "resultados/comparacao_pid_fuzzy.svg": "3d16591662860cfff07621c28ca58ad180518b86bd6da24501f3fc3d397b24e1",
+    "resultados/comparacao_correcao_rumo.png": "f8d833439e94180d6a9f45acb716af7e50a02c0e2281a4c4fc7370efcf041cd4",
+    "resultados/comparacao_correcao_rumo.svg": "7a1834c78a8fb1fd5aed3e8ddda5f38cf7b5a6c9a0aaafe25886f19e77387db9",
+    "resultados/funcoes_e_respostas_fuzzy.png": "f93a473464bcb6058253e814a40263c048d31b3218adfa9933a991078a05a2b8",
+    "resultados/funcoes_e_respostas_fuzzy.svg": "8320302fe8a1e174af298383f15a9076b0773656a7de407e63e48923c8bbadbb",
+    "resultados/paradas_fuzzy.png": "35d68edef8cab1372b6676cafd98e26f9056ecaf5987e4a6e8f3ca2d4353611d",
+    "resultados/paradas_fuzzy.svg": "8c63ca4d3b3e43ae3744ccce81a52921d89f0e8245c927918767f6727227bc92",
+    "plot_manifest.json": "5e85af611cacd109c95f7e7f6b1dad8da8a6320f25c6442d5b8ef74449c3bcfc",
+    "plot_fuzzy.py": "4185d01d1fd65cef626fa0be5fd129fa4b5e13cad14b225c2cfbd60e9a904fd8",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto": "89e959fd20a4587c2228831d902d19490b55a62920786b7762a8b3ed31d16af7",
+    "assets/webots/projects/devices/robotis/protos/RobotisLds01.proto": "8b4691004c5c49250d432e5c74ff69cf8e04bf9aca83df7f9f236d0ab04ca4d0",
+    "assets/webots/projects/appearances/protos/TireRubber.proto": "44d494d487f2099338327349e03b6bb35da00936d6217ce306ab1e94c3e82222",
+    "assets/webots/projects/appearances/protos/Pcb.proto": "31a12b1b730dd258640f49d94215949f0b696ae5b4bb5e516d2f49354acbe765",
+    "assets/webots/projects/appearances/protos/RoughPolymer.proto": "e0046e944d7c4f97fb8f750987225aa026587b5c2313969a7cf09a0612bfd2ae",
+    "assets/webots/projects/appearances/protos/MattePaint.proto": "65911291cb96c9dfd9e43cd216fd4622fc077333c980f1a742c55859f4b51000",
+    "assets/webots/projects/appearances/protos/BrushedAluminium.proto": "d2a2cd1c15c69d62ae9add8ff79f413ae5177c12a981dcaeb8002a11cc04d4ad",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_shape.obj": "370f6af06ce775db05329435aab7ee1340dd7d43d05c9988876e8416d98db4a6",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/inner_wheel.obj": "dea5ca4e522fa7bbd31a12b578612fdcaf4f71ed49867e7413e04d13831ad71e",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/tire.obj": "31dcdf234359ebf57254e16f1147dcb2a177a57c954cc2d79116278fc15a2431",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_support.obj": "4e04b9a17a2024895dac2b72cd6e86fcda0da7bb235eedd495499ee1fd537e02",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/motors.obj": "c4aec129c8d8e3d7e425c829d2574d009cd7413b043718d409ffa818659aa058",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/cards.obj": "23afaca4fa2580d3851e56df70f2e1037dfd83c8dc58463adfabb0fe28ce9216",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/holders.obj": "7d03bad67db3b7e6cd23c793baad0eb78fac9276744921b6643f66d554b689c4",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/body_floor.obj": "d989200a3bececd8260f9f928608ead6081c78183a69bc26680ec72e0e7a6ec6",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/battery.obj": "0f6bf2d0a52aa985b8ebb608a4ed42a91206b19755ef92450a242a72d05e9929",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/screws.obj": "1ed40c596b1fb01b9362b855b18a06d156009b99f8c7ff9c16bd68bec8ac8313",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/bars.obj": "081b0edb5380f89933c5be166e8c6f0897fea3b3d0185ca84c92975575e9b770",
+    "assets/webots/projects/objects/factory/tools/protos/CapScrew.proto": "ac5ac0ccb4ebe3a7ae7f865a7c89421a1399cab5d1f79279136638399f692815",
+    "assets/webots/projects/devices/robotis/protos/meshes/turret.obj": "781ed43955e342b027c4b9159b7e1f194d180f40f04ab8754c2c6987a67de64a",
+    "assets/webots/projects/devices/robotis/protos/meshes/wheel.obj": "025e3824da681ea29103f09d1c7094978e0c26edc63874f320f29f4d0932b817",
+    "assets/webots/projects/devices/robotis/protos/meshes/belt.obj": "555825d710c30ba653df4e5aca102d0cc029c3651f9d17392ba8ca7ac786c5e9",
+    "assets/webots/projects/devices/robotis/protos/meshes/base.obj": "86a03d78a2090915452dede05057d559f2b789a46217ecc23a8ba9854315c59d",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_base_color.jpg": "49f65cb0cdc79aab41f9664ae2b1c7f3eda100fd312da42b89e0a7fa1caa12ec",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_roughness.jpg": "efcbbbe0ce039d0ad618efc53a677a1d193fb9c717751b8170bf83040a0b65d3",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_normal.jpg": "d4774f6112411cbeff354c71c8789157e1cee8313c02094a59ed0bd6d4343f7a",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_occlusion.jpg": "239b5c3d16860a14d8569c12a3005c5c97c2135b08a121df9adc5b6c45800865",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_base_color.jpg": "a61d9b9df781c82956c39c4fa917f3fc1193ce8ad5344034835944cdf6ca8ed1",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_roughness.jpg": "a39885ae7e9fc085e622cf999f21665f3bd160e62ad52270ba9a6d9b819bd131",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_metalness.jpg": "09eee9d2f31cc67a83512056b2d5f0d02176e43483c6267f0cd86a13e770bd0c",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_normal.jpg": "45e9c39b19856a5e9d276cf3b0450f08b03b55def7e2c4189ffcea3ffd2d1102",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_occlusion.jpg": "4d861dfca6bd7b82a9467a4ef2c18167e1e3c68ba4e16c37095273a93e988c75",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_roughness.jpg": "22d41d0b5b5c7459b5fea7bebe8217b468d87a0927ca97207e7c863c96c2e065",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_normal.jpg": "358eabe39b7b9b0c8095ba7a2439ca392ed9a03f86223902039c39d39fd2da35",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_occlusion.jpg": "34c312d7a4a97805f527991d2267fd1f56e740c822955495a4798f88e19b2acd",
+    "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_base_color.jpg": "c2364d95b565f27664f09cd06878497e86d8a5a147c43ca1636fbf3a81f2c305",
+    "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_roughness.jpg": "0369c04c58d217621de852dad09c5d6e0c0fc2e99797853e28632811eb4cf759",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg": "02ac2298bf255e55b66e90f329fa3437b4460982bf14277640cbf17307c478f1",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg": "b5bc119049432c574651c0a90b3431fc7ab9abc5688e34d31a77ae89d53fdb16",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg": "e184e5b17cce514c5afa9efacd020d07f69da6caf20670220b2d46747e8c2e6d",
+    "assets/webots/projects/appearances/protos/OldSteel.proto": "1e1b15289f8c4171284074f4c48c4ed269b4961a4a09bb4d1b1c1b345c311be8",
+    "assets/webots/projects/appearances/protos/ScrewThread.proto": "987e0d56e586f6ddc0b2f618b4698b56f44516238dd0cdeabd4a0347d3bf2505",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg": "9d8baefa0bbea8705d05647ef65b26b8f2f1ba07db9d39adc0d0cf8244b4d76a",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg": "8397d0de9496e78ebcd7b218b4816d5d8fa383c9a9f1765d931fc0df5932b0b0",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg": "de80c5afea7a1f445f0d2bc7f83b3757f9eb616b0f6fcd59675d56882fc653c4",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_normal.jpg": "7b62dc4ae5bd2fc4c297157c463c2836fd1ea1611e743c680f33c725265ef435",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_base_color.jpg": "a86765be53058e2364acf3196998865e702a0cdd059a2c478947ee28b374b4d4",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_roughness.jpg": "49865d4f1669335705a8ed2042bb6b46a3465d7af8ae9af8004b3e342dca4c21",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_normal.jpg": "d91fcfd1e2fa6f77784c72464b49e96d9b477e775861b5b694c4b2a2c4cf73af",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_occlusion.jpg": "31d63b395bf4117e0e9b3e3233ccfb324f91f5e16b9f8a88fabbb022d2f80ef7",
+    "fontes/Fuzzy.m": "3b31f09df0b77efb52d05cdf877712787058096eb4d1532b44c7ab53c06d6758",
+    "fontes/Fuzzy_angular.py": "c16980c46e2f2010485c89306a5fcfc7d9cbccfe84a616a0190d482f1fa5a7c0",
+    "fontes/Fuzzy_linear.py": "5fd6643995cb646c95f1f6f0728659e39d350b3a20151c70b61261fc8157df6e",
+    "fontes/Fuzzy_turtlebot.py": "4bc5e717b283adb96a3940ebf1a8c794a6d85774b472c492153bfa6e9813c0e8",
+    "fontes/SRI5-pagina-012.png": "114a9574dbe7bcc2ae04469b52c084431248ad68c92a21eaaa4ee9fff346834f",
+    "fontes/SRI5-pagina-012.txt": "369556e2705301a93dfcb64553a0bdac5f2b523f965300c851412e747b196443",
+    "fontes/SRI5-pagina-013.png": "de3c1664b5370110756ac55a456f011270a16cf0a6e112f03fd99a9c845ee59f",
+    "fontes/SRI5-pagina-013.txt": "f582df3fe78051c5a835fd309af73f4b3267f21e6f4775f71cb599ac4c7cb567",
+    "fontes/SRI5-pagina-014.png": "257c2863fd4fdc96c88a8304bbde7dbf3963b8671f611e30c4920d7913ebc812",
+    "fontes/SRI5-pagina-014.txt": "38671a5a6ddab7adcac24c8fe89f420209395cb3ab7f198f9700d7ce213f139c",
+    "fontes/SRI5-pagina-015.png": "cde443e405cb9c1634ebb471a828fb89552c4260a7b1294f1a894700d1df9ffa",
+    "fontes/SRI5-pagina-015.txt": "561b3ca4d9aaf80dfecf793313bd0765de121c8520ab4bfa4aa084bd132bbb32",
+    "fontes/SRI5-pagina-016.png": "94c26bd0941f4b29393fefb63063aa26e8988ac353013bfa4241e420de2383d8",
+    "fontes/SRI5-pagina-016.txt": "2d85057b1ae4099e21f1afaad5b775097b88b819b1cb8d1b95a0d6d8d7f9097d",
+    "fontes/SRI5-pagina-017.png": "870718b23fd1e8d13c2181cf5ebcd4af2b329003f94b0f368b5c5745dce233d2",
+    "fontes/SRI5-pagina-017.txt": "e2ddb6b4011c7693e0ea532ecba7bd342a6c43ecc4f0671d4684f542783e60d1",
+    "fontes/SRI5-pagina-018.png": "facd711c8be7e582235a83f6eb940072b87db1ad48ce97f1a4c6f86c6576553f",
+    "fontes/SRI5-pagina-018.txt": "8af9d5b905a7fd5456947e4f4f220582a131e6a8c89fe2df9ad528769d0c35bc",
+    "fontes/SRI5-pagina-019.png": "73c48bd6599f104554c661d570754a3ddae174984f7400f82f82f93e2550494c",
+    "fontes/SRI5-pagina-019.txt": "d9a9cfb9db7896339c4bc8487d02e89d65372a8465c0164dc207418600dd59d7",
+    "assets/manifest.json": "d07727252d848d049a1e8f3f233328901aaa3d0333c2a46f6a8ca67d2419cfc3",
+    "assets/ros2control_source.yml": "a03a1082e4ccd6b6a3bd358c7f228ce5cb467e781f34c780b9b5ee9b44c7a457",
+    "assets/odometry_parameter_source.json": "8afebe1caf0d505dcb7054f842892e74c4a2cec4c85180a4c86433c092596f1f",
+    "resultados/selected_runs.json": "9a4c6872a7ecb14754faa69395e3193a8e339b7db416cdcbee14a34864177f46",
+    "resultados/predeclared_protocol.json": "43d3644342c794cef61c6b2276b9ad60a89be553cd9d470d357cbb4fead4cc78"
+  },
+  "tolerance_same_data": 1e-09,
+  "method": "Independent stdlib midpoint/sinc encoder integration, independent node-weight quadrature, analytical piecewise-linear centroid, all Fuzzy rules and outputs; no executor imports or simulation.",
+  "limitations": [
+    "Six deterministic simulations in an obstacle-free world, including one separate NaN regression; no proof of universal stability or optimal tuning.",
+    "Goal is XY position; final heading is unspecified.",
+    "Ground truth is evaluation only; encoder odometry can drift.",
+    "A zero command and physical standstill have different times.",
+    "Loss is injected by ignoring odometry at the controller while preserving publisher and raw records.",
+    "NaN was injected into a controller-local x copy; the original ROS message was preserved. This does not test every transport or malformed-message failure."
+  ]
+}

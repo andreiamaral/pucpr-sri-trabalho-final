@@ -1,0 +1,84 @@
+[
+  {
+    "kind": "dataset",
+    "source_url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/construction-ppe.zip",
+    "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/521807533/77f1f9a8-5399-4310-af88-c1e1154fa0df",
+    "path": "datasets/construction-ppe.zip",
+    "downloaded_utc": "2026-10-18T23:48:54.845727+00:00",
+    "elapsed_s": 585.3128213882446,
+    "size_bytes": 178415813,
+    "sha256": "bef8dcb599aa4e9d9f5e602cb6fa7143d3c84d7f6a0ff40463d7f2a4c2632ccc",
+    "headers": {
+      "Content-Type": "application/octet-stream",
+      "Content-Length": "178415813",
+      "Last-Modified": "Sun, 07 Sep 2025 05:13:59 GMT",
+      "ETag": "\"0x8DDEDCD5A5D96E5\""
+    },
+    "signed_query_removed": true
+  },
+  {
+    "kind": "pretrained_model",
+    "source_url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo12n.pt",
+    "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/521807533/109788e3-f460-44d6-a21c-287771225cb8",
+    "path": "models/yolo12n.pt",
+    "downloaded_utc": "2026-10-18T23:49:26.461444+00:00",
+    "elapsed_s": 31.510647773742676,
+    "size_bytes": 5595063,
+    "sha256": "419ff3dca37d69bacc93a50fa0c186a1c6f9fe62fae0f108b0872829689e9ca6",
+    "headers": {
+      "Content-Type": "application/octet-stream",
+      "Content-Length": "5595063",
+      "Last-Modified": "Thu, 20 Feb 2025 11:26:52 GMT",
+      "ETag": "\"0x8DD51A179457ADB\""
+    },
+    "signed_query_removed": true
+  },
+  {
+    "kind": "dataset_yaml",
+    "source_url": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.3.221/ultralytics/cfg/datasets/construction-ppe.yaml",
+    "final_url": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.3.221/ultralytics/cfg/datasets/construction-ppe.yaml",
+    "path": "datasets/construction-ppe.official.yaml",
+    "downloaded_utc": "2026-10-18T23:49:27.074556+00:00",
+    "elapsed_s": 0.602104902267456,
+    "size_bytes": 1008,
+    "sha256": "a5253dc9a017577ebd118409ca636d1506d2fd71f8577ebd80f28a8c3adbe21a",
+    "headers": {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Content-Length": "1008",
+      "Last-Modified": null,
+      "ETag": "\"09889f28b8abe609423e088601e1024c98d7f5f8ff219635f95606bd3496de34\""
+    }
+  },
+  {
+    "kind": "dataset_documentation",
+    "source_url": "https://docs.ultralytics.com/datasets/detect/construction-ppe/",
+    "final_url": "https://docs.ultralytics.com/datasets/detect/construction-ppe",
+    "path": "datasets/source_documentation.html",
+    "downloaded_utc": "2026-10-18T23:49:27.910999+00:00",
+    "elapsed_s": 0.8281979560852051,
+    "size_bytes": 430728,
+    "sha256": "98dcb488f51a178ac828d3b83c2183864470c09f1b11411ae6a29d40f48f639b",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "430728",
+      "Last-Modified": null,
+      "ETag": "\"71yyq40hsz988n\""
+    }
+  },
+  {
+    "kind": "model_documentation",
+    "source_url": "https://docs.ultralytics.com/models/yolo12/",
+    "final_url": "https://docs.ultralytics.com/models/yolo12",
+    "path": "models/source_documentation.html",
+    "downloaded_utc": "2026-10-18T23:49:29.671812+00:00",
+    "elapsed_s": 1.5641701221466064,
+    "size_bytes": 390165,
+    "sha256": "4768563434b6f2c62be30f3ff4ea80d8abb3cfde689eba962a7971bf4213fc9a",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "390165",
+      "Last-Modified": null,
+      "ETag": "\"7vlk1fnbrg8cxm\""
+    }
+  }
+]

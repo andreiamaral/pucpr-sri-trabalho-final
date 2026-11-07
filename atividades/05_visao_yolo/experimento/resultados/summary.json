@@ -1,0 +1,660 @@
+{
+  "exercise": "A06-1 / SRI6 educational custom detector",
+  "execution_complete": true,
+  "checks": [
+    {
+      "name": "training_completed",
+      "passed": true
+    },
+    {
+      "name": "evaluation_completed",
+      "passed": true
+    },
+    {
+      "name": "selected_dataset_hash",
+      "passed": true
+    },
+    {
+      "name": "selected_checkpoint_hash",
+      "passed": true
+    },
+    {
+      "name": "cuda_actual_model_device",
+      "passed": true
+    },
+    {
+      "name": "finite_native_metrics",
+      "passed": true
+    },
+    {
+      "name": "heldout_prediction_coverage",
+      "passed": true
+    },
+    {
+      "name": "fixed_threshold_contract",
+      "passed": true
+    },
+    {
+      "name": "training_precedes_evaluation",
+      "passed": true
+    }
+  ],
+  "dataset_counts": {
+    "train": 1125,
+    "val": 143,
+    "test": 141
+  },
+  "classes": [
+    "helmet",
+    "gloves",
+    "vest",
+    "boots",
+    "goggles",
+    "none",
+    "Person",
+    "no_helmet",
+    "no_goggle",
+    "no_gloves",
+    "no_boots"
+  ],
+  "model": "YOLO12n COCO pretrained, fine-tuned on selected Construction-PPE train split",
+  "training": {
+    "attempt": "attempts/20261019T004800Z_train",
+    "epochs": 20,
+    "elapsed_s": 230.82258388900027,
+    "imgsz": 416,
+    "batch": 8,
+    "seed": 20261018,
+    "best_sha256": "68770796523e4048db953e429b666ceada66f6363c4293d56a0f82cf8ca58456",
+    "trainable_parameters": 2570177,
+    "frozen_parameters": [
+      {
+        "name": "model.21.dfl.conv.weight",
+        "numel": 16
+      }
+    ],
+    "max_cuda_memory_allocated_bytes": 1171523072
+  },
+  "native_test": {
+    "metrics/precision(B)": 0.6452661160104705,
+    "metrics/recall(B)": 0.5309187667063622,
+    "metrics/mAP50(B)": 0.5364115235515338,
+    "metrics/mAP50-95(B)": 0.26541016823393954,
+    "fitness": 0.26541016823393954
+  },
+  "native_ap_class_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "fixed_threshold_metrics": [
+    {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.5,
+      "image_count": 141,
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "helmet",
+          "tp": 173,
+          "fp": 25,
+          "fn": 19,
+          "gt_count": 192,
+          "prediction_count": 198,
+          "precision": 0.8737373737373737,
+          "recall": 0.9010416666666666,
+          "f1": 0.8871794871794871
+        },
+        {
+          "class_id": 1,
+          "class_name": "gloves",
+          "tp": 114,
+          "fp": 20,
+          "fn": 49,
+          "gt_count": 163,
+          "prediction_count": 134,
+          "precision": 0.8507462686567164,
+          "recall": 0.6993865030674846,
+          "f1": 0.7676767676767676
+        },
+        {
+          "class_id": 2,
+          "class_name": "vest",
+          "tp": 153,
+          "fp": 43,
+          "fn": 25,
+          "gt_count": 178,
+          "prediction_count": 196,
+          "precision": 0.7806122448979592,
+          "recall": 0.8595505617977528,
+          "f1": 0.8181818181818182
+        },
+        {
+          "class_id": 3,
+          "class_name": "boots",
+          "tp": 140,
+          "fp": 88,
+          "fn": 71,
+          "gt_count": 211,
+          "prediction_count": 228,
+          "precision": 0.6140350877192983,
+          "recall": 0.6635071090047393,
+          "f1": 0.6378132118451025
+        },
+        {
+          "class_id": 4,
+          "class_name": "goggles",
+          "tp": 37,
+          "fp": 8,
+          "fn": 15,
+          "gt_count": 52,
+          "prediction_count": 45,
+          "precision": 0.8222222222222222,
+          "recall": 0.7115384615384616,
+          "f1": 0.7628865979381443
+        },
+        {
+          "class_id": 5,
+          "class_name": "none",
+          "tp": 35,
+          "fp": 32,
+          "fn": 30,
+          "gt_count": 65,
+          "prediction_count": 67,
+          "precision": 0.5223880597014925,
+          "recall": 0.5384615384615384,
+          "f1": 0.5303030303030303
+        },
+        {
+          "class_id": 6,
+          "class_name": "Person",
+          "tp": 193,
+          "fp": 47,
+          "fn": 43,
+          "gt_count": 236,
+          "prediction_count": 240,
+          "precision": 0.8041666666666667,
+          "recall": 0.8177966101694916,
+          "f1": 0.8109243697478992
+        },
+        {
+          "class_id": 7,
+          "class_name": "no_helmet",
+          "tp": 8,
+          "fp": 20,
+          "fn": 32,
+          "gt_count": 40,
+          "prediction_count": 28,
+          "precision": 0.2857142857142857,
+          "recall": 0.2,
+          "f1": 0.23529411764705882
+        },
+        {
+          "class_id": 8,
+          "class_name": "no_goggle",
+          "tp": 2,
+          "fp": 1,
+          "fn": 31,
+          "gt_count": 33,
+          "prediction_count": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.06060606060606061,
+          "f1": 0.1111111111111111
+        },
+        {
+          "class_id": 9,
+          "class_name": "no_gloves",
+          "tp": 8,
+          "fp": 32,
+          "fn": 50,
+          "gt_count": 58,
+          "prediction_count": 40,
+          "precision": 0.2,
+          "recall": 0.13793103448275862,
+          "f1": 0.16326530612244897
+        },
+        {
+          "class_id": 10,
+          "class_name": "no_boots",
+          "tp": 0,
+          "fp": 0,
+          "fn": 23,
+          "gt_count": 23,
+          "prediction_count": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "micro": {
+        "tp": 863,
+        "fp": 316,
+        "fn": 388,
+        "gt_count": 1251,
+        "prediction_count": 1179,
+        "precision": 0.7319762510602206,
+        "recall": 0.6898481215027977,
+        "f1": 0.7102880658436214
+      }
+    },
+    {
+      "confidence_threshold": 0.5,
+      "iou_threshold": 0.5,
+      "image_count": 141,
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "helmet",
+          "tp": 163,
+          "fp": 8,
+          "fn": 29,
+          "gt_count": 192,
+          "prediction_count": 171,
+          "precision": 0.9532163742690059,
+          "recall": 0.8489583333333334,
+          "f1": 0.8980716253443526
+        },
+        {
+          "class_id": 1,
+          "class_name": "gloves",
+          "tp": 98,
+          "fp": 5,
+          "fn": 65,
+          "gt_count": 163,
+          "prediction_count": 103,
+          "precision": 0.9514563106796117,
+          "recall": 0.6012269938650306,
+          "f1": 0.7368421052631579
+        },
+        {
+          "class_id": 2,
+          "class_name": "vest",
+          "tp": 148,
+          "fp": 16,
+          "fn": 30,
+          "gt_count": 178,
+          "prediction_count": 164,
+          "precision": 0.9024390243902439,
+          "recall": 0.8314606741573034,
+          "f1": 0.8654970760233918
+        },
+        {
+          "class_id": 3,
+          "class_name": "boots",
+          "tp": 119,
+          "fp": 19,
+          "fn": 92,
+          "gt_count": 211,
+          "prediction_count": 138,
+          "precision": 0.8623188405797102,
+          "recall": 0.5639810426540285,
+          "f1": 0.6819484240687679
+        },
+        {
+          "class_id": 4,
+          "class_name": "goggles",
+          "tp": 22,
+          "fp": 2,
+          "fn": 30,
+          "gt_count": 52,
+          "prediction_count": 24,
+          "precision": 0.9166666666666666,
+          "recall": 0.4230769230769231,
+          "f1": 0.5789473684210527
+        },
+        {
+          "class_id": 5,
+          "class_name": "none",
+          "tp": 29,
+          "fp": 16,
+          "fn": 36,
+          "gt_count": 65,
+          "prediction_count": 45,
+          "precision": 0.6444444444444445,
+          "recall": 0.4461538461538462,
+          "f1": 0.5272727272727272
+        },
+        {
+          "class_id": 6,
+          "class_name": "Person",
+          "tp": 177,
+          "fp": 21,
+          "fn": 59,
+          "gt_count": 236,
+          "prediction_count": 198,
+          "precision": 0.8939393939393939,
+          "recall": 0.75,
+          "f1": 0.815668202764977
+        },
+        {
+          "class_id": 7,
+          "class_name": "no_helmet",
+          "tp": 3,
+          "fp": 5,
+          "fn": 37,
+          "gt_count": 40,
+          "prediction_count": 8,
+          "precision": 0.375,
+          "recall": 0.075,
+          "f1": 0.125
+        },
+        {
+          "class_id": 8,
+          "class_name": "no_goggle",
+          "tp": 0,
+          "fp": 0,
+          "fn": 33,
+          "gt_count": 33,
+          "prediction_count": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "class_id": 9,
+          "class_name": "no_gloves",
+          "tp": 1,
+          "fp": 5,
+          "fn": 57,
+          "gt_count": 58,
+          "prediction_count": 6,
+          "precision": 0.16666666666666666,
+          "recall": 0.017241379310344827,
+          "f1": 0.03125
+        },
+        {
+          "class_id": 10,
+          "class_name": "no_boots",
+          "tp": 0,
+          "fp": 0,
+          "fn": 23,
+          "gt_count": 23,
+          "prediction_count": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "micro": {
+        "tp": 760,
+        "fp": 97,
+        "fn": 491,
+        "gt_count": 1251,
+        "prediction_count": 857,
+        "precision": 0.8868144690781797,
+        "recall": 0.6075139888089528,
+        "f1": 0.7210626185958254
+      }
+    },
+    {
+      "confidence_threshold": 0.75,
+      "iou_threshold": 0.5,
+      "image_count": 141,
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "helmet",
+          "tp": 118,
+          "fp": 1,
+          "fn": 74,
+          "gt_count": 192,
+          "prediction_count": 119,
+          "precision": 0.9915966386554622,
+          "recall": 0.6145833333333334,
+          "f1": 0.7588424437299035
+        },
+        {
+          "class_id": 1,
+          "class_name": "gloves",
+          "tp": 35,
+          "fp": 1,
+          "fn": 128,
+          "gt_count": 163,
+          "prediction_count": 36,
+          "precision": 0.9722222222222222,
+          "recall": 0.2147239263803681,
+          "f1": 0.35175879396984927
+        },
+        {
+          "class_id": 2,
+          "class_name": "vest",
+          "tp": 128,
+          "fp": 8,
+          "fn": 50,
+          "gt_count": 178,
+          "prediction_count": 136,
+          "precision": 0.9411764705882353,
+          "recall": 0.7191011235955056,
+          "f1": 0.8152866242038217
+        },
+        {
+          "class_id": 3,
+          "class_name": "boots",
+          "tp": 92,
+          "fp": 2,
+          "fn": 119,
+          "gt_count": 211,
+          "prediction_count": 94,
+          "precision": 0.9787234042553191,
+          "recall": 0.43601895734597157,
+          "f1": 0.6032786885245902
+        },
+        {
+          "class_id": 4,
+          "class_name": "goggles",
+          "tp": 0,
+          "fp": 0,
+          "fn": 52,
+          "gt_count": 52,
+          "prediction_count": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "class_id": 5,
+          "class_name": "none",
+          "tp": 12,
+          "fp": 3,
+          "fn": 53,
+          "gt_count": 65,
+          "prediction_count": 15,
+          "precision": 0.8,
+          "recall": 0.18461538461538463,
+          "f1": 0.3
+        },
+        {
+          "class_id": 6,
+          "class_name": "Person",
+          "tp": 117,
+          "fp": 6,
+          "fn": 119,
+          "gt_count": 236,
+          "prediction_count": 123,
+          "precision": 0.9512195121951219,
+          "recall": 0.4957627118644068,
+          "f1": 0.6518105849582173
+        },
+        {
+          "class_id": 7,
+          "class_name": "no_helmet",
+          "tp": 0,
+          "fp": 0,
+          "fn": 40,
+          "gt_count": 40,
+          "prediction_count": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "class_id": 8,
+          "class_name": "no_goggle",
+          "tp": 0,
+          "fp": 0,
+          "fn": 33,
+          "gt_count": 33,
+          "prediction_count": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "class_id": 9,
+          "class_name": "no_gloves",
+          "tp": 0,
+          "fp": 0,
+          "fn": 58,
+          "gt_count": 58,
+          "prediction_count": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "class_id": 10,
+          "class_name": "no_boots",
+          "tp": 0,
+          "fp": 0,
+          "fn": 23,
+          "gt_count": 23,
+          "prediction_count": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "micro": {
+        "tp": 502,
+        "fp": 21,
+        "fn": 749,
+        "gt_count": 1251,
+        "prediction_count": 523,
+        "precision": 0.9598470363288719,
+        "recall": 0.4012789768185452,
+        "f1": 0.5659526493799324
+      }
+    }
+  ],
+  "evaluation": {
+    "attempt": "attempts/20261019T005228Z_evaluate",
+    "elapsed_s": 10.158128602999568,
+    "test_images": 141,
+    "post_nms_predictions_conf_ge_001": 30808,
+    "conf_floor": 0.001,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "predictions_path": "attempts/20261019T005228Z_evaluate/predictions_test.jsonl",
+    "zero_area_predictions_preserved": 436,
+    "zero_area_max_confidence": 0.009439673274755478,
+    "zero_area_handling": "Raw outputs preserved; IoU zero, false positive if reaching a fixed confidence threshold. Parser validation repaired after export; no model or threshold tuning."
+  },
+  "runtime": {
+    "label": "isolated_wsl_cuda",
+    "checked_utc": "2026-10-19T00:44:55.628182+00:00",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "executable": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv/bin/python",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.9.1+cu128",
+      "torchvision": "0.24.1+cu128",
+      "ultralytics": "8.3.221",
+      "numpy": "1.26.4",
+      "opencv-python": "4.11.0.86",
+      "pillow": "10.2.0",
+      "onnxruntime-directml": null,
+      "onnxruntime-gpu": null,
+      "rclpy": null
+    },
+    "module_available": {
+      "torch": true,
+      "torchvision": true,
+      "ultralytics": true,
+      "numpy": true,
+      "cv2": true,
+      "rclpy": false
+    },
+    "disk": {
+      "total": 979824013312,
+      "used": 722519642112,
+      "free": 257304371200
+    },
+    "nvidia_smi": {
+      "command": [
+        "/usr/lib/wsl/lib/nvidia-smi",
+        "--query-gpu=name,driver_version,memory.total,memory.free,compute_cap",
+        "--format=csv,noheader"
+      ],
+      "returncode": 0,
+      "stdout": "NVIDIA GeForce RTX 5080 Laptop GPU, 616.92, 16303 MiB, 16003 MiB, 12.0\n",
+      "stderr": ""
+    },
+    "torch": {
+      "version": "2.9.1+cu128",
+      "cuda_build": "12.8",
+      "cuda_available": true,
+      "compiled_architectures": [
+        "sm_70",
+        "sm_75",
+        "sm_80",
+        "sm_86",
+        "sm_90",
+        "sm_100",
+        "sm_120"
+      ],
+      "devices": [
+        {
+          "index": 0,
+          "name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+          "compute_capability": [
+            12,
+            0
+          ],
+          "total_memory": 17066033152
+        }
+      ],
+      "cuda_smoke": {
+        "operation": "256x256 float32 A @ A.T",
+        "device": "cuda:0",
+        "finite": true,
+        "elapsed_s": 6.128521967999859,
+        "allocated_bytes": 9043968
+      }
+    }
+  },
+  "limitations": [
+    "Small public dataset; no guarantee of independence from COCO pretraining or between related construction scenes.",
+    "Native package AP and optimized operating-point precision/recall differ from independently counted fixed-threshold metrics.",
+    "Twenty-epoch educational fine-tuning, not an optimized or safety-certified PPE detector.",
+    "No personal photos, webcam or recognition of individual identity."
+  ],
+  "dataset_label_counts": {
+    "train": {
+      "original_boxes": 9051,
+      "loader_unique_float32_boxes": 9050
+    },
+    "val": {
+      "original_boxes": 1172,
+      "loader_unique_float32_boxes": 1172
+    },
+    "test": {
+      "original_boxes": 1251,
+      "loader_unique_float32_boxes": 1251
+    }
+  },
+  "runtime_dependency_validation": {
+    "core_dependencies_pass": true,
+    "checked_edges": 55,
+    "visited_packages": 38,
+    "new_pip_check_messages": [],
+    "inherited_pip_check_message_count": 11
+  }
+}

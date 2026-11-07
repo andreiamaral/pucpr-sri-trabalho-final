@@ -1,0 +1,15 @@
+[INFO] [1794091751.760384050] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794091751.760812713] [map_server]: Creating
+[INFO] [1794091751.878153010] [map_server]: Configuring
+[INFO] [1794091751.878220093] [map_io]: Loading yaml file: map.yaml
+[ERROR] [1794091751.878533863] [map_io]: Failed processing YAML file map.yaml at position (-1:-1) for reason: bad file: map.yaml
+[ERROR] [1794091751.878931881] [map_server]: Caught exception in callback for transition 10
+[ERROR] [1794091751.879656054] [map_server]: Original error: Failed to load map yaml file: map.yaml
+[WARN] [1794091751.879974843] [map_server]: Callback returned ERROR during the transition: configure
+[FATAL] [1794091751.879988459] [map_server]: Lifecycle node map_server does not have error state implemented
+[INFO] [1794091878.786096476] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794091878.786149823] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1794091878.786194770] [map_server]: Destroying bond (map_server) to lifecycle manager.

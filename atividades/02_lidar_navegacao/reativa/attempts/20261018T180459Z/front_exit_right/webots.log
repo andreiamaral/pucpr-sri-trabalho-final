@@ -1,0 +1,4 @@
+INFO: 'TurtleBot3Burger' extern controller: Waiting for local or remote connection on port 14881 targeting robot named 'TurtleBot3Burger'.
+INFO: 'TurtleBot3Burger' extern controller: connected.
+INFO: 'TurtleBot3Burger' extern controller: disconnected, waiting for new connection.
+INFO: 'TurtleBot3Burger' extern controller: disconnected.

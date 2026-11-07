@@ -1,0 +1,5 @@
+Type: turtlesim/msg/Pose
+Publisher count: 1
+Subscription count: 2
+[WARN] [1794091753.332671703] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1794091753.332685416] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.

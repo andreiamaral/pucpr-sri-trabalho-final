@@ -1,0 +1,202 @@
+{
+  "scenario": "short_timeout",
+  "rho_tolerance_m": 0.035,
+  "truth_diagnostic_tolerance_m": 0.08,
+  "settle_s": 0.5,
+  "terminal_hold_s": 1.2,
+  "warmup_s": 0.6,
+  "odom_stale_wall_s": 0.5,
+  "odom_stale_sim_s": 0.5,
+  "max_control_dt_s": 0.2,
+  "sim_timeout_s": 2.0,
+  "wall_timeout_s": 85.0,
+  "turn_enter_rad": 0.55,
+  "turn_release_rad": 0.2,
+  "fuzzy_linear": {
+    "input_universe": [
+      0.0,
+      4.0
+    ],
+    "output_universe": [
+      0.0,
+      0.15
+    ],
+    "output_grid_points": 301,
+    "input_memberships": {
+      "very_near": [
+        "trap",
+        0.0,
+        0.0,
+        0.03,
+        0.1
+      ],
+      "near": [
+        "tri",
+        0.03,
+        0.15,
+        0.35
+      ],
+      "far": [
+        "trap",
+        0.15,
+        0.5,
+        4.0,
+        4.0
+      ]
+    },
+    "output_memberships": {
+      "slow": [
+        "tri",
+        0.0,
+        0.02,
+        0.04
+      ],
+      "medium": [
+        "tri",
+        0.03,
+        0.065,
+        0.1
+      ],
+      "fast": [
+        "trap",
+        0.09,
+        0.15,
+        0.15,
+        0.15
+      ]
+    },
+    "rules": [
+      [
+        "very_near",
+        "slow"
+      ],
+      [
+        "near",
+        "medium"
+      ],
+      [
+        "far",
+        "fast"
+      ]
+    ],
+    "operators": {
+      "implication": "minimum",
+      "aggregation": "maximum",
+      "defuzzification": "trapezoidal integration of membership and x*membership on a fixed grid; moment/area"
+    }
+  },
+  "fuzzy_angular": {
+    "input_universe": [
+      -3.141592653589793,
+      3.141592653589793
+    ],
+    "output_universe": [
+      -0.8,
+      0.8
+    ],
+    "output_grid_points": 401,
+    "input_memberships": {
+      "negative_big": [
+        "trap",
+        -3.141592653589793,
+        -3.141592653589793,
+        -0.6,
+        -0.15
+      ],
+      "negative": [
+        "tri",
+        -0.6,
+        -0.15,
+        0.0
+      ],
+      "zero": [
+        "tri",
+        -0.15,
+        0.0,
+        0.15
+      ],
+      "positive": [
+        "tri",
+        0.0,
+        0.15,
+        0.6
+      ],
+      "positive_big": [
+        "trap",
+        0.15,
+        0.6,
+        3.141592653589793,
+        3.141592653589793
+      ]
+    },
+    "output_memberships": {
+      "negative_fast": [
+        "trap",
+        -0.8,
+        -0.8,
+        -0.65,
+        -0.4
+      ],
+      "negative_slow": [
+        "tri",
+        -0.5,
+        -0.25,
+        0.0
+      ],
+      "zero": [
+        "tri",
+        -0.08,
+        0.0,
+        0.08
+      ],
+      "positive_slow": [
+        "tri",
+        0.0,
+        0.25,
+        0.5
+      ],
+      "positive_fast": [
+        "trap",
+        0.4,
+        0.65,
+        0.8,
+        0.8
+      ]
+    },
+    "rules": [
+      [
+        "negative_big",
+        "negative_fast"
+      ],
+      [
+        "negative",
+        "negative_slow"
+      ],
+      [
+        "zero",
+        "zero"
+      ],
+      [
+        "positive",
+        "positive_slow"
+      ],
+      [
+        "positive_big",
+        "positive_fast"
+      ]
+    ],
+    "operators": {
+      "implication": "minimum",
+      "aggregation": "maximum",
+      "defuzzification": "trapezoidal integration of membership and x*membership on a fixed grid; moment/area"
+    }
+  },
+  "target_odom_xy": [
+    3.0,
+    0.0
+  ],
+  "expected_terminal": "TIMEOUT",
+  "seed": 199,
+  "target_frame": "odom",
+  "sensor_feedback": "wheel encoder odometry only; truth evaluation separate"
+}

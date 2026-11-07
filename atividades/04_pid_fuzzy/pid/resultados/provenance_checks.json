@@ -1,0 +1,1000 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "all_local_assets_preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_original_assets_preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "official_odometry_yaml_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "straight_execution_successful",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "straight_protocol_precedes_run",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "straight_world_and_configuration_hashes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "straight_snapshots_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "straight_core_source_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "straight_predeclared_gains_and_limits",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "diagonal_execution_successful",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "diagonal_protocol_precedes_run",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "diagonal_world_and_configuration_hashes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "diagonal_snapshots_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "diagonal_core_source_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "diagonal_predeclared_gains_and_limits",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "behind_execution_successful",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "behind_protocol_precedes_run",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "behind_world_and_configuration_hashes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "behind_snapshots_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "behind_core_source_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "behind_predeclared_gains_and_limits",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "odom_loss_execution_successful",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "odom_loss_protocol_precedes_run",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "odom_loss_world_and_configuration_hashes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "odom_loss_snapshots_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "odom_loss_core_source_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "odom_loss_predeclared_gains_and_limits",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short_timeout_execution_successful",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short_timeout_protocol_precedes_run",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short_timeout_world_and_configuration_hashes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short_timeout_snapshots_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short_timeout_core_source_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short_timeout_predeclared_gains_and_limits",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "same_executed_core_in_all_scenarios",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_owned_process_groups_absent",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "selected_runs": {
+    "straight": "attempts/20261018T210056Z_straight",
+    "diagonal": "attempts/20261018T210113Z_diagonal",
+    "behind": "attempts/20261018T210132Z_behind",
+    "odom_loss": "attempts/20261018T210149Z_odom_loss",
+    "short_timeout": "attempts/20261018T210158Z_short_timeout"
+  },
+  "executed_core_hashes": {
+    "straight": {
+      "pid_controller.py": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357",
+      "pid_odom_driver.py": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6",
+      "run_pid.py": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    "diagonal": {
+      "pid_controller.py": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357",
+      "pid_odom_driver.py": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6",
+      "run_pid.py": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    "behind": {
+      "pid_controller.py": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357",
+      "pid_odom_driver.py": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6",
+      "run_pid.py": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    "odom_loss": {
+      "pid_controller.py": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357",
+      "pid_odom_driver.py": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6",
+      "run_pid.py": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    "short_timeout": {
+      "pid_controller.py": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357",
+      "pid_odom_driver.py": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6",
+      "run_pid.py": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    }
+  },
+  "versions": {
+    "straight": {
+      "webots": "Webots version: R2025a",
+      "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150"
+    },
+    "diagonal": {
+      "webots": "Webots version: R2025a",
+      "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150"
+    },
+    "behind": {
+      "webots": "Webots version: R2025a",
+      "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150"
+    },
+    "odom_loss": {
+      "webots": "Webots version: R2025a",
+      "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150"
+    },
+    "short_timeout": {
+      "webots": "Webots version: R2025a",
+      "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150"
+    }
+  },
+  "verifier_python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "asset_count": 50,
+  "frozen_attempt_files": [
+    {
+      "path": "attempts/20261018T210056Z_straight/clock.jsonl",
+      "size_bytes": 24391,
+      "sha256": "65139fbe08e811fae95eae19dc6727e332a093768ab6c21daad979aadacef4db"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/commands.jsonl",
+      "size_bytes": 140841,
+      "sha256": "1437c21f64feb4b08ffda21980a715a84fa9aebebed4de5f6b67d2591857e7dd"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/controller.log",
+      "size_bytes": 300,
+      "sha256": "74bb1f9d3d528bdd822432592838927fb522d5a5c567e211e5583a1074e4624c"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/controller_summary.json",
+      "size_bytes": 305,
+      "sha256": "3c65c924bb45852f5c13d7ac062520f10ff6f35864ebf2cf2a0cf825762eb106"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/driver.log",
+      "size_bytes": 883,
+      "sha256": "fefaa7c8b94f1d88ec98153e992ef026c98e7126d70149bf011ac2d40532488d"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/driver_errors.jsonl",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/encoders_native.jsonl",
+      "size_bytes": 146509,
+      "sha256": "9f4ea8d68993f814ad0b853fd079d4563e15c61bf1cf0572bac0253e74e52265"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/encoders_ros.jsonl",
+      "size_bytes": 143271,
+      "sha256": "72ff927f24004f0e0c02821af356bb4099a7cb9b6a877ea7c0229e5e1adf7f0d"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/events.jsonl",
+      "size_bytes": 689,
+      "sha256": "0b9c3e44d06dcbfecd97b09ce6c8196878eb2f4ebece9bdacfcbdad9030e2aec"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/execution.json",
+      "size_bytes": 3115,
+      "sha256": "55f67a59c365120da5b5eba8f6574797997ae0e0b8d81457868506120994449a"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/geometry.json",
+      "size_bytes": 208,
+      "sha256": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/odom.jsonl",
+      "size_bytes": 486290,
+      "sha256": "e84d4678a430f44d0b796176d1ebd18492d3af32dd973fdc5f17b5649ccf29eb"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/odom_origin.json",
+      "size_bytes": 718,
+      "sha256": "23f0222d48a4edd36d1e3f574b9d533c76b0751607c72fdc4c888946b022fcc6"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/odometry_config.json",
+      "size_bytes": 515,
+      "sha256": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/pid_steps.jsonl",
+      "size_bytes": 517542,
+      "sha256": "4d0f822062c30bbf9fdc3085bc91b89b705b009994ab5f12e6119bd5e7259460"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/robot.urdf",
+      "size_bytes": 209,
+      "sha256": "aa287ebebfc956a4bcffe84a751fe13aedd56866a1b98555043f45a5f67025f4"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/ros_logs/driver_749_1792357260523.log",
+      "size_bytes": 415,
+      "sha256": "2b742e8d7305fdee0105c04ffa03d8c02982442b669ff3bf899f3c771d82ae99"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/ros_logs/python3_685_1792357257085.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/scenario.json",
+      "size_bytes": 892,
+      "sha256": "2e350e95101291842f03ac6b077e0ee9a314a4bb068d51751acd4d2099c04f64"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/scenario.wbt",
+      "size_bytes": 925,
+      "sha256": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/scripts/__pycache__/pid_odom_driver.cpython-312.pyc",
+      "size_bytes": 16024,
+      "sha256": "2ac408118a0ca3582d4d8e3f64b4c0929eb13e3f69ff7ab779e4e10773f684a4"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/scripts/pid_controller.py",
+      "size_bytes": 11172,
+      "sha256": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/scripts/pid_odom_driver.py",
+      "size_bytes": 7656,
+      "sha256": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/scripts/prepare_driver.py",
+      "size_bytes": 2106,
+      "sha256": "642ace1a69f96841971ec21d7b7fe73d62760e2b5a573f991cf9ebe71b41e6dc"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/scripts/run_pid.py",
+      "size_bytes": 7937,
+      "sha256": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/tf.jsonl",
+      "size_bytes": 141116,
+      "sha256": "10155a18583a9319b8378eae4a7c8522f2f859fca83278c9b486319ffe87ade8"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/tf_static.jsonl",
+      "size_bytes": 243,
+      "sha256": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/truth_native.jsonl",
+      "size_bytes": 744842,
+      "sha256": "701185ab5419c82e93b6d5f7ddbd4980e1ecf5f6d8a342e959fbcce91d36b6c5"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/truth_ros.jsonl",
+      "size_bytes": 725573,
+      "sha256": "1a9571e43b27b5313017613ade06757715ab9ed2e7f83bc823a3c5ca8fcc5533"
+    },
+    {
+      "path": "attempts/20261018T210056Z_straight/webots.log",
+      "size_bytes": 395,
+      "sha256": "f108b939a192d6c0ea854ade0e1701000eaf901022e170d73651f843d69cec35"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/.scenario.wbproj",
+      "size_bytes": 681,
+      "sha256": "b67030cc9231b63bca4071366accf0786289d38836de91428764fffa59727ef4"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/clock.jsonl",
+      "size_bytes": 31782,
+      "sha256": "8b25946580870da6d76cecc73d244a7f269db53d03dad9ca5f0d18286fc549ae"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/commands.jsonl",
+      "size_bytes": 176302,
+      "sha256": "ebb76710579f5b8ce82b25fcac1e9d06d51a298bd4ff5fa0c0b3dc36f6a55ec7"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/controller.log",
+      "size_bytes": 300,
+      "sha256": "9424c71a1d26f9ef4a556e0a02f2af5aaf2396fa917461efc2e47f792fb1d5d8"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/controller_summary.json",
+      "size_bytes": 341,
+      "sha256": "82d5fb21c140f0b0ba779d2b48de17daa82a67a14a1b96b2deadfada694b18a6"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/driver.log",
+      "size_bytes": 883,
+      "sha256": "225435620ca6c92981fc15be3331127ca0c5d62817daf664b734f984dbc6a722"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/driver_errors.jsonl",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/encoders_native.jsonl",
+      "size_bytes": 222384,
+      "sha256": "0511bc2525c617d9a61b9c42610c3a1fea3e5a97a292344c0bda0b71435d1ed3"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/encoders_ros.jsonl",
+      "size_bytes": 218342,
+      "sha256": "075b1ca39759c18eddad2751334272f9918ee97a00b8cc7c40eab04f3e30a3ec"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/events.jsonl",
+      "size_bytes": 844,
+      "sha256": "c63e54765bd665d3bfad1aab07c41850c0762b01178d2ae153935bdf1ecfe962"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/execution.json",
+      "size_bytes": 3115,
+      "sha256": "51eb202b421b6395693e8581b62a1f187b388205d5c533d17857de0bbcecdaed"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/geometry.json",
+      "size_bytes": 208,
+      "sha256": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/odom.jsonl",
+      "size_bytes": 674264,
+      "sha256": "14241fd2e6ad6c6e958fb3e35dc449abffa54c680b89cecafe700422d3beb730"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/odom_origin.json",
+      "size_bytes": 720,
+      "sha256": "501ae134d65eef14fd43db76b45c5060e256cacdafd792b63490878d66cafbd7"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/odometry_config.json",
+      "size_bytes": 515,
+      "sha256": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/pid_steps.jsonl",
+      "size_bytes": 889770,
+      "sha256": "79a54353c440c86b186ee68086211684ee5f43ba09f1084b2b46d3de739b5db5"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/robot.urdf",
+      "size_bytes": 209,
+      "sha256": "aa287ebebfc956a4bcffe84a751fe13aedd56866a1b98555043f45a5f67025f4"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/ros_logs/driver_869_1792357276012.log",
+      "size_bytes": 415,
+      "sha256": "82e8ca1625fb1c2724171335f27c58cb29a28219a5e2a440825cee0ef3f0d18b"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/ros_logs/python3_805_1792357273646.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/scenario.json",
+      "size_bytes": 892,
+      "sha256": "084e114b50e8069f6ea36584577a10bae5af08964b64b63efc3b529fb64df91a"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/scenario.wbt",
+      "size_bytes": 925,
+      "sha256": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/scripts/__pycache__/pid_odom_driver.cpython-312.pyc",
+      "size_bytes": 16024,
+      "sha256": "0282e60a9e61924448f4f208d87fc08fceec8d63377587e9d23b91f4309195ef"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/scripts/pid_controller.py",
+      "size_bytes": 11172,
+      "sha256": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/scripts/pid_odom_driver.py",
+      "size_bytes": 7656,
+      "sha256": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/scripts/prepare_driver.py",
+      "size_bytes": 2106,
+      "sha256": "642ace1a69f96841971ec21d7b7fe73d62760e2b5a573f991cf9ebe71b41e6dc"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/scripts/run_pid.py",
+      "size_bytes": 7937,
+      "sha256": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/tf.jsonl",
+      "size_bytes": 215366,
+      "sha256": "feb890c33ad4fb151566d99a6e25407edddb0a88fb6865cb6487247550c6de42"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/tf_static.jsonl",
+      "size_bytes": 243,
+      "sha256": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/truth_native.jsonl",
+      "size_bytes": 956313,
+      "sha256": "55c261f7709d3d881aa5c8ae1f6fbacbf51927180025b07a41908c99035ddad7"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/truth_ros.jsonl",
+      "size_bytes": 934750,
+      "sha256": "8474ede6c6ac09acd8e2ddd2ffea4a788fe6b624a4f82f34e64003adb02ebae6"
+    },
+    {
+      "path": "attempts/20261018T210113Z_diagonal/webots.log",
+      "size_bytes": 338,
+      "sha256": "01f065dc3c8e9eb3a7758b27eb4928bb30f614077077dd5b3545e67c069aa53d"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/clock.jsonl",
+      "size_bytes": 29092,
+      "sha256": "27949f7f43f3bc25a9b7a2c93850a634561f464ed14b871fa49342e4fe488581"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/commands.jsonl",
+      "size_bytes": 160524,
+      "sha256": "ffb4ba6dfae6fc4ce5321a459716e8b0986a3a2eee2c8d1ec709bf6f37910b59"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/controller.log",
+      "size_bytes": 300,
+      "sha256": "c6871ff8b3c958650b7296f8bd883df87dc75d95effff0817ba194df0997d7af"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/controller_summary.json",
+      "size_bytes": 344,
+      "sha256": "d0ebac8a40edcca46d0360a0eadbeb2d625017e9cc6389c687973f96d78b54da"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/driver.log",
+      "size_bytes": 883,
+      "sha256": "0959ef41ac7ae38bc22102af14c3c4f4cf724bd6399a268ee5fb088057368a63"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/driver_errors.jsonl",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/encoders_native.jsonl",
+      "size_bytes": 205350,
+      "sha256": "5b95f3e4bbef4797c7124e2030b843c6b0a2bef98126f3598146628bd596496c"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/encoders_ros.jsonl",
+      "size_bytes": 200970,
+      "sha256": "750aa047d851fb222f6795a182a6d8c52e38761982a3858c2d81e59b4ce8042f"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/events.jsonl",
+      "size_bytes": 840,
+      "sha256": "9ab5667c80eb96020f7c0220314fe35e791284659e35441a7af47aff30169df5"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/execution.json",
+      "size_bytes": 3105,
+      "sha256": "8f539c5e0274f67c4cdbf67ad46629c1d4ff0932c2f3e98859843fd14349765e"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/geometry.json",
+      "size_bytes": 208,
+      "sha256": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/odom.jsonl",
+      "size_bytes": 620222,
+      "sha256": "51307cf3c95fbb2282e2c85b649748c2a7ce8a94e848d905bbcdea3bf3efe3e6"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/odom_origin.json",
+      "size_bytes": 720,
+      "sha256": "501ae134d65eef14fd43db76b45c5060e256cacdafd792b63490878d66cafbd7"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/odometry_config.json",
+      "size_bytes": 515,
+      "sha256": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/pid_steps.jsonl",
+      "size_bytes": 791460,
+      "sha256": "ee309af076d209d2222e5567f1078a1842fe1152c4badfd694a25795f801c4a3"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/robot.urdf",
+      "size_bytes": 209,
+      "sha256": "aa287ebebfc956a4bcffe84a751fe13aedd56866a1b98555043f45a5f67025f4"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/ros_logs/driver_989_1792357294939.log",
+      "size_bytes": 415,
+      "sha256": "8730887863fa6bd199379fd0c48962d18df18a53d34cd0040f4c03c176865925"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/ros_logs/python3_925_1792357292500.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/scenario.json",
+      "size_bytes": 892,
+      "sha256": "ae13de23828dc1c5379b3b864ff8fa9764cc2f9ee38db14725eb877a56faa3ed"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/scenario.wbt",
+      "size_bytes": 925,
+      "sha256": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/scripts/__pycache__/pid_odom_driver.cpython-312.pyc",
+      "size_bytes": 16022,
+      "sha256": "7813fb9f70f4ad4d134531a523136137e9f65db7fe7f74903f7b0ae0ca345149"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/scripts/pid_controller.py",
+      "size_bytes": 11172,
+      "sha256": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/scripts/pid_odom_driver.py",
+      "size_bytes": 7656,
+      "sha256": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/scripts/prepare_driver.py",
+      "size_bytes": 2106,
+      "sha256": "642ace1a69f96841971ec21d7b7fe73d62760e2b5a573f991cf9ebe71b41e6dc"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/scripts/run_pid.py",
+      "size_bytes": 7937,
+      "sha256": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/tf.jsonl",
+      "size_bytes": 199655,
+      "sha256": "6a0e23f125d5e04d5c737a6ca2cbaaafeaca14eb4ea5285e2a7ca28f72de0316"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/tf_static.jsonl",
+      "size_bytes": 243,
+      "sha256": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/truth_native.jsonl",
+      "size_bytes": 889318,
+      "sha256": "4d3fe894a1c4bde71a784cc4a51c99233170f701e16debef8a9b94917e7d1b6e"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/truth_ros.jsonl",
+      "size_bytes": 866383,
+      "sha256": "1ff54085b4c951b643021455261a3b9b83c951ad27c205e1dd0b47d18b8d9062"
+    },
+    {
+      "path": "attempts/20261018T210132Z_behind/webots.log",
+      "size_bytes": 395,
+      "sha256": "f108b939a192d6c0ea854ade0e1701000eaf901022e170d73651f843d69cec35"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/clock.jsonl",
+      "size_bytes": 10291,
+      "sha256": "e47c9c62f554718d33b4c326431e647866d20bcb210213a9b71bf3321a9af411"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/commands.jsonl",
+      "size_bytes": 67973,
+      "sha256": "b30f07528a73b5473233eb5fdef2f42fdb4afb25599303c2f3efebdfffad74f0"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/controller.log",
+      "size_bytes": 300,
+      "sha256": "beee71fb65d571b4bcef1aaf2226272077e71ca1aa0343a0174c79c1d62577c6"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/controller_summary.json",
+      "size_bytes": 288,
+      "sha256": "592ce068ce030279dd3ad7be6a9b4192e7c6600b23ce4b48bac890fec977842d"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/driver.log",
+      "size_bytes": 794,
+      "sha256": "67a5f8e3961e500bd4c8e7925238240d6cce4323aaa68d1e0e7a21a73df1b38a"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/driver_errors.jsonl",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/encoders_native.jsonl",
+      "size_bytes": 60417,
+      "sha256": "20e0dd0413dbb4c86c8a57c9ea2276d8ba97abb3019c8eba2901a9a14e2e1451"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/encoders_ros.jsonl",
+      "size_bytes": 57205,
+      "sha256": "408ac54e52dd3c9c9b2b8bad38e4314405d7164bbf999de33febec0f9c6cf5e6"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/events.jsonl",
+      "size_bytes": 849,
+      "sha256": "f06b98ebaee9d6bd3406b7dc4c7e5b817c0f1368f195c936a43945368a8032a7"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/execution.json",
+      "size_bytes": 3132,
+      "sha256": "9f3a56250c3d6653d6dccc8bd6046571b4d13bd12afd66ad4b40124c261461fa"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/geometry.json",
+      "size_bytes": 208,
+      "sha256": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/odom.jsonl",
+      "size_bytes": 204798,
+      "sha256": "1b3d5a38e92e5b1f7f953a29eef36132307a86f57cf2674091107f3485167cbd"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/odom_origin.json",
+      "size_bytes": 718,
+      "sha256": "174ba6f9df64f8a2284b57ba7e8a2e0e604f1700fb2feb85276957427c0220bf"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/odometry_config.json",
+      "size_bytes": 515,
+      "sha256": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/pid_steps.jsonl",
+      "size_bytes": 135120,
+      "sha256": "85acca4b714b5df388f988c6b4edb3454398bba1a5fbf2e05d972359c06c1d0a"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/robot.urdf",
+      "size_bytes": 209,
+      "sha256": "aa287ebebfc956a4bcffe84a751fe13aedd56866a1b98555043f45a5f67025f4"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/ros_logs/driver_1104_1792357312588.log",
+      "size_bytes": 415,
+      "sha256": "cee0bfe3f4d40107c830e6ed67436d8487aee6c955300453740f2fcc165b6fae"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/ros_logs/python3_1041_1792357310206.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/scenario.json",
+      "size_bytes": 928,
+      "sha256": "ae20a2c439ea9f41971421e1364d1d218401567f66f9a0101635e1d3e102333f"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/scenario.wbt",
+      "size_bytes": 925,
+      "sha256": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/scripts/__pycache__/pid_odom_driver.cpython-312.pyc",
+      "size_bytes": 16025,
+      "sha256": "1e43ea218b4e3d535b8da91266b328b3cfe0ca4a243221fe82710a25423a3863"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/scripts/pid_controller.py",
+      "size_bytes": 11172,
+      "sha256": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/scripts/pid_odom_driver.py",
+      "size_bytes": 7656,
+      "sha256": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/scripts/prepare_driver.py",
+      "size_bytes": 2106,
+      "sha256": "642ace1a69f96841971ec21d7b7fe73d62760e2b5a573f991cf9ebe71b41e6dc"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/scripts/run_pid.py",
+      "size_bytes": 7937,
+      "sha256": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/tf.jsonl",
+      "size_bytes": 59185,
+      "sha256": "2d9a0cc9e2824970690ec44aba677c6fbca1c1eca30497219ef270bf3607bd63"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/tf_static.jsonl",
+      "size_bytes": 243,
+      "sha256": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/truth_native.jsonl",
+      "size_bytes": 326339,
+      "sha256": "26448da67be60b1dc084403bf0d423a54c7792b9eff9084554d64fac6da662da"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/truth_ros.jsonl",
+      "size_bytes": 307024,
+      "sha256": "b71326412ccc58dd161b778ff6220bdd06ed60c393a61b22d4018103150f9692"
+    },
+    {
+      "path": "attempts/20261018T210149Z_odom_loss/webots.log",
+      "size_bytes": 395,
+      "sha256": "f108b939a192d6c0ea854ade0e1701000eaf901022e170d73651f843d69cec35"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/clock.jsonl",
+      "size_bytes": 7047,
+      "sha256": "f1d735bf08c8afdb198de973ef2782322edc7d298f7c85986359dd57c1158b09"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/commands.jsonl",
+      "size_bytes": 53798,
+      "sha256": "d5d393cf933967b6a968fe9b523d5eff2829fbac4ab816d73a9d4870366fd3b1"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/controller.log",
+      "size_bytes": 300,
+      "sha256": "1c3999ce8c534a77c8087aef25ffa0e2213e07fe37d2a5706f7ca50bfcf7e118"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/controller_summary.json",
+      "size_bytes": 310,
+      "sha256": "cd093dc25e878c37e1d35ce9336f942ec41582c3275a9dc1fd468b0b7e050cd7"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/driver.log",
+      "size_bytes": 794,
+      "sha256": "bf8ee8f2bf0ce67ab2ac5ac40ef09f02538f18a8b76a02d47549525fe65f955d"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/driver_errors.jsonl",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/encoders_native.jsonl",
+      "size_bytes": 40434,
+      "sha256": "0c1704f29af234556c48ec12cc7fa51b163f2ee5d2e2b4e96fd545404f54f337"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/encoders_ros.jsonl",
+      "size_bytes": 36781,
+      "sha256": "457f8ab359f22a521f081d858302c3108a98825b82cd7fb3a9abbc3a16b0bd0c"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/events.jsonl",
+      "size_bytes": 571,
+      "sha256": "6223481b816d9fae93c8b5fb5dc83204ee280433ccf62f009ede5ac9a3cb3512"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/execution.json",
+      "size_bytes": 3238,
+      "sha256": "a8752d36ecdbc3e2e5b373b1cc56d034cfc785a77c1790f054a7c4828e98867a"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/geometry.json",
+      "size_bytes": 208,
+      "sha256": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/odom.jsonl",
+      "size_bytes": 139196,
+      "sha256": "f47b75a0a6ebf6414e5b322b04c0d7ee1d1eb6976f99e38229d9b986be964a71"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/odom_origin.json",
+      "size_bytes": 718,
+      "sha256": "26f8b6718729f48364d4a58b14511ca8a4c560aa8040f1f147d4f16b53955c5b"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/odometry_config.json",
+      "size_bytes": 515,
+      "sha256": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/pid_steps.jsonl",
+      "size_bytes": 76795,
+      "sha256": "d1af2c3ae95569863161367dafc48f5413161249e3dbf37180bd77b6031d885e"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/robot.urdf",
+      "size_bytes": 209,
+      "sha256": "aa287ebebfc956a4bcffe84a751fe13aedd56866a1b98555043f45a5f67025f4"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/ros_logs/driver_1220_1792357321496.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/ros_logs/python3_1157_1792357319104.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/scenario.json",
+      "size_bytes": 896,
+      "sha256": "b2e9d0e7647280623fad1169837381ecec8859d9693270ddd3052659a1338c28"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/scenario.wbt",
+      "size_bytes": 925,
+      "sha256": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/scripts/__pycache__/pid_odom_driver.cpython-312.pyc",
+      "size_bytes": 16029,
+      "sha256": "6d2f97ed5d8d09f335efa24d6bcfaf98c67b1f41ee60f1fa1bd8981f53be1bbb"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/scripts/pid_controller.py",
+      "size_bytes": 11172,
+      "sha256": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/scripts/pid_odom_driver.py",
+      "size_bytes": 7656,
+      "sha256": "dc23c0435a6368fc42e47e1a8ba2d8c172111415a98899a06b411c46f3ce02b6"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/scripts/prepare_driver.py",
+      "size_bytes": 2106,
+      "sha256": "642ace1a69f96841971ec21d7b7fe73d62760e2b5a573f991cf9ebe71b41e6dc"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/scripts/run_pid.py",
+      "size_bytes": 7937,
+      "sha256": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/scripts/summarize_pid.py",
+      "size_bytes": 9224,
+      "sha256": "9dfc007484cefacd56e6e084c6e29d9d16e09e60f082ab0a32b885a1054a80ad"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/tf.jsonl",
+      "size_bytes": 40368,
+      "sha256": "19281301f528523eb477f01b0e97ee5ba5c34acac6fe3e3654002bf7dc578853"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/tf_static.jsonl",
+      "size_bytes": 243,
+      "sha256": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/truth_native.jsonl",
+      "size_bytes": 232008,
+      "sha256": "02301eeaa9f83dd84411db4b699270d02628d88ba04c6af73e1d782b9c0ac00a"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/truth_ros.jsonl",
+      "size_bytes": 210016,
+      "sha256": "1a20495af039b832c38aa15479b80a761f9934a62b83e5521e3d0376cd6d5bb5"
+    },
+    {
+      "path": "attempts/20261018T210158Z_short_timeout/webots.log",
+      "size_bytes": 395,
+      "sha256": "f108b939a192d6c0ea854ade0e1701000eaf901022e170d73651f843d69cec35"
+    }
+  ]
+}

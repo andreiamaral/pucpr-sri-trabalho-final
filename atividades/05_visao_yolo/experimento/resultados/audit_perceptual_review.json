@@ -1,0 +1,117 @@
+{
+  "reviewed_before_training": true,
+  "screening_report_sha256": "e35b0ac48d749c0b0d7c76aaaea9cb7b9880f45de6f1694d3449c5f4bda511db",
+  "screening_report_path": "resultados/audit_perceptual_candidates_d16.json",
+  "maximum_hamming_distance": 16,
+  "reviewed_candidates": 7,
+  "classification_counts": {
+    "near_duplicate_frame": 3,
+    "related_scene": 4
+  },
+  "policy": "Preserve test/validation and original files; conservatively exclude all seven identified training images from the effective selection. No further threshold expansion or exhaustive visual review.",
+  "excluded_training_image_paths": [
+    "datasets/original/images/train/image42.jpg",
+    "datasets/original/images/train/image681.jpg",
+    "datasets/original/images/train/image690.jpg",
+    "datasets/original/images/train/image713.jpg",
+    "datasets/original/images/train/image78.jpg",
+    "datasets/original/images/train/image833.jpg",
+    "datasets/original/images/train/image926.jpg"
+  ],
+  "effective_split_image_counts": {
+    "train": 1125,
+    "val": 143,
+    "test": 141
+  },
+  "decisions": [
+    {
+      "a": "datasets/original/images/test/image834.jpg",
+      "b": "datasets/original/images/train/image833.jpg",
+      "hamming_distance_256_bits": 2,
+      "visual_classification": "near_duplicate_frame",
+      "observation": "Nearly identical composition and foreground arrangement; slight image/frame differences.",
+      "decision": "exclude_training_member_before_any_model_execution",
+      "excluded_image_path": "datasets/original/images/train/image833.jpg",
+      "retained_test_image_path": "datasets/original/images/test/image834.jpg",
+      "excluded_image_sha256": "dfa64f021748205611756f5c9f1ffeb905096919c2031d400182c619d0cfbba8",
+      "retained_image_sha256": "26929b3beed1c328ae6a38d874612575fd88f900649647696ac31e85f21d707b"
+    },
+    {
+      "a": "datasets/original/images/test/image927.jpg",
+      "b": "datasets/original/images/train/image926.jpg",
+      "hamming_distance_256_bits": 6,
+      "visual_classification": "near_duplicate_frame",
+      "observation": "Same close composition, foreground clothing and scene, with a small change in leg position.",
+      "decision": "exclude_training_member_before_any_model_execution",
+      "excluded_image_path": "datasets/original/images/train/image926.jpg",
+      "retained_test_image_path": "datasets/original/images/test/image927.jpg",
+      "excluded_image_sha256": "ba5a7d2ee3d6680204f1c5e3c188ff02fa72de5005e7c318858b5f424cdbde17",
+      "retained_image_sha256": "3c23def20387ad83cc3f410f89910755c7cea9af05f941053623e7d336292e47"
+    },
+    {
+      "a": "datasets/original/images/test/image63.jpg",
+      "b": "datasets/original/images/train/image78.jpg",
+      "hamming_distance_256_bits": 9,
+      "visual_classification": "related_scene",
+      "observation": "Same staircase/background with changed posture and visible equipment; not an exact duplicate.",
+      "decision": "exclude_training_member_before_any_model_execution",
+      "excluded_image_path": "datasets/original/images/train/image78.jpg",
+      "retained_test_image_path": "datasets/original/images/test/image63.jpg",
+      "excluded_image_sha256": "79a038b4595bcdfcdd70281595154c2a15d9c9dcf3ec28d722cb22cfcb8563f5",
+      "retained_image_sha256": "e6bb72c4ff48849c6394d618f7c52d8f448eae999016ac93b2788eaf021b5952"
+    },
+    {
+      "a": "datasets/original/images/test/image40.jpg",
+      "b": "datasets/original/images/train/image42.jpg",
+      "hamming_distance_256_bits": 10,
+      "visual_classification": "near_duplicate_frame",
+      "observation": "Same staircase composition and bent posture, with small position changes.",
+      "decision": "exclude_training_member_before_any_model_execution",
+      "excluded_image_path": "datasets/original/images/train/image42.jpg",
+      "retained_test_image_path": "datasets/original/images/test/image40.jpg",
+      "excluded_image_sha256": "0ecc2e1d63914baaa9e97d5b96afa625ea907220b3e9161acb3c21b92d05a501",
+      "retained_image_sha256": "9829e94cd701d2de33d3f3817c72a4937ceccb0298d31e85a93ff164afb3f0fc"
+    },
+    {
+      "a": "datasets/original/images/test/image708.jpg",
+      "b": "datasets/original/images/train/image681.jpg",
+      "hamming_distance_256_bits": 15,
+      "visual_classification": "related_scene",
+      "observation": "Same street/background and clothing context, with different pose and visible helmet/equipment; not an exact duplicate.",
+      "decision": "exclude_training_member_before_any_model_execution",
+      "excluded_image_path": "datasets/original/images/train/image681.jpg",
+      "retained_test_image_path": "datasets/original/images/test/image708.jpg",
+      "excluded_image_sha256": "71e1fefc767bf9a1b2dbd7868ab31de3fe4332a88f9e3cebaaa4107fc6664a6b",
+      "retained_image_sha256": "169e2eca47acc9fcfa05815d738a1ccd3e0317dd346897c98c933216df68236a"
+    },
+    {
+      "a": "datasets/original/images/test/image708.jpg",
+      "b": "datasets/original/images/train/image690.jpg",
+      "hamming_distance_256_bits": 15,
+      "visual_classification": "related_scene",
+      "observation": "Same street/background and clothing context, with different pose and visible helmet/equipment; not an exact duplicate.",
+      "decision": "exclude_training_member_before_any_model_execution",
+      "excluded_image_path": "datasets/original/images/train/image690.jpg",
+      "retained_test_image_path": "datasets/original/images/test/image708.jpg",
+      "excluded_image_sha256": "aa9226d8351bf475c4a972c98f84b87317963a8e3385a3c4cdf68b0e8752e7aa",
+      "retained_image_sha256": "169e2eca47acc9fcfa05815d738a1ccd3e0317dd346897c98c933216df68236a"
+    },
+    {
+      "a": "datasets/original/images/test/image708.jpg",
+      "b": "datasets/original/images/train/image713.jpg",
+      "hamming_distance_256_bits": 15,
+      "visual_classification": "related_scene",
+      "observation": "Same street/background and clothing context, with changed pose/equipment; not an exact duplicate.",
+      "decision": "exclude_training_member_before_any_model_execution",
+      "excluded_image_path": "datasets/original/images/train/image713.jpg",
+      "retained_test_image_path": "datasets/original/images/test/image708.jpg",
+      "excluded_image_sha256": "9e81a656e760613bc06c82d5ed0ab37da4405a5174503cb4549f31f5848d27ba",
+      "retained_image_sha256": "169e2eca47acc9fcfa05815d738a1ccd3e0317dd346897c98c933216df68236a"
+    }
+  ],
+  "limits": [
+    "Visual observations concern scene/composition/equipment, not identification of people.",
+    "dHash screening is sensitive to some composition changes and can miss correlated scenes; no guarantee of independent scenes or no pretraining overlap.",
+    "Three pairs are near-duplicate frames; four other pairs share scene context with visibly different foreground pose/equipment. All seven exclusions are conservative, not a claim that every pair is an exact duplicate."
+  ]
+}

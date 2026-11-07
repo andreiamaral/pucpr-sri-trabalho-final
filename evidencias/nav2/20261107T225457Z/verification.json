@@ -1,0 +1,93 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "exactly_four_goals_sent_in_order",
+      "passed": true
+    },
+    {
+      "name": "exactly_four_goals_accepted",
+      "passed": true
+    },
+    {
+      "name": "exactly_four_successful_results",
+      "passed": true
+    },
+    {
+      "name": "one_goal_at_a_time",
+      "passed": true
+    },
+    {
+      "name": "fresh_localization_for_every_arrival",
+      "passed": true
+    },
+    {
+      "name": "four_measured_arrivals_within_configured_tolerance",
+      "passed": true
+    },
+    {
+      "name": "recorded_localization_errors_recalculate",
+      "passed": true
+    },
+    {
+      "name": "independent_gazebo_poses_available",
+      "passed": true
+    },
+    {
+      "name": "independent_gazebo_errors_recalculate",
+      "passed": true
+    },
+    {
+      "name": "independent_gazebo_arrivals_within_same_tolerance",
+      "passed": true
+    },
+    {
+      "name": "independent_pose_is_recent",
+      "passed": true
+    },
+    {
+      "name": "odometry_recorded_during_motion",
+      "passed": true
+    },
+    {
+      "name": "odometry_timestamps_strictly_increase",
+      "passed": true
+    },
+    {
+      "name": "executor_and_mission_agree",
+      "passed": true
+    },
+    {
+      "name": "owned_process_groups_closed",
+      "passed": true
+    },
+    {
+      "name": "mission_success_event_present",
+      "passed": true
+    }
+  ],
+  "run": "evidencias/nav2/20261107T225457Z",
+  "distance_m_recalculated": [
+    0.04339534604324365,
+    0.11000274593898689,
+    0.11836024199843966,
+    0.021690797217258015
+  ],
+  "gazebo_distance_m_recalculated": [
+    0.05253028514454087,
+    0.0739692978509209,
+    0.14604203237478056,
+    0.09113625299827802
+  ],
+  "tolerance_m": 0.22,
+  "odom_samples": 1110,
+  "truth_samples": 1341,
+  "source_sha256": {
+    "mission_result.json": "e35864b74ffd0ab39cbdd9b52e784c61585674d9820a9453e62ba9e424d0106e",
+    "execution.json": "790f29d976e87b46a32269396db761182f154f073ebdf98fb762f249c1663bbc",
+    "events.jsonl": "5f36009d8394c8959cb48e56d669a4a7142b481624abbe22a3b0ac8325d3d192",
+    "odometry.csv": "f9b2d246fcec5195e32c200d31780c6fb26cf6713c964c98217a848555bf30a0",
+    "truth.csv": "13c40cec76d1fd151a84da867b17b1f187f7b5c44639bbedc679aafc9d20a9c5"
+  },
+  "method": "Re-read raw event order, CSV and JSON; recompute XY distances independently; no simulator execution or controller imports."
+}

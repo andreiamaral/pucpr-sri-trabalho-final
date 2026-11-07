@@ -1,0 +1,23 @@
+{
+  "all_passed": true,
+  "checks": {
+    "all_areas_positive": true,
+    "linear_within_limit": true,
+    "angular_within_limit": true,
+    "blocked_turns_away": true,
+    "clear_far_seeks_obstacle": true,
+    "clear_close_turns_away": true,
+    "nan_rejected": true,
+    "infinity_rejected": true
+  },
+  "grid_pairs": 1681,
+  "linear_extrema": [
+    0.015000000000000006,
+    0.08550807878287535
+  ],
+  "angular_extrema": [
+    -0.3000000000000002,
+    0.5638958333333333
+  ],
+  "scope": "static inference check, not navigation or stability proof"
+}

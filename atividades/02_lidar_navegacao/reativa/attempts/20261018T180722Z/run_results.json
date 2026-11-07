@@ -1,0 +1,12 @@
+[
+  {
+    "scenario": "scan_loss",
+    "exit_code": 0,
+    "folder": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180722Z/scan_loss"
+  },
+  {
+    "scenario": "no_initial_scan",
+    "exit_code": 0,
+    "folder": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/lidar_desvio_2026-10-18/attempts/20261018T180722Z/no_initial_scan"
+  }
+]

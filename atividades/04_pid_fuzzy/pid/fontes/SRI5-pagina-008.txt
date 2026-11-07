@@ -1,0 +1,8 @@
+O Controlador PID
+ P - O Impaciente: Foco no PRESENTE
+ Como funciona? A ação é proporcional ao erro atual.
+ Erro grande = Ação forte.
+ Erro pequeno = Ação fraca.
+ Intuição: Quanto mais longe do alvo, mais rápido você vai.
+ Problema: Quase sempre deixa um erro de estado 
+estacionário.

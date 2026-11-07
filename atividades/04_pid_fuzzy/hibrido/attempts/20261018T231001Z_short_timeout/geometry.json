@@ -1,0 +1,17 @@
+{
+  "frame": "world",
+  "obstacles": [],
+  "floor_z": 0,
+  "floor_size": [
+    14,
+    14
+  ],
+  "base_initial_world_xyz": [
+    0,
+    0,
+    0
+  ],
+  "base_initial_world_yaw": 0,
+  "lidar_enabled": true,
+  "conservative_base_radius_m": 0.12
+}

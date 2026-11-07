@@ -1,0 +1,37 @@
+[
+  {
+    "event": "training_epoch",
+    "epoch": 1,
+    "elapsed_event_s": 39.880841143,
+    "metrics": {
+      "metrics/precision(B)": 0.87083,
+      "metrics/recall(B)": 0.2361,
+      "metrics/mAP50(B)": 0.29781,
+      "metrics/mAP50-95(B)": 0.13457,
+      "val/box_loss": 2.01534,
+      "val/cls_loss": 2.63123,
+      "val/dfl_loss": 1.7046
+    },
+    "fitness": 0.13457,
+    "best_fitness": 0.13457,
+    "device": "cuda:0",
+    "cuda_allocated_bytes": 129922560,
+    "cuda_max_allocated_bytes": 1144439808
+  },
+  {
+    "event": "final_validation",
+    "epoch": 1,
+    "elapsed_event_s": 2.5251324009996097,
+    "metrics": {
+      "metrics/precision(B)": 0.8711626988414385,
+      "metrics/recall(B)": 0.23624593129486485,
+      "metrics/mAP50(B)": 0.29775625580142173,
+      "metrics/mAP50-95(B)": 0.13454844439230923
+    },
+    "fitness": 0.13457,
+    "best_fitness": 0.13457,
+    "device": "cuda:0",
+    "cuda_allocated_bytes": 141257728,
+    "cuda_max_allocated_bytes": 1144439808
+  }
+]

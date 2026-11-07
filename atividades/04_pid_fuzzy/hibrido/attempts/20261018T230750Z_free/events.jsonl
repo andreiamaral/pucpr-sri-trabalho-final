@@ -1,0 +1,5 @@
+{"event": "state_change", "monotonic": 10.722090017, "clock_sim_s": 0.12000000000000001, "previous": "WAIT_SENSORS", "state": "WARMUP", "mode": "PID"}
+{"event": "state_change", "monotonic": 11.281758938, "clock_sim_s": 0.68, "previous": "WARMUP", "state": "PID_APPROACH", "mode": "PID"}
+{"event": "state_change", "monotonic": 28.481758288, "clock_sim_s": 17.52, "previous": "PID_APPROACH", "state": "SETTLING", "mode": "PID"}
+{"event": "state_change", "monotonic": 29.002712228, "clock_sim_s": 18.02, "previous": "SETTLING", "state": "ARRIVED", "mode": "PID"}
+{"event": "terminal", "monotonic": 29.0030159, "clock_sim_s": 18.02, "reason": "ARRIVED", "trigger": null, "last_accepted_odom": {"stamp_ns": 18020000000, "t_sim": 18.02, "x": 2.3658518399999924, "y": 0.0, "yaw": 0.0}, "last_scan_stamp_ns": 18000000000}

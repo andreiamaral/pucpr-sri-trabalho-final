@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "C:\Users\andre\Desktop\MestradoPUC\TrabalhoFinal_SRI\atividades\04_pid_fuzzy\hibrido\audit_hibrido.py", line 326, in <module>
+    if __name__=='__main__':raise SystemExit(main())
+                                             ^^^^^^
+  File "C:\Users\andre\Desktop\MestradoPUC\TrabalhoFinal_SRI\atividades\04_pid_fuzzy\hibrido\audit_hibrido.py", line 303, in main
+    check('executor_frozen_attempt_hashes_match_current_files',all(sha(ROOT/r['path'])==r['sha256'] for r in provenance['frozen_attempt_files']))
+                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre\Desktop\MestradoPUC\TrabalhoFinal_SRI\atividades\04_pid_fuzzy\hibrido\audit_hibrido.py", line 303, in <genexpr>
+    check('executor_frozen_attempt_hashes_match_current_files',all(sha(ROOT/r['path'])==r['sha256'] for r in provenance['frozen_attempt_files']))
+                                                                   ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre\Desktop\MestradoPUC\TrabalhoFinal_SRI\atividades\04_pid_fuzzy\hibrido\audit_hibrido.py", line 15, in sha
+    def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+                                     ^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1104-2876-0_26.1104.2876.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1104-2876-0_26.1104.2876.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\andre\\Desktop\\MestradoPUC\\TrabalhoFinal_SRI\\atividades\\04_pid_fuzzy\\hibrido\\attempts\\20261018T230750Z_free\\ros_logs\\driver_748_1792364874588.log'

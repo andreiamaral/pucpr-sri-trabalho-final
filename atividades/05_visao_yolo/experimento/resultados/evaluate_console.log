@@ -1,0 +1,14 @@
+Ultralytics 8.3.221 🚀 Python-3.12.3 torch-2.9.1+cu128 CUDA:0 (NVIDIA GeForce RTX 5080 Laptop GPU, 16275MiB)
+YOLOv12n summary (fused): 159 layers, 2,558,873 parameters, 0 gradients, 6.3 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 1.0±0.2 ms, read: 55.6±27.4 MB/s, size: 187.7 KB)
+[K[34m[1mval: [0mScanning /mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/datasets/original/labels/test... 128 images, 0 backgrounds, 0 corrupt: 91% ━━━━━━━━━━╸─ 128/141 379.4it/s 0.1s<0.0s[K[34m[1mval: [0mScanning /mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/datasets/original/labels/test... 141 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 141/141 1.3Kit/s 0.1s[K[34m[1mval: [0mScanning /mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/datasets/original/labels/test... 141 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 141/141 1.3Kit/s 0.1s
+[34m[1mval: [0mNew cache created: /mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/datasets/original/labels/test.cache
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 1/18 1.1it/s 0.3s<15.1s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/18 4.0it/s 0.4s<3.7s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 6/18 9.5it/s 0.6s<1.3s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 56% ━━━━━━╸───── 10/18 17.2it/s 0.7s<0.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 67% ━━━━━━━━──── 12/18 17.5it/s 0.8s<0.3s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 16/18 22.7it/s 0.9s<0.1s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 18/18 18.1it/s 1.0s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 18/18 18.1it/s 1.0s
+                   all        141       1251      0.645      0.531      0.536      0.265
+Speed: 0.2ms preprocess, 2.4ms inference, 0.0ms loss, 0.9ms postprocess per image
+Results saved to [1m/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/attempts/20261019T005228Z_evaluate/native_test[0m
+{
+  "attempt": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/attempts/20261019T005228Z_evaluate",
+  "status": "complete",
+  "elapsed_s": 10.158128602999568
+}

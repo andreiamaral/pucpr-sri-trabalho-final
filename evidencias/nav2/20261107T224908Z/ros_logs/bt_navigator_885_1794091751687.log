@@ -1,0 +1,15 @@
+[INFO] [1794091751.745707754] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794091751.760560234] [bt_navigator]: Creating
+[INFO] [1794091752.300222993] [bt_navigator]: Configuring
+[INFO] [1794091752.311400218] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[WARN] [1794091752.321715522] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+Make sure these match your BT and there are not other sources of error codes youreported to your application
+[INFO] [1794091752.435288637] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[INFO] [1794091878.785953749] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794091878.786007009] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1794091878.786074032] [bt_navigator]: Cleaning up
+[INFO] [1794091878.838470036] [bt_navigator]: Completed Cleaning up
+[INFO] [1794091878.838515758] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.

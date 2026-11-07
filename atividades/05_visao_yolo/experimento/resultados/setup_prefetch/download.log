@@ -1,0 +1,6 @@
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Collecting torch==2.9.1+cu128
+  Using cached https://download-r2.pytorch.org/whl/cu128/torch-2.9.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (30 kB)
+Collecting torchvision==0.24.1+cu128
+  Using cached https://download-r2.pytorch.org/whl/cu128/torchvision-0.24.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (5.9 kB)
+Downloading https://download-r2.pytorch.org/whl/cu128/torch-2.9.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl (900.9 MB)

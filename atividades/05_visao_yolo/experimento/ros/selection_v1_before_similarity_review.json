@@ -1,0 +1,79 @@
+{
+  "selected_utc": "2026-10-18T23:51:30.902213+00:00",
+  "manifest_sha256": "9f75bd4a13b945eb13e52a008ebbb5d1e427c0328334aaa2963c9516a935bdf5",
+  "rule": "First 12 selected test images ordered lexicographically by (image SHA-256, path). No predictions consulted. First 6 also used for the annotated error figure.",
+  "images": [
+    {
+      "path": "datasets/original/images/test/image1264.jpg",
+      "sha256": "0032ffc707c407bda80b804124b1f4e782320da56e4c8e2e81b1c477abf9f244",
+      "width": 1024,
+      "height": 962
+    },
+    {
+      "path": "datasets/original/images/test/image1133.jpg",
+      "sha256": "060258f5709aa420d2997e52dd74e39d10c0b7e557fec102c265189122cc5470",
+      "width": 683,
+      "height": 1024
+    },
+    {
+      "path": "datasets/original/images/test/image160.jpg",
+      "sha256": "08c5a64df7439897ae585bc16676de65d586143280883c990b19d851bea66bf4",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "path": "datasets/original/images/test/image714.jpeg",
+      "sha256": "0abe1730be3da9a15120631ee41a8c3ed7fe66584af691df4d0c30080cc96932",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "path": "datasets/original/images/test/image934.jpg",
+      "sha256": "0d78ba7db328800407b17690037ab53a1a3b6995a0217c491dba0dcca11d094d",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "path": "datasets/original/images/test/image810.jpg",
+      "sha256": "1112220834864b909cdf4916b51ad54d797869294a41e0cbf48e5d38c46f4977",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "path": "datasets/original/images/test/image1003.jpg",
+      "sha256": "132e642eeaa562bab24041d09be4826644b2a3b3e09d47a72e45596a0bdc6fd1",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "path": "datasets/original/images/test/image502.jpg",
+      "sha256": "13f7505d5e5cdeb66f787ca0147ec77b267a69bdf8113fc441d4dc4e99e902d8",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "path": "datasets/original/images/test/image1088.jpg",
+      "sha256": "14a41d47a6791fc5a39a6c930d64a77609ff539d54c3612f2cb05920ca2b060a",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "path": "datasets/original/images/test/image1332.jpg",
+      "sha256": "14bbccfc5d146b3f6ee06c644852adaa0eae0e354708a97bf775effcaca8843c",
+      "width": 680,
+      "height": 1024
+    },
+    {
+      "path": "datasets/original/images/test/image779.jpg",
+      "sha256": "16354557e49aba8bb870c0ffa9f293ea836f08c2282b30d5444bab32b0e19f61",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "path": "datasets/original/images/test/image708.jpg",
+      "sha256": "169e2eca47acc9fcfa05815d738a1ccd3e0317dd346897c98c933216df68236a",
+      "width": 640,
+      "height": 640
+    }
+  ]
+}

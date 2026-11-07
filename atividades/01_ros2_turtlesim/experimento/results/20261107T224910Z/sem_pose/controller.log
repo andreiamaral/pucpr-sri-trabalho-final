@@ -1,0 +1,3 @@
+[WARN] [1794091782.075726435] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1794091782.076610324] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1794091787.777678129] [aula02_759_sem_pose.controlador_posicao]: Encerramento: pose_unavailable; comandos zero=30

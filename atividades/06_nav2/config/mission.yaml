@@ -1,0 +1,11 @@
+frame: map
+initial_pose: [-1.5, -1.5, 0.0]
+goals:
+  - [1.5, -1.5, 0.0]
+  - [1.5, 1.5, 1.5707963267948966]
+  - [-1.5, 1.5, 3.141592653589793]
+  - [-1.5, -1.5, -1.5707963267948966]
+arrival_tolerance_m: 0.22
+pose_max_age_wall_s: 1.0
+startup_timeout_wall_s: 120.0
+goal_timeout_wall_s: 180.0

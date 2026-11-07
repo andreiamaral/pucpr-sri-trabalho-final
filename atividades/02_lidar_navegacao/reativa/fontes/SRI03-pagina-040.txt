@@ -1,0 +1,10 @@
+Atividade
+
+1 - Colete os dados do sensor LiDAR, converta em 
+cartesiano e apresente o resultado (plot). Deve ser visto 
+algo como um mapa 2D; 
+
+2 - Faça com que o TurtleBot seja capaz de navegar no 
+ambiente, com uma velocidade fixa definida, desviando 
+de obstáculos de acordo com o que é visto pelo sensor 
+LiDAR; 

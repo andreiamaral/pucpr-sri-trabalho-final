@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="tf_demo_world">
+    <physics name="1ms" type="ignored">
+      <max_step_size>.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <model name="tf_demo_robot" canonical_link="base_link">
+      <static>true</static>
+      <pose>0 0 .16 0 0 0</pose>
+      <link name="base_link">
+        <pose>0 0 0 0 0 0</pose>
+        <visual name="base_visual">
+          <geometry>
+            <box>
+              <size>.42 .22 .08</size>
+            </box>
+          </geometry>
+          <material>
+            <diffuse>.2 .4 .8 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="base_footprint">
+        <pose relative_to="base_link">0 0 -0.16 0 0 0</pose>
+      </link>
+      <joint name="base_footprint_fixed" type="fixed">
+        <parent>base_link</parent>
+        <child>base_footprint</child>
+      </joint>
+      <link name="lidar_link">
+        <pose relative_to="base_link">0 0 0.2 0 0 0</pose>
+        <visual name="lidar_link_visual">
+          <geometry>
+            <cylinder>
+              <radius>.04</radius>
+              <length>.04</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>.9 .2 .1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <joint name="lidar_link_fixed" type="fixed">
+        <parent>base_link</parent>
+        <child>lidar_link</child>
+      </joint>
+      <link name="wheel_fl_link">
+        <pose relative_to="base_link">0.18 0.14 -0.03 0 0 0</pose>
+        <visual name="wheel_fl_link_visual">
+          <pose>0 0 0 1.5707963267948966 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>.13</radius>
+              <length>.04</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>.15 .15 .15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <joint name="wheel_fl_link_fixed" type="fixed">
+        <parent>base_link</parent>
+        <child>wheel_fl_link</child>
+      </joint>
+      <link name="wheel_fr_link">
+        <pose relative_to="base_link">0.18 -0.14 -0.03 0 0 0</pose>
+        <visual name="wheel_fr_link_visual">
+          <pose>0 0 0 1.5707963267948966 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>.13</radius>
+              <length>.04</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>.15 .15 .15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <joint name="wheel_fr_link_fixed" type="fixed">
+        <parent>base_link</parent>
+        <child>wheel_fr_link</child>
+      </joint>
+      <link name="wheel_rl_link">
+        <pose relative_to="base_link">-0.18 0.14 -0.03 0 0 0</pose>
+        <visual name="wheel_rl_link_visual">
+          <pose>0 0 0 1.5707963267948966 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>.13</radius>
+              <length>.04</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>.15 .15 .15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <joint name="wheel_rl_link_fixed" type="fixed">
+        <parent>base_link</parent>
+        <child>wheel_rl_link</child>
+      </joint>
+      <link name="wheel_rr_link">
+        <pose relative_to="base_link">-0.18 -0.14 -0.03 0 0 0</pose>
+        <visual name="wheel_rr_link_visual">
+          <pose>0 0 0 1.5707963267948966 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>.13</radius>
+              <length>.04</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>.15 .15 .15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <joint name="wheel_rr_link_fixed" type="fixed">
+        <parent>base_link</parent>
+        <child>wheel_rr_link</child>
+      </joint>
+      <plugin filename="gz-sim-pose-publisher-system" name="gz::sim::systems::PosePublisher">
+        <publish_model_pose>true</publish_model_pose>
+        <publish_link_pose>true</publish_link_pose>
+        <publish_collision_pose>false</publish_collision_pose>
+        <publish_visual_pose>false</publish_visual_pose>
+        <publish_nested_model_pose>false</publish_nested_model_pose>
+        <use_pose_vector_msg>true</use_pose_vector_msg>
+        <static_publisher>false</static_publisher>
+        <update_frequency>20</update_frequency>
+      </plugin>
+    </model>
+  </world>
+</sdf>

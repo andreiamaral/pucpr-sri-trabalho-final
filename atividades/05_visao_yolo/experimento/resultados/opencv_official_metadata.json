@@ -1,0 +1,24 @@
+{
+  "comment_text": "",
+  "core-metadata": {
+    "sha256": "654b82764b82fe35a006ae6b67051be82888ff87d03ca5911776055a8a3d0e4e"
+  },
+  "digests": {
+    "blake2b_256": "2c8b90eb44a40476fa0e71e05a0283947cfd74a5d36121a11d926ad6f3193cc4",
+    "md5": "df39754b3dde0d8f85e31b1ec1b77224",
+    "sha256": "6b02611523803495003bd87362db3e1d2a0454a6a63025dc6658a9830570aa0d"
+  },
+  "downloads": -1,
+  "filename": "opencv_python-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+  "has_sig": false,
+  "md5_digest": "df39754b3dde0d8f85e31b1ec1b77224",
+  "packagetype": "bdist_wheel",
+  "python_version": "cp37",
+  "requires_python": ">=3.6",
+  "size": 62986597,
+  "upload_time": "2025-01-16T13:52:08",
+  "upload_time_iso_8601": "2025-01-16T13:52:08.836695Z",
+  "url": "https://files.pythonhosted.org/packages/2c/8b/90eb44a40476fa0e71e05a0283947cfd74a5d36121a11d926ad6f3193cc4/opencv_python-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+  "yanked": false,
+  "yanked_reason": null
+}

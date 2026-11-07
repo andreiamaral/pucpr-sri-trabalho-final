@@ -1,0 +1,216 @@
+{
+  "source_root": "output/pid_turtlebot3_2026-10-18",
+  "scope": "Read-only exact copies of three arrival runs and archival approved reports. Original Markdown stored as .md.txt to preserve bytes and historical links without claiming a standalone complete PID package.",
+  "files": [
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/scenario.json",
+      "copy_relative": "attempts/20261018T210056Z_straight/scenario.json",
+      "sha256": "2e350e95101291842f03ac6b077e0ee9a314a4bb068d51751acd4d2099c04f64"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/odom_origin.json",
+      "copy_relative": "attempts/20261018T210056Z_straight/odom_origin.json",
+      "sha256": "23f0222d48a4edd36d1e3f574b9d533c76b0751607c72fdc4c888946b022fcc6"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/encoders_native.jsonl",
+      "copy_relative": "attempts/20261018T210056Z_straight/encoders_native.jsonl",
+      "sha256": "9f4ea8d68993f814ad0b853fd079d4563e15c61bf1cf0572bac0253e74e52265"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/truth_native.jsonl",
+      "copy_relative": "attempts/20261018T210056Z_straight/truth_native.jsonl",
+      "sha256": "701185ab5419c82e93b6d5f7ddbd4980e1ecf5f6d8a342e959fbcce91d36b6c5"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/pid_steps.jsonl",
+      "copy_relative": "attempts/20261018T210056Z_straight/pid_steps.jsonl",
+      "sha256": "4d0f822062c30bbf9fdc3085bc91b89b705b009994ab5f12e6119bd5e7259460"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/commands.jsonl",
+      "copy_relative": "attempts/20261018T210056Z_straight/commands.jsonl",
+      "sha256": "1437c21f64feb4b08ffda21980a715a84fa9aebebed4de5f6b67d2591857e7dd"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/events.jsonl",
+      "copy_relative": "attempts/20261018T210056Z_straight/events.jsonl",
+      "sha256": "0b9c3e44d06dcbfecd97b09ce6c8196878eb2f4ebece9bdacfcbdad9030e2aec"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/controller_summary.json",
+      "copy_relative": "attempts/20261018T210056Z_straight/controller_summary.json",
+      "sha256": "3c65c924bb45852f5c13d7ac062520f10ff6f35864ebf2cf2a0cf825762eb106"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/execution.json",
+      "copy_relative": "attempts/20261018T210056Z_straight/execution.json",
+      "sha256": "55f67a59c365120da5b5eba8f6574797997ae0e0b8d81457868506120994449a"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/scenario.json",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/scenario.json",
+      "sha256": "084e114b50e8069f6ea36584577a10bae5af08964b64b63efc3b529fb64df91a"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/odom_origin.json",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/odom_origin.json",
+      "sha256": "501ae134d65eef14fd43db76b45c5060e256cacdafd792b63490878d66cafbd7"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/encoders_native.jsonl",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/encoders_native.jsonl",
+      "sha256": "0511bc2525c617d9a61b9c42610c3a1fea3e5a97a292344c0bda0b71435d1ed3"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/truth_native.jsonl",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/truth_native.jsonl",
+      "sha256": "55c261f7709d3d881aa5c8ae1f6fbacbf51927180025b07a41908c99035ddad7"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/pid_steps.jsonl",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/pid_steps.jsonl",
+      "sha256": "79a54353c440c86b186ee68086211684ee5f43ba09f1084b2b46d3de739b5db5"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/commands.jsonl",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/commands.jsonl",
+      "sha256": "ebb76710579f5b8ce82b25fcac1e9d06d51a298bd4ff5fa0c0b3dc36f6a55ec7"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/events.jsonl",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/events.jsonl",
+      "sha256": "c63e54765bd665d3bfad1aab07c41850c0762b01178d2ae153935bdf1ecfe962"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/controller_summary.json",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/controller_summary.json",
+      "sha256": "82d5fb21c140f0b0ba779d2b48de17daa82a67a14a1b96b2deadfada694b18a6"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/execution.json",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/execution.json",
+      "sha256": "51eb202b421b6395693e8581b62a1f187b388205d5c533d17857de0bbcecdaed"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/scenario.json",
+      "copy_relative": "attempts/20261018T210132Z_behind/scenario.json",
+      "sha256": "ae13de23828dc1c5379b3b864ff8fa9764cc2f9ee38db14725eb877a56faa3ed"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/odom_origin.json",
+      "copy_relative": "attempts/20261018T210132Z_behind/odom_origin.json",
+      "sha256": "501ae134d65eef14fd43db76b45c5060e256cacdafd792b63490878d66cafbd7"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/encoders_native.jsonl",
+      "copy_relative": "attempts/20261018T210132Z_behind/encoders_native.jsonl",
+      "sha256": "5b95f3e4bbef4797c7124e2030b843c6b0a2bef98126f3598146628bd596496c"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/truth_native.jsonl",
+      "copy_relative": "attempts/20261018T210132Z_behind/truth_native.jsonl",
+      "sha256": "4d3fe894a1c4bde71a784cc4a51c99233170f701e16debef8a9b94917e7d1b6e"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/pid_steps.jsonl",
+      "copy_relative": "attempts/20261018T210132Z_behind/pid_steps.jsonl",
+      "sha256": "ee309af076d209d2222e5567f1078a1842fe1152c4badfd694a25795f801c4a3"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/commands.jsonl",
+      "copy_relative": "attempts/20261018T210132Z_behind/commands.jsonl",
+      "sha256": "ffb4ba6dfae6fc4ce5321a459716e8b0986a3a2eee2c8d1ec709bf6f37910b59"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/events.jsonl",
+      "copy_relative": "attempts/20261018T210132Z_behind/events.jsonl",
+      "sha256": "9ab5667c80eb96020f7c0220314fe35e791284659e35441a7af47aff30169df5"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/controller_summary.json",
+      "copy_relative": "attempts/20261018T210132Z_behind/controller_summary.json",
+      "sha256": "d0ebac8a40edcca46d0360a0eadbeb2d625017e9cc6389c687973f96d78b54da"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/execution.json",
+      "copy_relative": "attempts/20261018T210132Z_behind/execution.json",
+      "sha256": "8f539c5e0274f67c4cdbf67ad46629c1d4ff0932c2f3e98859843fd14349765e"
+    },
+    {
+      "source_relative": "resultados/summary.json",
+      "copy_relative": "registro_original/summary.json",
+      "sha256": "69f2afbb66be9bb4f9980fb3e9398407e067bde0cb812e62698951374d90b5b0"
+    },
+    {
+      "source_relative": "resultados/predeclared_protocol.json",
+      "copy_relative": "registro_original/predeclared_protocol.json",
+      "sha256": "0c4e0f4d4a2a48e75ac478afb7a1b2aabb7a8b23e9423d9b86e4d2f4259d309e"
+    },
+    {
+      "source_relative": "AUDITORIA_INDEPENDENTE.json",
+      "copy_relative": "registro_original/AUDITORIA_INDEPENDENTE.json",
+      "sha256": "dedc14e88e6b2f04221f18ca53140e2437f6cc4382275842dd08d2cad0e845fb"
+    },
+    {
+      "source_relative": "AUDITORIA_INDEPENDENTE.md",
+      "copy_relative": "registro_original/AUDITORIA_INDEPENDENTE.md.txt",
+      "sha256": "133be4fda71df69d398bd5548ae30c5abc5f34ff83a1476b3803b498d87b44e9"
+    },
+    {
+      "source_relative": "METODO_E_CRITERIOS.md",
+      "copy_relative": "registro_original/METODO_E_CRITERIOS.md.txt",
+      "sha256": "5f0899e86ed66a6187d868b8acd957820d682e87a8d33a1273b67d433df5e382"
+    },
+    {
+      "source_relative": "README_EXECUCAO.md",
+      "copy_relative": "registro_original/README_EXECUCAO.md.txt",
+      "sha256": "33ef340131ef34ee4b35ae55f425482961ba8fe2831c2d425be0e6c15dc5bb44"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/geometry.json",
+      "copy_relative": "attempts/20261018T210056Z_straight/geometry.json",
+      "sha256": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/odometry_config.json",
+      "copy_relative": "attempts/20261018T210056Z_straight/odometry_config.json",
+      "sha256": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963"
+    },
+    {
+      "source_relative": "attempts/20261018T210056Z_straight/scenario.wbt",
+      "copy_relative": "attempts/20261018T210056Z_straight/scenario.wbt",
+      "sha256": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/geometry.json",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/geometry.json",
+      "sha256": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/odometry_config.json",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/odometry_config.json",
+      "sha256": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963"
+    },
+    {
+      "source_relative": "attempts/20261018T210113Z_diagonal/scenario.wbt",
+      "copy_relative": "attempts/20261018T210113Z_diagonal/scenario.wbt",
+      "sha256": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/geometry.json",
+      "copy_relative": "attempts/20261018T210132Z_behind/geometry.json",
+      "sha256": "e06bb194303e6e71ac8c9582f6d373f60e8d64d25055b2e59b38d8b2d85d98a8"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/odometry_config.json",
+      "copy_relative": "attempts/20261018T210132Z_behind/odometry_config.json",
+      "sha256": "c172505b9d5e42f097e569a14c70cc9896df22ec04d3cf5b4801ea1e8e435963"
+    },
+    {
+      "source_relative": "attempts/20261018T210132Z_behind/scenario.wbt",
+      "copy_relative": "attempts/20261018T210132Z_behind/scenario.wbt",
+      "sha256": "894e96409ffc0f60235117843fef5703bf81e91daf4f5b9c2cd03454056e4477"
+    }
+  ]
+}

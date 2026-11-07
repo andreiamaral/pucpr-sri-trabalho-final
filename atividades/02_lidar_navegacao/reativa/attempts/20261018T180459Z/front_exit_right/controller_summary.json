@@ -1,0 +1,32 @@
+{
+  "scenario": "front_exit_right",
+  "received_scans": 232,
+  "accepted_scans": 232,
+  "scan_loss_injected": false,
+  "last_state": "FINISHED",
+  "last_command": [
+    0.0,
+    0.0
+  ],
+  "duration_wall_s": 29.914347697999993,
+  "parameters": {
+    "v_nominal_m_s": 0.15,
+    "turn_rad_s": 0.65,
+    "enter_m": 0.6,
+    "exit_m": 0.85,
+    "scan_stale_wall_s": 0.5,
+    "control_period_wall_s": 0.05,
+    "front_degrees": [
+      -25,
+      25
+    ],
+    "left_degrees": [
+      30,
+      110
+    ],
+    "right_degrees": [
+      -110,
+      -30
+    ]
+  }
+}

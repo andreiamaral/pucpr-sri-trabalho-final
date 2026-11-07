@@ -1,0 +1,321 @@
+{
+  "wheels": [
+    {
+      "name": "sympy",
+      "requested_version": "1.14.0",
+      "started_utc": "2026-10-19T00:24:29.471403+00:00",
+      "verified": true,
+      "version": "1.14.0",
+      "metadata_url": "https://pypi.org/pypi/sympy/1.14.0/json",
+      "wheel_metadata": {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595"
+        },
+        "digests": {
+          "blake2b_256": "a20977d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191",
+          "md5": "9f9b6994240343ef1f6889d194399de5",
+          "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+        },
+        "downloads": -1,
+        "filename": "sympy-1.14.0-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "9f9b6994240343ef1f6889d194399de5",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.9",
+        "size": 6299353,
+        "upload_time": "2025-04-27T18:04:59",
+        "upload_time_iso_8601": "2025-04-27T18:04:59.103806Z",
+        "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\sympy-1.14.0-py3-none-any.whl",
+      "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\sympy-1.14.0-py3-none-any.whl.20261019T002438648579Z.part",
+      "bytes_received": 6299353,
+      "ranges": [
+        {
+          "start": 0,
+          "end": 1048575,
+          "retry": 0
+        },
+        {
+          "start": 1048576,
+          "end": 2097151,
+          "retry": 0
+        },
+        {
+          "start": 3145728,
+          "end": 4194303,
+          "retry": 1
+        },
+        {
+          "start": 6291456,
+          "end": 6299352,
+          "retry": 0
+        },
+        {
+          "start": 4194304,
+          "end": 5242879,
+          "retry": 0
+        },
+        {
+          "start": 2097152,
+          "end": 3145727,
+          "retry": 0
+        },
+        {
+          "start": 5242880,
+          "end": 6291455,
+          "retry": 1
+        }
+      ],
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "elapsed_s": 94.58256570005324
+    },
+    {
+      "name": "mpmath",
+      "requested_version": "1.3.0",
+      "started_utc": "2026-10-19T00:26:04.057324+00:00",
+      "verified": true,
+      "version": "1.3.0",
+      "metadata_url": "https://pypi.org/pypi/mpmath/1.3.0/json",
+      "wheel_metadata": {
+        "comment_text": "",
+        "core-metadata": {
+          "sha256": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406"
+        },
+        "digests": {
+          "blake2b_256": "43e37d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209",
+          "md5": "b602f86c858661636d89f4a40402360d",
+          "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+        },
+        "downloads": -1,
+        "filename": "mpmath-1.3.0-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "b602f86c858661636d89f4a40402360d",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": null,
+        "size": 536198,
+        "upload_time": "2023-03-07T16:47:09",
+        "upload_time_iso_8601": "2023-03-07T16:47:09.197171Z",
+        "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\mpmath-1.3.0-py3-none-any.whl",
+      "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\mpmath-1.3.0-py3-none-any.whl.20261019T002604637558Z.part",
+      "bytes_received": 536198,
+      "ranges": [
+        {
+          "start": 0,
+          "end": 536197,
+          "retry": 0
+        }
+      ],
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "elapsed_s": 3.0337329000467435
+    },
+    {
+      "name": "networkx",
+      "requested_version": "3.7",
+      "started_utc": "2026-10-19T00:26:07.090912+00:00",
+      "verified": true,
+      "version": "3.7",
+      "metadata_url": "https://pypi.org/pypi/networkx/3.7/json",
+      "wheel_metadata": {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "ffcf42a343af6ffc54ff9cc4c09cf9638cd73b131370f395abd11b630186c90c"
+        },
+        "digests": {
+          "blake2b_256": "7ecdfe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8",
+          "md5": "015cab1aff83d3a253bf2b147da22bbb",
+          "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0"
+        },
+        "downloads": -1,
+        "filename": "networkx-3.7-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "015cab1aff83d3a253bf2b147da22bbb",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": "!=3.14.1,>=3.12",
+        "size": 2142205,
+        "upload_time": "2026-09-21T16:45:14",
+        "upload_time_iso_8601": "2026-09-21T16:45:14.609636Z",
+        "url": "https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\networkx-3.7-py3-none-any.whl",
+      "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\networkx-3.7-py3-none-any.whl.20261019T002635580249Z.part",
+      "bytes_received": 2142205,
+      "ranges": [
+        {
+          "start": 2097152,
+          "end": 2142204,
+          "retry": 0
+        },
+        {
+          "start": 0,
+          "end": 1048575,
+          "retry": 0
+        },
+        {
+          "start": 1048576,
+          "end": 2097151,
+          "retry": 1
+        }
+      ],
+      "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+      "elapsed_s": 121.87141479999991
+    },
+    {
+      "name": "fsspec",
+      "requested_version": "2026.9.0",
+      "started_utc": "2026-10-19T00:28:08.958814+00:00",
+      "verified": true,
+      "version": "2026.9.0",
+      "metadata_url": "https://pypi.org/pypi/fsspec/2026.9.0/json",
+      "wheel_metadata": {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c"
+        },
+        "digests": {
+          "blake2b_256": "6cc0a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e",
+          "md5": "ae7d13b164771efb34b6a5840b09b70c",
+          "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
+        },
+        "downloads": -1,
+        "filename": "fsspec-2026.9.0-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "ae7d13b164771efb34b6a5840b09b70c",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.10",
+        "size": 221738,
+        "upload_time": "2026-09-18T17:50:41",
+        "upload_time_iso_8601": "2026-09-18T17:50:41.341146Z",
+        "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\fsspec-2026.9.0-py3-none-any.whl",
+      "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\fsspec-2026.9.0-py3-none-any.whl.20261019T002809990973Z.part",
+      "bytes_received": 221738,
+      "ranges": [
+        {
+          "start": 0,
+          "end": 221737,
+          "retry": 0
+        }
+      ],
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+      "elapsed_s": 2.055166999984067
+    },
+    {
+      "name": "ultralytics",
+      "requested_version": "8.3.221",
+      "started_utc": "2026-10-19T00:28:11.022635+00:00",
+      "verified": true,
+      "version": "8.3.221",
+      "metadata_url": "https://pypi.org/pypi/ultralytics/8.3.221/json",
+      "wheel_metadata": {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "a9b7eb607efb339bb5ff3960f50b878150178ce0397989c28e3b72c04eac4836"
+        },
+        "digests": {
+          "blake2b_256": "e732f57d9508676578e170dcf559c6fc02b4f716a9968948925a9eb1944e8578",
+          "md5": "8f0a60984b0f1806e6303f6388dca058",
+          "sha256": "ee8d3715b1e14d4ad0305c3b1c085ff79901a8cf1aa011988838bd4c61f18b17"
+        },
+        "downloads": -1,
+        "filename": "ultralytics-8.3.221-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "8f0a60984b0f1806e6303f6388dca058",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 1077916,
+        "upload_time": "2025-10-24T09:36:06",
+        "upload_time_iso_8601": "2025-10-24T09:36:06.499804Z",
+        "url": "https://files.pythonhosted.org/packages/e7/32/f57d9508676578e170dcf559c6fc02b4f716a9968948925a9eb1944e8578/ultralytics-8.3.221-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics-8.3.221-py3-none-any.whl",
+      "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics-8.3.221-py3-none-any.whl.20261019T002811601166Z.part",
+      "bytes_received": 1077916,
+      "ranges": [
+        {
+          "start": 1048576,
+          "end": 1077915,
+          "retry": 0
+        },
+        {
+          "start": 0,
+          "end": 1048575,
+          "retry": 0
+        }
+      ],
+      "sha256": "ee8d3715b1e14d4ad0305c3b1c085ff79901a8cf1aa011988838bd4c61f18b17",
+      "elapsed_s": 74.48067749995971
+    },
+    {
+      "name": "ultralytics-thop",
+      "requested_version": null,
+      "started_utc": "2026-10-19T00:29:25.503689+00:00",
+      "verified": true,
+      "version": "2.2.2",
+      "metadata_url": "https://pypi.org/pypi/ultralytics-thop/json",
+      "wheel_metadata": {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "3ab718bbf2f4dd9ff7ca72f5be1fc521a47559a9cff77b03aeebf36e526feb0b"
+        },
+        "digests": {
+          "blake2b_256": "e7530141f38ee122fc25b234ad1318e0c87050f3dfa84158f8dd46cd0c90da1a",
+          "md5": "90a0023f182e0e7c8c255b604d46dac1",
+          "sha256": "10ef0f4ab45261516008660619fef114cddc2b7c8383d9d3bd76c1e551208ca3"
+        },
+        "downloads": -1,
+        "filename": "ultralytics_thop-2.2.2-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "90a0023f182e0e7c8c255b604d46dac1",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.8",
+        "size": 32582,
+        "upload_time": "2026-10-01T09:34:57",
+        "upload_time_iso_8601": "2026-10-01T09:34:57.074911Z",
+        "url": "https://files.pythonhosted.org/packages/e7/53/0141f38ee122fc25b234ad1318e0c87050f3dfa84158f8dd46cd0c90da1a/ultralytics_thop-2.2.2-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics_thop-2.2.2-py3-none-any.whl",
+      "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\ultralytics_thop-2.2.2-py3-none-any.whl.20261019T002926373134Z.part",
+      "bytes_received": 32582,
+      "ranges": [
+        {
+          "start": 0,
+          "end": 32581,
+          "retry": 0
+        }
+      ],
+      "sha256": "10ef0f4ab45261516008660619fef114cddc2b7c8383d9d3bd76c1e551208ca3",
+      "elapsed_s": 1.207285700016655
+    },
+    {
+      "name": "polars",
+      "requested_version": null,
+      "started_utc": "2026-10-19T00:29:26.712667+00:00",
+      "verified": false,
+      "error": "TimeoutError('The read operation timed out')",
+      "elapsed_s": 49.01515870000003
+    }
+  ]
+}

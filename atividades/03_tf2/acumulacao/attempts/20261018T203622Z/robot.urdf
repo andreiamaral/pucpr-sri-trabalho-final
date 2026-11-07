@@ -1,0 +1,4 @@
+<?xml version="1.0"?><robot name="TurtleBot3 Burger encoder mapping"><webots>
+<device reference="LDS-01" type="Lidar"><ros><enabled>false</enabled></ros></device>
+<plugin type="odom_driver.OdomDriver"/>
+</webots></robot>

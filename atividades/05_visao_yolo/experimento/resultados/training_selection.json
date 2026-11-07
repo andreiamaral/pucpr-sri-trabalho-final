@@ -1,0 +1,7 @@
+{
+  "attempt": "attempts/20261019T004800Z_train",
+  "best_sha256": "68770796523e4048db953e429b666ceada66f6363c4293d56a0f82cf8ca58456",
+  "last_sha256": "56eee9e0c4fbb0a473f35af59062030d17412696d3198ce8c369d1059eca4cd2",
+  "selection": "validation native best checkpoint, before test evaluation",
+  "completed_epochs": 20
+}

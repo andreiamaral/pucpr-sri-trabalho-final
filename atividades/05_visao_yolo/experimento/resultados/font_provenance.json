@@ -1,0 +1,9 @@
+{
+  "utc": "2026-10-19T00:42:07.191225+00:00",
+  "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/Arial.ttf",
+  "target": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/ultralytics_config/Arial.ttf",
+  "reason": "Ultralytics8.3.221 check_font standard asset; no system-font installation",
+  "size_bytes": 773236,
+  "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+  "complete": true
+}

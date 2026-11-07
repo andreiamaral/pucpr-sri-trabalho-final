@@ -1,0 +1,5 @@
+[WARN] [1792354828.455402172] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1792354828.456502776] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1792354828.479120684] [tf_montagem_bridge]: Creating GZ->ROS Bridge: [/model/tf_demo_robot/pose (gz.msgs.Pose_V) -> /model/tf_demo_robot/pose (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[INFO] [1792354828.485773561] [tf_montagem_bridge]: Creating GZ->ROS Bridge: [/world/tf_demo_world/clock (gz.msgs.Clock) -> /world/tf_demo_world/clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [1792354833.280643117] [rclcpp]: signal_handler(SIGINT/SIGTERM)

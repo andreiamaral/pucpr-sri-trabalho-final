@@ -1,0 +1,22 @@
+[
+  {
+    "event": "injected_scan_loss",
+    "t_sim": 0.08,
+    "scan_stamp_ros_s": 1792346860.4954224,
+    "wall_elapsed": 3.209428898999988,
+    "meaning": "LaserScan still logged; controller intentionally stops accepting updates"
+  },
+  {
+    "event": "state_change",
+    "from": "WAIT_SCAN",
+    "to": "FINISHED",
+    "t_sim": 3.12,
+    "wall_elapsed": 6.305930955999997,
+    "sectors": {
+      "front": null,
+      "left": null,
+      "right": null
+    },
+    "scan_age": null
+  }
+]

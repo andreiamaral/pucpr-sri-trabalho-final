@@ -1,0 +1,10 @@
+{
+  "source_zip_sha256": "bef8dcb599aa4e9d9f5e602cb6fa7143d3c84d7f6a0ff40463d7f2a4c2632ccc",
+  "destination": "datasets/original",
+  "members": 2852,
+  "uncompressed_bytes": 179301803,
+  "path_traversal_checked": true,
+  "symlinks_rejected": true,
+  "license_declared_by_primary_source": "AGPL-3.0",
+  "license_source": "https://docs.ultralytics.com/datasets/detect/construction-ppe/"
+}

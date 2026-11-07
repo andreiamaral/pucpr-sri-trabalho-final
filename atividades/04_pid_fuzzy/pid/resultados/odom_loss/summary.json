@@ -1,0 +1,158 @@
+{
+  "name": "odom_loss",
+  "selected_run": "attempts/20261018T210149Z_odom_loss",
+  "target_odom_xy": [
+    1.2,
+    0.0
+  ],
+  "expected_terminal": "ODOM_STALE",
+  "terminal": "ODOM_STALE",
+  "passed": true,
+  "metrics": {
+    "target_error_odom_final_m": 0.7623091199999998,
+    "target_error_truth_final_m": 0.7620639479635354,
+    "position_drift_final_m": 0.0002474021431647836,
+    "truth_path_length_m": 0.4379375400279781,
+    "truth_yaw_travel_rad": 0.00014979980661719442,
+    "terminal_t_sim_s": 3.56,
+    "final_t_sim_s": 5.0,
+    "settle_observed_s": 0,
+    "final_half_second_max_xy_speed_m_s": 3.4938782793684235e-07,
+    "final_half_second_max_yaw_speed_rad_s": 3.6063041431052936e-11,
+    "max_command_v_m_s": 0.15,
+    "max_command_w_rad_s": 0.0,
+    "max_applied_wheel_speed_rad_s": 4.545454545454545,
+    "pid_steps": 118,
+    "native_encoder_steps": 250,
+    "ros_odom_messages": 235,
+    "accepted_odom_messages": 150,
+    "term_abs_max": {
+      "linear": {
+        "p": 0.96,
+        "i": 0.0,
+        "d": 0.012043620866132863
+      },
+      "angular": {
+        "p": 0.0,
+        "i": 0.0,
+        "d": 0.0
+      }
+    },
+    "antiwindup_counts": {
+      "linear": {
+        "integrated": 0,
+        "integral_limit": 0,
+        "saturation_high": 118,
+        "saturation_low": 0,
+        "gate_frozen": 0
+      },
+      "angular": {
+        "integrated": 118,
+        "integral_limit": 0,
+        "saturation_high": 0,
+        "saturation_low": 0,
+        "gate_frozen": 0
+      }
+    },
+    "watchdog_trigger": {
+      "clock": "monotonic_wall",
+      "age_s": 0.5129804470000039
+    },
+    "last_accepted_odom_t_sim_s": 3.06,
+    "first_stop_latency_wall_s": 0.5141293899999937,
+    "injection_t_sim_s": 3.08,
+    "displacement_before_injection_m": 0.3324264708938418
+  },
+  "checks": [
+    {
+      "name": "expected_terminal",
+      "passed": true
+    },
+    {
+      "name": "finite_positive_measured_dt",
+      "passed": true
+    },
+    {
+      "name": "command_limits",
+      "passed": true
+    },
+    {
+      "name": "wheel_commands_below_official_limit",
+      "passed": true
+    },
+    {
+      "name": "zero_linear_during_alignment",
+      "passed": true
+    },
+    {
+      "name": "terminal_commands_are_zero",
+      "passed": true
+    },
+    {
+      "name": "post_terminal_observation_at_least_one_second",
+      "passed": true
+    },
+    {
+      "name": "physical_stop_observed",
+      "passed": true
+    },
+    {
+      "name": "actual_translation_before_terminal",
+      "passed": true
+    },
+    {
+      "name": "loss_injected_after_motion",
+      "passed": true
+    },
+    {
+      "name": "no_post_injection_odom_accepted",
+      "passed": true
+    },
+    {
+      "name": "watchdog_zero_latency_bounded",
+      "passed": true
+    }
+  ],
+  "configuration": {
+    "scenario": "odom_loss",
+    "rho_tolerance_m": 0.035,
+    "truth_diagnostic_tolerance_m": 0.08,
+    "settle_s": 0.5,
+    "terminal_hold_s": 1.2,
+    "warmup_s": 0.6,
+    "odom_stale_wall_s": 0.5,
+    "odom_stale_sim_s": 0.5,
+    "max_control_dt_s": 0.2,
+    "sim_timeout_s": 45.0,
+    "wall_timeout_s": 85.0,
+    "turn_enter_rad": 0.55,
+    "turn_release_rad": 0.2,
+    "pid_linear": {
+      "kp": 0.8,
+      "ki": 0.03,
+      "kd": 0.08,
+      "derivative_tau_s": 0.12,
+      "integral_limit": 1.0,
+      "output_min": 0.0,
+      "output_max": 0.15
+    },
+    "pid_angular": {
+      "kp": 2.2,
+      "ki": 0.05,
+      "kd": 0.15,
+      "derivative_tau_s": 0.12,
+      "integral_limit": 1.0,
+      "output_min": -0.8,
+      "output_max": 0.8
+    },
+    "target_odom_xy": [
+      1.2,
+      0.0
+    ],
+    "expected_terminal": "ODOM_STALE",
+    "drop_odom_after_sim_s": 3.0,
+    "seed": 199,
+    "target_frame": "odom",
+    "sensor_feedback": "wheel encoder odometry only; truth evaluation separate"
+  }
+}

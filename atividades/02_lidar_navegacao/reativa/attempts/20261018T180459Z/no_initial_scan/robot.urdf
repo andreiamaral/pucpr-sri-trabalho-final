@@ -1,0 +1,4 @@
+<?xml version="1.0"?><robot name="TurtleBot3 Burger local practice"><webots>
+<device reference="LDS-01" type="Lidar"><ros><enabled>true</enabled><updateRate>10</updateRate><topicName>/mestrado_desvio/scan</topicName><alwaysOn>true</alwaysOn><frameName>LDS-01</frameName></ros></device>
+<plugin type="wheel_driver.WheelDriver"/>
+</webots></robot>

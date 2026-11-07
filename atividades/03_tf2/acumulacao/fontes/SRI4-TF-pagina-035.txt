@@ -1,0 +1,10 @@
+Vamos praticar
+ Os dados dos sensores podem ser coletados e 
+convertido em qualquer um destes pontos (frames)!  
+ Na aula anterior, foi gerado um mapa local com base nos 
+dados coletados do sensor lidar.  
+ Agora iremos gerar um mapa global! 
+ Ande com o robô pelo ambiente coletando as informações do 
+LiDAR convertidas para a referência Odom.
+ Apresente estes pontos. Se a conversão estiver correta, você verá 
+o mapa por todo local onde o robô navegou.  

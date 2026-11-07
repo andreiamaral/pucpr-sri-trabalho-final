@@ -1,0 +1,47 @@
+[
+  {
+    "event": "state_change",
+    "from": "WAIT_SCAN",
+    "to": "WARMUP",
+    "t_sim": 0.12,
+    "wall_elapsed": 3.2563312780000047,
+    "sectors": {
+      "front": 3.5,
+      "left": 3.5,
+      "right": 3.5
+    },
+    "scan_age": 0.013828463999999485
+  },
+  {
+    "event": "injected_scan_loss",
+    "t_sim": 1792346765.667774,
+    "wall_elapsed": 3.3280178080000127,
+    "meaning": "LaserScan still logged; controller intentionally stops accepting updates"
+  },
+  {
+    "event": "state_change",
+    "from": "WARMUP",
+    "to": "STALE_SCAN_STOP",
+    "t_sim": 0.6,
+    "wall_elapsed": 3.756599011000006,
+    "sectors": {
+      "front": 3.5,
+      "left": 3.5,
+      "right": 3.5
+    },
+    "scan_age": 0.5140961970000006
+  },
+  {
+    "event": "state_change",
+    "from": "STALE_SCAN_STOP",
+    "to": "FINISHED",
+    "t_sim": 8.1,
+    "wall_elapsed": 11.45646484400001,
+    "sectors": {
+      "front": 3.5,
+      "left": 3.5,
+      "right": 3.5
+    },
+    "scan_age": 8.213962030000005
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-19T00:10:35.316735+00:00",
+  "reason": "Redundant slow prefetch replaced by official ranged download; main pip installation remains untouched",
+  "parent_pid": 1257,
+  "signaled_pid": 1266,
+  "verified_command": [
+    "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv/bin/python",
+    "-m",
+    "pip",
+    "download",
+    "--disable-pip-version-check",
+    "--no-deps",
+    "--index-url",
+    "https://download.pytorch.org/whl/cu128",
+    "--dest",
+    "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse",
+    "torch==2.9.1+cu128",
+    "torchvision==0.24.1+cu128"
+  ],
+  "preserved_partials": [
+    {
+      "path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/preserved_partials/prefetch_1266_torch-2.9.1+cu128-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "size_at_signal": 3840000
+    }
+  ],
+  "child_exited": true
+}

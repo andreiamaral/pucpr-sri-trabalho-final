@@ -1,0 +1,8 @@
+Simuladores
+
+Durante a disciplina, utilizaremos o Gazebo, 
+por ser o mais utilizado em projetos com o 
+ROS2; 
+
+Fiquem à vontade para utilizar outros 
+simuladores! 

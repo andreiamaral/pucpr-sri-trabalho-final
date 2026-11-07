@@ -1,0 +1,321 @@
+{
+  "name": "odom_loss",
+  "selected_run": "attempts/20261018T225006Z_odom_loss",
+  "comparison_role": "comparable to PID",
+  "target_odom_xy": [
+    1.2,
+    0.0
+  ],
+  "expected_terminal": "ODOM_STALE",
+  "terminal": "ODOM_STALE",
+  "passed": true,
+  "metrics": {
+    "target_error_odom_final_m": 0.8257245600000002,
+    "target_error_truth_final_m": 0.8256509228203954,
+    "position_drift_final_m": 7.887068716353035e-05,
+    "truth_path_length_m": 0.37435047886299894,
+    "truth_yaw_travel_rad": 0.0001494388100609645,
+    "terminal_t_sim_s": 3.56,
+    "final_t_sim_s": 4.9,
+    "settle_observed_s": 0,
+    "final_half_second_max_xy_speed_m_s": 9.107064448577716e-07,
+    "final_half_second_max_yaw_speed_rad_s": 6.106598705116204e-10,
+    "max_command_v_m_s": 0.13000138888888885,
+    "max_command_w_rad_s": 6.03087458445057e-20,
+    "max_applied_wheel_speed_rad_s": 3.9394360269360256,
+    "fuzzy_steps": 118,
+    "native_encoder_steps": 245,
+    "ros_odom_messages": 235,
+    "accepted_odom_messages": 150,
+    "inference": {
+      "linear": {
+        "min_area": 0.030000000000000002,
+        "defuzzified_min": 0.13000138888888885,
+        "defuzzified_max": 0.13000138888888885,
+        "rule_active_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 118
+        }
+      },
+      "angular": {
+        "min_area": 0.08000000000000002,
+        "defuzzified_min": -6.03087458445057e-20,
+        "defuzzified_max": -6.03087458445057e-20,
+        "rule_active_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 118,
+          "3": 0,
+          "4": 0
+        }
+      }
+    },
+    "watchdog_trigger": {
+      "clock": "monotonic_wall",
+      "age_s": 0.5195646049999993
+    },
+    "last_accepted_odom_t_sim_s": 3.06,
+    "first_stop_latency_wall_s": 0.5204095739999985,
+    "injection_t_sim_s": 3.08,
+    "injection_last_clock_sim_s": 3.06,
+    "displacement_before_injection_m": 0.28323386847238036
+  },
+  "checks": [
+    {
+      "name": "expected_terminal",
+      "passed": true
+    },
+    {
+      "name": "finite_positive_measured_dt",
+      "passed": true
+    },
+    {
+      "name": "command_limits",
+      "passed": true
+    },
+    {
+      "name": "wheel_commands_below_official_limit",
+      "passed": true
+    },
+    {
+      "name": "zero_linear_during_alignment",
+      "passed": true
+    },
+    {
+      "name": "terminal_commands_are_zero",
+      "passed": true
+    },
+    {
+      "name": "post_terminal_observation_at_least_one_second",
+      "passed": true
+    },
+    {
+      "name": "physical_stop_observed",
+      "passed": true
+    },
+    {
+      "name": "actual_translation_before_terminal",
+      "passed": true
+    },
+    {
+      "name": "positive_inference_area",
+      "passed": true
+    },
+    {
+      "name": "loss_injected_after_motion",
+      "passed": true
+    },
+    {
+      "name": "no_post_injection_odom_accepted",
+      "passed": true
+    },
+    {
+      "name": "watchdog_zero_latency_bounded",
+      "passed": true
+    }
+  ],
+  "configuration": {
+    "scenario": "odom_loss",
+    "rho_tolerance_m": 0.035,
+    "truth_diagnostic_tolerance_m": 0.08,
+    "settle_s": 0.5,
+    "terminal_hold_s": 1.2,
+    "warmup_s": 0.6,
+    "odom_stale_wall_s": 0.5,
+    "odom_stale_sim_s": 0.5,
+    "max_control_dt_s": 0.2,
+    "sim_timeout_s": 45.0,
+    "wall_timeout_s": 85.0,
+    "turn_enter_rad": 0.55,
+    "turn_release_rad": 0.2,
+    "fuzzy_linear": {
+      "input_universe": [
+        0.0,
+        4.0
+      ],
+      "output_universe": [
+        0.0,
+        0.15
+      ],
+      "output_grid_points": 301,
+      "input_memberships": {
+        "very_near": [
+          "trap",
+          0.0,
+          0.0,
+          0.03,
+          0.1
+        ],
+        "near": [
+          "tri",
+          0.03,
+          0.15,
+          0.35
+        ],
+        "far": [
+          "trap",
+          0.15,
+          0.5,
+          4.0,
+          4.0
+        ]
+      },
+      "output_memberships": {
+        "slow": [
+          "tri",
+          0.0,
+          0.02,
+          0.04
+        ],
+        "medium": [
+          "tri",
+          0.03,
+          0.065,
+          0.1
+        ],
+        "fast": [
+          "trap",
+          0.09,
+          0.15,
+          0.15,
+          0.15
+        ]
+      },
+      "rules": [
+        [
+          "very_near",
+          "slow"
+        ],
+        [
+          "near",
+          "medium"
+        ],
+        [
+          "far",
+          "fast"
+        ]
+      ],
+      "operators": {
+        "implication": "minimum",
+        "aggregation": "maximum",
+        "defuzzification": "trapezoidal integration of membership and x*membership on a fixed grid; moment/area"
+      }
+    },
+    "fuzzy_angular": {
+      "input_universe": [
+        -3.141592653589793,
+        3.141592653589793
+      ],
+      "output_universe": [
+        -0.8,
+        0.8
+      ],
+      "output_grid_points": 401,
+      "input_memberships": {
+        "negative_big": [
+          "trap",
+          -3.141592653589793,
+          -3.141592653589793,
+          -0.6,
+          -0.15
+        ],
+        "negative": [
+          "tri",
+          -0.6,
+          -0.15,
+          0.0
+        ],
+        "zero": [
+          "tri",
+          -0.15,
+          0.0,
+          0.15
+        ],
+        "positive": [
+          "tri",
+          0.0,
+          0.15,
+          0.6
+        ],
+        "positive_big": [
+          "trap",
+          0.15,
+          0.6,
+          3.141592653589793,
+          3.141592653589793
+        ]
+      },
+      "output_memberships": {
+        "negative_fast": [
+          "trap",
+          -0.8,
+          -0.8,
+          -0.65,
+          -0.4
+        ],
+        "negative_slow": [
+          "tri",
+          -0.5,
+          -0.25,
+          0.0
+        ],
+        "zero": [
+          "tri",
+          -0.08,
+          0.0,
+          0.08
+        ],
+        "positive_slow": [
+          "tri",
+          0.0,
+          0.25,
+          0.5
+        ],
+        "positive_fast": [
+          "trap",
+          0.4,
+          0.65,
+          0.8,
+          0.8
+        ]
+      },
+      "rules": [
+        [
+          "negative_big",
+          "negative_fast"
+        ],
+        [
+          "negative",
+          "negative_slow"
+        ],
+        [
+          "zero",
+          "zero"
+        ],
+        [
+          "positive",
+          "positive_slow"
+        ],
+        [
+          "positive_big",
+          "positive_fast"
+        ]
+      ],
+      "operators": {
+        "implication": "minimum",
+        "aggregation": "maximum",
+        "defuzzification": "trapezoidal integration of membership and x*membership on a fixed grid; moment/area"
+      }
+    },
+    "target_odom_xy": [
+      1.2,
+      0.0
+    ],
+    "expected_terminal": "ODOM_STALE",
+    "drop_odom_after_sim_s": 3.0,
+    "seed": 199,
+    "target_frame": "odom",
+    "sensor_feedback": "wheel encoder odometry only; truth evaluation separate"
+  }
+}

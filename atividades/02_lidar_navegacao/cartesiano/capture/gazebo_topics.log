@@ -1,0 +1,13 @@
+/clock
+/gazebo/resource_paths
+/mestrado_lidar_20261018/scan
+/mestrado_lidar_20261018/scan/points
+/sensors/marker
+/stats
+/world/lidar_cartesiano_20261018/clock
+/world/lidar_cartesiano_20261018/dynamic_pose/info
+/world/lidar_cartesiano_20261018/pose/info
+/world/lidar_cartesiano_20261018/scene/deletion
+/world/lidar_cartesiano_20261018/scene/info
+/world/lidar_cartesiano_20261018/state
+/world/lidar_cartesiano_20261018/stats

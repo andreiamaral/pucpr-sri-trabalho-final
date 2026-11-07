@@ -1,0 +1,13 @@
+{
+  "terminal": "ARRIVED",
+  "terminal_clock": 38.32,
+  "finished_clock": 39.52,
+  "last_accepted_odom": {
+    "stamp_ns": 39520000000,
+    "t_sim": 39.52,
+    "x": 2.370847534894411,
+    "y": -0.01641223512160257,
+    "yaw": 0.5194977517985646
+  },
+  "wall_elapsed_s": 43.03741351400001
+}

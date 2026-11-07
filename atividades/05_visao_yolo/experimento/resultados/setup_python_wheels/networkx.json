@@ -1,0 +1,54 @@
+{
+  "name": "networkx",
+  "requested_version": "3.7",
+  "started_utc": "2026-10-19T00:26:07.090912+00:00",
+  "verified": true,
+  "version": "3.7",
+  "metadata_url": "https://pypi.org/pypi/networkx/3.7/json",
+  "wheel_metadata": {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "ffcf42a343af6ffc54ff9cc4c09cf9638cd73b131370f395abd11b630186c90c"
+    },
+    "digests": {
+      "blake2b_256": "7ecdfe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8",
+      "md5": "015cab1aff83d3a253bf2b147da22bbb",
+      "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0"
+    },
+    "downloads": -1,
+    "filename": "networkx-3.7-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "015cab1aff83d3a253bf2b147da22bbb",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": "!=3.14.1,>=3.12",
+    "size": 2142205,
+    "upload_time": "2026-09-21T16:45:14",
+    "upload_time_iso_8601": "2026-09-21T16:45:14.609636Z",
+    "url": "https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\networkx-3.7-py3-none-any.whl",
+  "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\networkx-3.7-py3-none-any.whl.20261019T002635580249Z.part",
+  "bytes_received": 2142205,
+  "ranges": [
+    {
+      "start": 2097152,
+      "end": 2142204,
+      "retry": 0
+    },
+    {
+      "start": 0,
+      "end": 1048575,
+      "retry": 0
+    },
+    {
+      "start": 1048576,
+      "end": 2097151,
+      "retry": 1
+    }
+  ],
+  "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+  "elapsed_s": 121.87141479999991
+}

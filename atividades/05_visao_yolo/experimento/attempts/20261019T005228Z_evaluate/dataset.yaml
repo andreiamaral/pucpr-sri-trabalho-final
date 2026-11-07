@@ -1,0 +1,19 @@
+{
+  "path": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/datasets",
+  "train": "train.txt",
+  "val": "val.txt",
+  "test": "test.txt",
+  "names": [
+    "helmet",
+    "gloves",
+    "vest",
+    "boots",
+    "goggles",
+    "none",
+    "Person",
+    "no_helmet",
+    "no_goggle",
+    "no_gloves",
+    "no_boots"
+  ]
+}

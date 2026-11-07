@@ -1,0 +1,98 @@
+{
+  "nominal_speed_m_s": 0.15,
+  "source_summary": "resultados/summary.json",
+  "cases": [
+    {
+      "name": "free",
+      "label": "Espaço livre",
+      "telemetry": "attempts/20261018T180323Z/free/telemetry.csv",
+      "navigation": true,
+      "annotation": "1,104 m percorridos",
+      "timeline_annotation": "avanço e parada ao término",
+      "conservative_radius_m": 0.12,
+      "obstacles": []
+    },
+    {
+      "name": "front_exit_left",
+      "label": "Passagem pela esquerda",
+      "telemetry": "attempts/20261018T180459Z/front_exit_left/telemetry.csv",
+      "navigation": true,
+      "annotation": "3,396 m percorridos\nFolga amostrada: 0,185 m",
+      "timeline_annotation": "giro para a esquerda e retomada do avanço",
+      "conservative_radius_m": 0.12,
+      "obstacles": [
+        {
+          "center_xy": [
+            1.3,
+            0
+          ],
+          "size_xy": [
+            0.4,
+            0.6
+          ]
+        },
+        {
+          "center_xy": [
+            0.7,
+            -0.55
+          ],
+          "size_xy": [
+            1.4,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "front_exit_right",
+      "label": "Passagem pela direita",
+      "telemetry": "attempts/20261018T180459Z/front_exit_right/telemetry.csv",
+      "navigation": true,
+      "annotation": "3,399 m percorridos\nFolga amostrada: 0,199 m",
+      "timeline_annotation": "giro para a direita e retomada do avanço",
+      "conservative_radius_m": 0.12,
+      "obstacles": [
+        {
+          "center_xy": [
+            1.3,
+            0
+          ],
+          "size_xy": [
+            0.4,
+            0.6
+          ]
+        },
+        {
+          "center_xy": [
+            0.7,
+            0.55
+          ],
+          "size_xy": [
+            1.4,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "scan_loss",
+      "label": "Perda de LiDAR após movimento",
+      "telemetry": "attempts/20261018T180722Z/scan_loss/telemetry.csv",
+      "navigation": false,
+      "annotation": "0,576 m percorridos",
+      "timeline_annotation": "atualizações recusadas após 4 s; watchdog comandou parada",
+      "conservative_radius_m": 0.12,
+      "obstacles": []
+    },
+    {
+      "name": "no_initial_scan",
+      "label": "Sem LiDAR desde o início",
+      "telemetry": "attempts/20261018T180722Z/no_initial_scan/telemetry.csv",
+      "navigation": false,
+      "annotation": "0,000 m percorridos",
+      "timeline_annotation": "nenhum comando de avanço liberado",
+      "conservative_radius_m": 0.12,
+      "obstacles": []
+    }
+  ]
+}

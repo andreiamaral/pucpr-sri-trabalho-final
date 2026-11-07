@@ -1,0 +1,794 @@
+{
+  "all_passed": true,
+  "check_count": 242,
+  "failed": [],
+  "counts": {
+    "free": {
+      "native_encoders": 969,
+      "native_truth": 969,
+      "odometry_received": 958,
+      "scans_received": 192,
+      "scans_accepted": 192,
+      "native_acquisitions": 193,
+      "hybrid_steps": 837,
+      "PID_steps": 813,
+      "AVOID_steps": 0,
+      "commands": 1166,
+      "raw_contact_points": 4845
+    },
+    "avoid_left": {
+      "native_encoders": 1982,
+      "native_truth": 1982,
+      "odometry_received": 1964,
+      "scans_received": 393,
+      "scans_accepted": 393,
+      "native_acquisitions": 396,
+      "hybrid_steps": 1799,
+      "PID_steps": 838,
+      "AVOID_steps": 938,
+      "commands": 2142,
+      "raw_contact_points": 9910
+    },
+    "avoid_right": {
+      "native_encoders": 1983,
+      "native_truth": 1983,
+      "odometry_received": 1973,
+      "scans_received": 395,
+      "scans_accepted": 395,
+      "native_acquisitions": 396,
+      "hybrid_steps": 1805,
+      "PID_steps": 825,
+      "AVOID_steps": 954,
+      "commands": 2153,
+      "raw_contact_points": 9915
+    },
+    "scan_loss": {
+      "native_encoders": 240,
+      "native_truth": 240,
+      "odometry_received": 225,
+      "scans_received": 45,
+      "scans_accepted": 30,
+      "native_acquisitions": 48,
+      "hybrid_steps": 129,
+      "PID_steps": 129,
+      "AVOID_steps": 0,
+      "commands": 366,
+      "raw_contact_points": 1200
+    },
+    "odom_loss": {
+      "native_encoders": 247,
+      "native_truth": 247,
+      "odometry_received": 235,
+      "scans_received": 47,
+      "scans_accepted": 47,
+      "native_acquisitions": 49,
+      "hybrid_steps": 117,
+      "PID_steps": 117,
+      "AVOID_steps": 0,
+      "commands": 380,
+      "raw_contact_points": 1235
+    },
+    "short_timeout": {
+      "native_encoders": 171,
+      "native_truth": 171,
+      "odometry_received": 161,
+      "scans_received": 32,
+      "scans_accepted": 32,
+      "native_acquisitions": 34,
+      "hybrid_steps": 68,
+      "PID_steps": 68,
+      "AVOID_steps": 0,
+      "commands": 299,
+      "raw_contact_points": 855
+    }
+  },
+  "metrics": {
+    "free": {
+      "terminal": "ARRIVED",
+      "final_odom_error_m": 0.03414816000000753,
+      "final_truth_error_m": 0.03318016316851833,
+      "final_truth_xy_aligned": [
+        2.366820323216432,
+        -0.00017965641503712925
+      ],
+      "truth_path_m": 2.366820962441419,
+      "truth_yaw_travel_rad": 7.832107271577016e-05,
+      "control_to_terminal_s": 17.34,
+      "maximum_physical_step_m": 0.003000117400495811,
+      "max_encoder_recalculation_error": 0.0,
+      "max_PID_recalculation_error": 2.220446049250313e-16,
+      "max_Fuzzy_recalculation_error": 0.0,
+      "encoder_truth_xy_difference_m": {
+        "count": 969,
+        "min": 0.0,
+        "max": 0.0011011922627272186,
+        "mean": 0.0005200772072431489,
+        "median": 0.00047310016504275475,
+        "p95": 0.0010074408632066755
+      },
+      "minimum_body_clearance_m": null,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [],
+      "rule_activation_counts": {
+        "linear": {},
+        "angular": {}
+      },
+      "distinct_fuzzy_activation_vectors": 0,
+      "distinct_fuzzy_commands": 0,
+      "scan_pose_stamp_delta_s": {
+        "count": 837,
+        "min": 0.0,
+        "max": 0.1,
+        "mean": 0.04195937873357228,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 837,
+        "min": 0.0,
+        "max": 0.10000000000000142,
+        "mean": 0.042532855436081235,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000007
+      },
+      "settling_duration_s": 0.5,
+      "max_wheel_rate_rad_s": 4.545454545454545,
+      "terminal_to_zero_command_wall_s": 0.0005467939999981297,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 18.02,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "received_clock_to_stable_half_second_s": 0.0,
+        "physical_path_after_terminal_received_clock_m": 9.350742583861875e-10,
+        "final_half_second_max_xy_speed_m_s": 8.475938033959744e-11,
+        "final_half_second_max_wz_rad_s": 3.50442596147236e-14
+      },
+      "failure": {},
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          19300000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 813,
+        "SETTLING": 24
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": []
+    },
+    "avoid_left": {
+      "terminal": "ARRIVED",
+      "final_odom_error_m": 0.03314362860086833,
+      "final_truth_error_m": 0.03444114929593551,
+      "final_truth_xy_aligned": [
+        2.3666800719205643,
+        0.00871637296162553
+      ],
+      "truth_path_m": 3.4165364426854614,
+      "truth_yaw_travel_rad": 4.457223248034499,
+      "control_to_terminal_s": 37.440000000000005,
+      "maximum_physical_step_m": 0.003000776364841085,
+      "max_encoder_recalculation_error": 4.440892098500626e-16,
+      "max_PID_recalculation_error": 1.1213252548714081e-14,
+      "max_Fuzzy_recalculation_error": 8.326672684688674e-16,
+      "encoder_truth_xy_difference_m": {
+        "count": 1982,
+        "min": 0.0,
+        "max": 0.008552312136422017,
+        "mean": 0.0025324187622433954,
+        "median": 0.0009966634212896868,
+        "p95": 0.008552039944182249
+      },
+      "minimum_body_clearance_m": 0.08391442147686182,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [
+        {
+          "event": "mode_change",
+          "monotonic": 37.422342615,
+          "clock_sim_s": 3.1,
+          "previous": "PID",
+          "mode": "AVOID",
+          "t_sim": 3.1,
+          "reason": "front_and_blocked_corridor",
+          "scan_id": "scan_00030",
+          "scan_stamp_ns": 3100000000,
+          "turn_sign": 1,
+          "metrics": {
+            "front": 0.6461042761802673,
+            "left": 3.5,
+            "right": 0.524995744228363,
+            "corridor": {
+              "clear": false,
+              "range_covers_goal": true,
+              "half_width_m": 0.2,
+              "blocked_indices": [
+                163,
+                164,
+                165,
+                166,
+                167,
+                168,
+                169,
+                170,
+                171,
+                172,
+                173,
+                174,
+                175,
+                176,
+                177,
+                178,
+                179,
+                180,
+                181,
+                182,
+                183,
+                184,
+                185,
+                186,
+                187,
+                188,
+                189,
+                190,
+                191,
+                192,
+                193,
+                194,
+                195,
+                196
+              ],
+              "minimum_lateral_m": 0.0056382307982629325
+            }
+          },
+          "pid_reset": true
+        },
+        {
+          "event": "mode_change",
+          "monotonic": 57.402424711,
+          "clock_sim_s": 22.66,
+          "previous": "AVOID",
+          "mode": "PID",
+          "t_sim": 22.66,
+          "reason": "front_clear_and_goal_corridor_clear",
+          "scan_id": "scan_00225",
+          "scan_stamp_ns": 22600000000,
+          "turn_sign": 1,
+          "metrics": {
+            "front": 3.5,
+            "left": 3.5,
+            "right": 0.6746994256973267,
+            "corridor": {
+              "clear": true,
+              "range_covers_goal": true,
+              "half_width_m": 0.2,
+              "blocked_indices": [],
+              "minimum_lateral_m": 0.21667739334404304
+            },
+            "clear_duration_s": 0.41999999999999815,
+            "avoid_duration_s": 19.56
+          },
+          "pid_reset": true
+        }
+      ],
+      "rule_activation_counts": {
+        "linear": {
+          "0": 208,
+          "2": 938,
+          "3": 633,
+          "1": 234
+        },
+        "angular": {
+          "0": 208,
+          "2": 938,
+          "3": 633,
+          "1": 234
+        }
+      },
+      "distinct_fuzzy_activation_vectors": 196,
+      "distinct_fuzzy_commands": 196,
+      "scan_pose_stamp_delta_s": {
+        "count": 1799,
+        "min": 0.0,
+        "max": 0.1,
+        "mean": 0.04309060589216231,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 1799,
+        "min": 0.0,
+        "max": 0.10000000000000142,
+        "mean": 0.04330183435241799,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000185
+      },
+      "settling_duration_s": 0.5,
+      "max_wheel_rate_rad_s": 5.418281167959131,
+      "terminal_to_zero_command_wall_s": 0.0004474039999990964,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 38.120000000000005,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "received_clock_to_stable_half_second_s": 0.0,
+        "physical_path_after_terminal_received_clock_m": 1.58158625863951e-09,
+        "final_half_second_max_xy_speed_m_s": 1.9662233555867652e-11,
+        "final_half_second_max_wz_rad_s": 6.884013130015841e-12
+      },
+      "failure": {},
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          39400000000,
+          39500000000,
+          39600000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 777,
+        "AVOID_FUZZY": 938,
+        "PID_ALIGN": 61,
+        "SETTLING": 23
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": [
+        {
+          "start_sim_s": 3.1,
+          "end_sim_s": 22.66,
+          "truth_path_m": 1.1654476097752766
+        }
+      ]
+    },
+    "avoid_right": {
+      "terminal": "ARRIVED",
+      "final_odom_error_m": 0.0334548603855905,
+      "final_truth_error_m": 0.034875964487886116,
+      "final_truth_xy_aligned": [
+        2.36642487979525,
+        -0.00943632355299866
+      ],
+      "truth_path_m": 3.426771732943448,
+      "truth_yaw_travel_rad": 4.465261331409247,
+      "control_to_terminal_s": 37.64,
+      "maximum_physical_step_m": 0.0030007844401048625,
+      "max_encoder_recalculation_error": 1.1102230246251565e-16,
+      "max_PID_recalculation_error": 1.1213252548714081e-14,
+      "max_Fuzzy_recalculation_error": 1.1657341758564144e-15,
+      "encoder_truth_xy_difference_m": {
+        "count": 1983,
+        "min": 0.0,
+        "max": 0.00825995688373098,
+        "mean": 0.0024992989290248953,
+        "median": 0.0011802622745072868,
+        "p95": 0.008237172784974203
+      },
+      "minimum_body_clearance_m": 0.09021425202398009,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [
+        {
+          "event": "mode_change",
+          "monotonic": 81.748892328,
+          "clock_sim_s": 3.1,
+          "previous": "PID",
+          "mode": "AVOID",
+          "t_sim": 3.1,
+          "reason": "front_and_blocked_corridor",
+          "scan_id": "scan_00030",
+          "scan_stamp_ns": 3100000000,
+          "turn_sign": -1,
+          "metrics": {
+            "front": 0.6461042761802673,
+            "left": 0.5250427722930908,
+            "right": 3.5,
+            "corridor": {
+              "clear": false,
+              "range_covers_goal": true,
+              "half_width_m": 0.2,
+              "blocked_indices": [
+                163,
+                164,
+                165,
+                166,
+                167,
+                168,
+                169,
+                170,
+                171,
+                172,
+                173,
+                174,
+                175,
+                176,
+                177,
+                178,
+                179,
+                180,
+                181,
+                182,
+                183,
+                184,
+                185,
+                186,
+                187,
+                188,
+                189,
+                190,
+                191,
+                192,
+                193,
+                194,
+                195,
+                196
+              ],
+              "minimum_lateral_m": 0.0056382307982629325
+            }
+          },
+          "pid_reset": true
+        },
+        {
+          "event": "mode_change",
+          "monotonic": 102.109032897,
+          "clock_sim_s": 23.020000000000003,
+          "previous": "AVOID",
+          "mode": "PID",
+          "t_sim": 23.020000000000003,
+          "reason": "front_clear_and_goal_corridor_clear",
+          "scan_id": "scan_00229",
+          "scan_stamp_ns": 23000000000,
+          "turn_sign": -1,
+          "metrics": {
+            "front": 3.5,
+            "left": 0.6810272932052612,
+            "right": 3.5,
+            "corridor": {
+              "clear": true,
+              "range_covers_goal": true,
+              "half_width_m": 0.2,
+              "blocked_indices": [],
+              "minimum_lateral_m": 0.21519188125888983
+            },
+            "clear_duration_s": 0.40000000000000213,
+            "avoid_duration_s": 19.92
+          },
+          "pid_reset": true
+        }
+      ],
+      "rule_activation_counts": {
+        "linear": {
+          "0": 213,
+          "2": 954,
+          "3": 648,
+          "1": 234
+        },
+        "angular": {
+          "0": 213,
+          "2": 954,
+          "3": 648,
+          "1": 234
+        }
+      },
+      "distinct_fuzzy_activation_vectors": 200,
+      "distinct_fuzzy_commands": 200,
+      "scan_pose_stamp_delta_s": {
+        "count": 1805,
+        "min": 0.0,
+        "max": 0.1,
+        "mean": 0.04290304709141274,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 1805,
+        "min": 0.0,
+        "max": 0.10000000000000142,
+        "mean": 0.043401662049861456,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000185
+      },
+      "settling_duration_s": 0.5,
+      "max_wheel_rate_rad_s": 5.443002237398719,
+      "terminal_to_zero_command_wall_s": 0.00022983400000953225,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 38.32,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "received_clock_to_stable_half_second_s": 0.0,
+        "physical_path_after_terminal_received_clock_m": 1.7368635133765286e-09,
+        "final_half_second_max_xy_speed_m_s": 1.2599203275921757e-10,
+        "final_half_second_max_wz_rad_s": 4.857228887188199e-11
+      },
+      "failure": {},
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          39600000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 767,
+        "AVOID_FUZZY": 954,
+        "PID_ALIGN": 58,
+        "SETTLING": 26
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": [
+        {
+          "start_sim_s": 3.1,
+          "end_sim_s": 23.020000000000003,
+          "truth_path_m": 1.180480894653661
+        }
+      ]
+    },
+    "scan_loss": {
+      "terminal": "SCAN_STALE",
+      "final_odom_error_m": 2.0041716,
+      "final_truth_error_m": 2.0040639386839776,
+      "final_truth_xy_aligned": [
+        0.3959360615397912,
+        -2.9948212006406464e-05
+      ],
+      "truth_path_m": 0.3959375486916077,
+      "truth_yaw_travel_rad": 0.0001497690038698707,
+      "control_to_terminal_s": 2.66,
+      "maximum_physical_step_m": 0.003000117339061663,
+      "max_encoder_recalculation_error": 0.0,
+      "max_PID_recalculation_error": 2.220446049250313e-16,
+      "max_Fuzzy_recalculation_error": 0.0,
+      "encoder_truth_xy_difference_m": {
+        "count": 240,
+        "min": 0.0,
+        "max": 0.0006432907481260928,
+        "mean": 0.00027450955544166926,
+        "median": 0.0002984446489906625,
+        "p95": 0.0005759475371232163
+      },
+      "minimum_body_clearance_m": null,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [],
+      "rule_activation_counts": {
+        "linear": {},
+        "angular": {}
+      },
+      "distinct_fuzzy_activation_vectors": 0,
+      "distinct_fuzzy_commands": 0,
+      "scan_pose_stamp_delta_s": {
+        "count": 129,
+        "min": 0.0,
+        "max": 0.32,
+        "mean": 0.059224806201550385,
+        "median": 0.04,
+        "p95": 0.1919999999999999
+      },
+      "scan_clock_age_s": {
+        "count": 129,
+        "min": 0.0,
+        "max": 0.3200000000000003,
+        "mean": 0.06077519379844963,
+        "median": 0.05999999999999961,
+        "p95": 0.19200000000000006
+      },
+      "settling_duration_s": 0.0,
+      "max_wheel_rate_rad_s": 4.545454545454545,
+      "terminal_to_zero_command_wall_s": 0.0005324480000012954,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 3.3400000000000003,
+        "received_clock_to_first_applied_zero_s": 0.02,
+        "received_clock_to_stable_half_second_s": 0.06,
+        "physical_path_after_terminal_received_clock_m": 0.0035107500506968525,
+        "final_half_second_max_xy_speed_m_s": 2.897128567838137e-08,
+        "final_half_second_max_wz_rad_s": 1.556946602176676e-11
+      },
+      "failure": {
+        "injection_last_clock_s": 3.1,
+        "injection_message_stamp_s": 3.1,
+        "last_accepted_stamp_s": 3.0,
+        "wall_age_at_terminal_s": 0.3587646320000033,
+        "sim_age_at_terminal_s": 0.3400000000000003,
+        "last_accepted_to_zero_command_wall_s": 0.3592970800000046,
+        "trigger": {
+          "clock": "monotonic_wall",
+          "age_s": 0.35828089800000384
+        }
+      },
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          4600000000,
+          4700000000,
+          4800000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 129
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": []
+    },
+    "odom_loss": {
+      "terminal": "ODOM_STALE",
+      "final_odom_error_m": 1.9683190799999999,
+      "final_truth_error_m": 1.9680639360679324,
+      "final_truth_xy_aligned": [
+        0.43193606420344,
+        -3.268266125618027e-05
+      ],
+      "truth_path_m": 0.43193755145881996,
+      "truth_yaw_travel_rad": 0.00014979427232297837,
+      "control_to_terminal_s": 2.88,
+      "maximum_physical_step_m": 0.0030001174004958145,
+      "max_encoder_recalculation_error": 0.0,
+      "max_PID_recalculation_error": 2.220446049250313e-16,
+      "max_Fuzzy_recalculation_error": 0.0,
+      "encoder_truth_xy_difference_m": {
+        "count": 247,
+        "min": 0.0,
+        "max": 0.0006432880020942397,
+        "mean": 0.00031859165506465943,
+        "median": 0.0003047769376093312,
+        "p95": 0.0005752126824117573
+      },
+      "minimum_body_clearance_m": null,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [],
+      "rule_activation_counts": {
+        "linear": {},
+        "angular": {}
+      },
+      "distinct_fuzzy_activation_vectors": 0,
+      "distinct_fuzzy_commands": 0,
+      "scan_pose_stamp_delta_s": {
+        "count": 117,
+        "min": 0.0,
+        "max": 0.1,
+        "mean": 0.04290598290598291,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 117,
+        "min": 0.0,
+        "max": 0.10000000000000009,
+        "mean": 0.04358974358974359,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000007
+      },
+      "settling_duration_s": 0.0,
+      "max_wheel_rate_rad_s": 4.545454545454545,
+      "terminal_to_zero_command_wall_s": 0.0005404869999949824,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 3.56,
+        "received_clock_to_first_applied_zero_s": 0.02,
+        "received_clock_to_stable_half_second_s": 0.06,
+        "physical_path_after_terminal_received_clock_m": 0.0035107500506588287,
+        "final_half_second_max_xy_speed_m_s": 7.164428011658593e-08,
+        "final_half_second_max_wz_rad_s": 1.0115164269453761e-11
+      },
+      "failure": {
+        "injection_last_clock_s": 3.06,
+        "injection_message_stamp_s": 3.08,
+        "last_accepted_stamp_s": 3.06,
+        "wall_age_at_terminal_s": 0.5194299480000097,
+        "sim_age_at_terminal_s": 0.5,
+        "last_accepted_to_zero_command_wall_s": 0.5199704350000047,
+        "trigger": {
+          "clock": "monotonic_wall",
+          "age_s": 0.5190481710000086
+        }
+      },
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          4800000000,
+          4900000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 117
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": []
+    },
+    "short_timeout": {
+      "terminal": "TIMEOUT",
+      "final_odom_error_m": 2.7900658799999998,
+      "final_truth_error_m": 2.790063931730326,
+      "final_truth_xy_aligned": [
+        0.20993606831454967,
+        -1.5824431490064344e-05
+      ],
+      "truth_path_m": 0.20993755492953095,
+      "truth_yaw_travel_rad": 0.00014958539936937854,
+      "control_to_terminal_s": 1.4,
+      "maximum_physical_step_m": 0.003000117477372088,
+      "max_encoder_recalculation_error": 0.0,
+      "max_PID_recalculation_error": 4.440892098500626e-16,
+      "max_Fuzzy_recalculation_error": 0.0,
+      "encoder_truth_xy_difference_m": {
+        "count": 171,
+        "min": 0.0,
+        "max": 0.0006432845587727377,
+        "mean": 0.00021165396325198148,
+        "median": 1.5947050591928113e-05,
+        "p95": 0.0005896580981220637
+      },
+      "minimum_body_clearance_m": null,
+      "max_tilt_degrees": 0.8886506826850685,
+      "tilted_conservative_radius_m": 0.11746220703523709,
+      "obstacle_contact_count": 0,
+      "elevated_contact_count": 0,
+      "mode_transitions": [],
+      "rule_activation_counts": {
+        "linear": {},
+        "angular": {}
+      },
+      "distinct_fuzzy_activation_vectors": 0,
+      "distinct_fuzzy_commands": 0,
+      "scan_pose_stamp_delta_s": {
+        "count": 68,
+        "min": 0.0,
+        "max": 0.08,
+        "mean": 0.04058823529411765,
+        "median": 0.04,
+        "p95": 0.08
+      },
+      "scan_clock_age_s": {
+        "count": 68,
+        "min": 0.0,
+        "max": 0.08000000000000007,
+        "mean": 0.04205882352941177,
+        "median": 0.040000000000000036,
+        "p95": 0.08000000000000007
+      },
+      "settling_duration_s": 0.0,
+      "max_wheel_rate_rad_s": 4.545454545454545,
+      "terminal_to_zero_command_wall_s": 0.0006071109999936652,
+      "stop_dynamics": {
+        "reference": "last clock received at terminal; includes callback/transport scheduling",
+        "terminal_clock_s": 2.06,
+        "received_clock_to_first_applied_zero_s": 0.02,
+        "received_clock_to_stable_half_second_s": 0.06,
+        "physical_path_after_terminal_received_clock_m": 0.003510750050931382,
+        "final_half_second_max_xy_speed_m_s": 8.984315280992593e-08,
+        "final_half_second_max_wz_rad_s": 2.5488700770388543e-11
+      },
+      "failure": {
+        "elapsed_sim_s": 2.0
+      },
+      "scan_capture_boundaries_ns": {
+        "before_first_ROS_stamp": [],
+        "within_ROS_span": [],
+        "after_last_ROS_stamp": [
+          3300000000,
+          3400000000
+        ]
+      },
+      "state_counts": {
+        "PID_APPROACH": 68
+      },
+      "emergency_override_steps": 0,
+      "avoidance_intervals": []
+    }
+  }
+}

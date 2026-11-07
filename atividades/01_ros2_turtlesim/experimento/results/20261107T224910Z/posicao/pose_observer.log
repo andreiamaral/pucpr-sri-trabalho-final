@@ -1,0 +1,10 @@
+[WARN] [1794091766.435469486] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1794091766.436450967] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1794091766.621550120] [aula02_759_posicao.observador_pose]: x=5.5444, y=5.5444, theta=0.0000 rad
+[INFO] [1794091767.627232080] [aula02_759_posicao.observador_pose]: x=5.5444, y=5.5444, theta=0.0000 rad
+[INFO] [1794091768.633843179] [aula02_759_posicao.observador_pose]: x=5.5444, y=5.5444, theta=1.5360 rad
+[INFO] [1794091769.645281849] [aula02_759_posicao.observador_pose]: x=4.6038, y=6.2093, theta=2.5384 rad
+[INFO] [1794091770.646886231] [aula02_759_posicao.observador_pose]: x=2.9464, y=7.3492, theta=2.5392 rad
+[INFO] [1794091771.657127168] [aula02_759_posicao.observador_pose]: x=2.1888, y=7.8702, theta=2.5392 rad
+[INFO] [1794091772.663548459] [aula02_759_posicao.observador_pose]: x=2.0387, y=7.9734, theta=2.5392 rad
+[INFO] [1794091773.670563684] [aula02_759_posicao.observador_pose]: x=2.0387, y=7.9734, theta=2.5392 rad

@@ -1,0 +1,601 @@
+{
+  "schema": "mestrado.lidar.cartesian.v1",
+  "created_at_utc": "2026-10-18T17:41:50.790027+00:00",
+  "source_capture": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\lidar_cartesiano_2026-10-18\\dados\\laserscan_gazebo_20scans.json",
+  "source_sha256": "7bff3a5f164ece1a65b71a9cae2f7da4a3b6c4f17cf38984b9a43ea9fcef3de2",
+  "source": {
+    "kind": "gazebo_simulated",
+    "hardware_measurements": false,
+    "world_name": "lidar_cartesiano_20261018",
+    "description": "Static horizontal GPU LiDAR; three walls and two boxes. No sensor noise configured.",
+    "world_sdf": "lidar_pratica.sdf",
+    "world_sdf_sha256": "a0d2e7d2e1139de639749af553cc87633895264a767a33fb96520ae8bb7e9820",
+    "sensor_pose_world_xyz_rpy": [
+      0,
+      0,
+      0.3,
+      0,
+      0,
+      0
+    ],
+    "sensor_type": "gpu_lidar",
+    "configured_update_rate_hz": 10,
+    "configured_beams": 720,
+    "configured_min_range_m": 0.1,
+    "configured_max_range_m": 12.0,
+    "coordinate_axes": {
+      "x": "forward",
+      "y": "left",
+      "z": "up"
+    },
+    "obstacles": [
+      {
+        "name": "parede_esquerda",
+        "center_xyz": [
+          0,
+          3.1,
+          0.5
+        ],
+        "size_xyz": [
+          8.2,
+          0.2,
+          1
+        ]
+      },
+      {
+        "name": "parede_direita",
+        "center_xyz": [
+          0,
+          -3.1,
+          0.5
+        ],
+        "size_xyz": [
+          8.2,
+          0.2,
+          1
+        ]
+      },
+      {
+        "name": "parede_traseira",
+        "center_xyz": [
+          -4.1,
+          0,
+          0.5
+        ],
+        "size_xyz": [
+          0.2,
+          6.4,
+          1
+        ]
+      },
+      {
+        "name": "caixa_frontal",
+        "center_xyz": [
+          3,
+          0,
+          0.5
+        ],
+        "size_xyz": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "caixa_diagonal",
+        "center_xyz": [
+          1.5,
+          1.5,
+          0.5
+        ],
+        "size_xyz": [
+          0.8,
+          0.8,
+          1
+        ]
+      }
+    ],
+    "environment": {
+      "ROS_DOMAIN_ID": "187",
+      "ROS_AUTOMATIC_DISCOVERY_RANGE": "LOCALHOST",
+      "ROS_LOCALHOST_ONLY": "1",
+      "GZ_PARTITION": "mestrado_lidar_20261018_690",
+      "GZ_IP": "127.0.0.1",
+      "LIBGL_ALWAYS_SOFTWARE": "1"
+    },
+    "started_utc": "2026-10-18T17:40:55.441811+00:00",
+    "run_script_sha256": "bc85bbdd31765e214fd4d922553e35d52e9aba2ffcc50599cb288af4efbda79d",
+    "gazebo_sim_version": "8.15.0",
+    "packages": "ros-jazzy-gz-sim-vendor\t0.0.13-1noble.20260905.073557\nros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-ros-gz-bridge\t1.0.24-1noble.20260920.234644\nros-jazzy-sensor-msgs\t5.3.8-1noble.20260911.140426",
+    "capture_started_utc": "2026-10-18T17:40:55.946033+00:00",
+    "collector_sha256": "0e8abf4c2c00235fe7c8c2363d907a4af53f0b9f014ba4308971245889156c96",
+    "topic": "/mestrado_lidar_20261018/scan",
+    "requested_scans": 20,
+    "warmup_seconds_after_first_message": 1.0,
+    "timeout_seconds": 70.0,
+    "qos": {
+      "reliability": "BEST_EFFORT",
+      "durability": "VOLATILE",
+      "history": "KEEP_LAST",
+      "depth": 5
+    },
+    "capture_finished_utc": "2026-10-18T17:41:01.463267+00:00",
+    "received_scans": 20,
+    "warmup_messages_discarded": 10,
+    "complete": true,
+    "wall_elapsed_seconds": 5.4179016430000075,
+    "reception": [
+      {
+        "scan_index": 0,
+        "received_utc": "2026-10-18T17:40:59.563101+00:00",
+        "since_first_message_seconds": 1.010602910000003
+      },
+      {
+        "scan_index": 1,
+        "received_utc": "2026-10-18T17:40:59.656540+00:00",
+        "since_first_message_seconds": 1.1040700949999973
+      },
+      {
+        "scan_index": 2,
+        "received_utc": "2026-10-18T17:40:59.761700+00:00",
+        "since_first_message_seconds": 1.2092715459999965
+      },
+      {
+        "scan_index": 3,
+        "received_utc": "2026-10-18T17:40:59.854330+00:00",
+        "since_first_message_seconds": 1.3019044959999917
+      },
+      {
+        "scan_index": 4,
+        "received_utc": "2026-10-18T17:40:59.954375+00:00",
+        "since_first_message_seconds": 1.4019456089999949
+      },
+      {
+        "scan_index": 5,
+        "received_utc": "2026-10-18T17:41:00.058910+00:00",
+        "since_first_message_seconds": 1.5064664749999963
+      },
+      {
+        "scan_index": 6,
+        "received_utc": "2026-10-18T17:41:00.160436+00:00",
+        "since_first_message_seconds": 1.6079321999999934
+      },
+      {
+        "scan_index": 7,
+        "received_utc": "2026-10-18T17:41:00.259386+00:00",
+        "since_first_message_seconds": 1.7069072350000027
+      },
+      {
+        "scan_index": 8,
+        "received_utc": "2026-10-18T17:41:00.357547+00:00",
+        "since_first_message_seconds": 1.8050592019999954
+      },
+      {
+        "scan_index": 9,
+        "received_utc": "2026-10-18T17:41:00.453629+00:00",
+        "since_first_message_seconds": 1.9011740299999929
+      },
+      {
+        "scan_index": 10,
+        "received_utc": "2026-10-18T17:41:00.557056+00:00",
+        "since_first_message_seconds": 2.004587522999998
+      },
+      {
+        "scan_index": 11,
+        "received_utc": "2026-10-18T17:41:00.657345+00:00",
+        "since_first_message_seconds": 2.104863894999994
+      },
+      {
+        "scan_index": 12,
+        "received_utc": "2026-10-18T17:41:00.757739+00:00",
+        "since_first_message_seconds": 2.205262395999995
+      },
+      {
+        "scan_index": 13,
+        "received_utc": "2026-10-18T17:41:00.857764+00:00",
+        "since_first_message_seconds": 2.305310044999999
+      },
+      {
+        "scan_index": 14,
+        "received_utc": "2026-10-18T17:41:00.953678+00:00",
+        "since_first_message_seconds": 2.401233646999998
+      },
+      {
+        "scan_index": 15,
+        "received_utc": "2026-10-18T17:41:01.059930+00:00",
+        "since_first_message_seconds": 2.507501032999997
+      },
+      {
+        "scan_index": 16,
+        "received_utc": "2026-10-18T17:41:01.156453+00:00",
+        "since_first_message_seconds": 2.6040166789999972
+      },
+      {
+        "scan_index": 17,
+        "received_utc": "2026-10-18T17:41:01.252072+00:00",
+        "since_first_message_seconds": 2.6994018359999927
+      },
+      {
+        "scan_index": 18,
+        "received_utc": "2026-10-18T17:41:01.358203+00:00",
+        "since_first_message_seconds": 2.8056458169999985
+      },
+      {
+        "scan_index": 19,
+        "received_utc": "2026-10-18T17:41:01.462552+00:00",
+        "since_first_message_seconds": 2.910083071999992
+      }
+    ]
+  },
+  "conversion_source_sha256": "091986a52b4312379c9f30d55b887ef695c71312fea3dc10b4c395636fa1d5e1",
+  "formula": "theta_i=angle_min+i*angle_increment; x_i=r_i*cos(theta_i); y_i=r_i*sin(theta_i)",
+  "range_policy": "finite values with range_min <= r <= range_max; original beam indices preserved",
+  "selection_rule": "first received scan containing at least one finite in-range return",
+  "selected_scan_index": 0,
+  "selected_scan": {
+    "scan_index": 0,
+    "stamp": {
+      "sec": 1,
+      "nanosec": 0
+    },
+    "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+    "beams": 720,
+    "counts": {
+      "valid": 634,
+      "positive_infinity": 86
+    },
+    "last_angle_calculated_rad": 3.141592371277511,
+    "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+    "angle_metadata_consistent": true
+  },
+  "selected_scan_metadata": {
+    "angle_min": -3.1415927410125732,
+    "angle_max": 3.1415927410125732,
+    "angle_increment": 0.008738783188164234,
+    "range_min": 0.10000000149011612,
+    "range_max": 12.0,
+    "time_increment": 0.0,
+    "scan_time": 0.0
+  },
+  "scans": [
+    {
+      "scan_index": 0,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 0
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 1,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 100000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 2,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 200000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 3,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 300000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 4,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 400000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 5,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 500000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 6,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 600000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 7,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 700000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 8,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 800000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 9,
+      "stamp": {
+        "sec": 1,
+        "nanosec": 900000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 10,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 0
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 11,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 100000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 12,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 200000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 13,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 300000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 14,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 400000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 15,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 500000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 16,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 600000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 17,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 700000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 18,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 800000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    },
+    {
+      "scan_index": 19,
+      "stamp": {
+        "sec": 2,
+        "nanosec": 900000000
+      },
+      "frame_id": "lidar_estatico/sensor_link/gpu_lidar",
+      "beams": 720,
+      "counts": {
+        "valid": 634,
+        "positive_infinity": 86
+      },
+      "last_angle_calculated_rad": 3.141592371277511,
+      "angle_max_discrepancy_rad": 3.6973506212234497e-07,
+      "angle_metadata_consistent": true
+    }
+  ],
+  "scans_count": 20,
+  "total_beams": 14400,
+  "counts": {
+    "valid": 12680,
+    "positive_infinity": 1720
+  },
+  "selected_bounds_m": {
+    "x_min": -4.006469720664748,
+    "x_max": 4.070690835216615,
+    "y_min": -3.007645798569259,
+    "y_max": 3.0061928775518
+  },
+  "numerical_checks": {
+    "max_inverse_range_error_m": 8.881784197001252e-16,
+    "max_wrapped_inverse_angle_error_rad": 2.4492935982947064e-16,
+    "inverse_consistency_passed": true,
+    "all_angle_metadata_consistent": true
+  },
+  "interpretation": "single-scan endpoint cloud in the reported sensor frame; no world/odom transform, scan fusion, free-space inference, occupancy grid, or SLAM"
+}

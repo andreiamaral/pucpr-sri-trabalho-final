@@ -1,0 +1,2458 @@
+{
+  "exercise": "A05-3 / SRI5 p19",
+  "all_passed": true,
+  "scenarios": [
+    {
+      "name": "free",
+      "selected_run": "attempts/20261018T230750Z_free",
+      "target_odom_xy": [
+        2.4,
+        0.0
+      ],
+      "expected_terminal": "ARRIVED",
+      "terminal": "ARRIVED",
+      "passed": true,
+      "metrics": {
+        "target_error_odom_final_m": 0.03414816000000753,
+        "target_error_truth_final_m": 0.03318016316851833,
+        "position_drift_final_m": 0.0009850056690137385,
+        "truth_path_length_m": 2.366820962441419,
+        "truth_yaw_travel_rad": 7.832107271706249e-05,
+        "terminal_t_sim_s": 18.02,
+        "time_from_first_control_to_terminal_s": 17.34,
+        "final_t_sim_s": 19.38,
+        "settle_observed_s": 0.5,
+        "final_half_second_max_xy_speed_m_s": 8.475938033959744e-11,
+        "final_half_second_max_yaw_speed_rad_s": 3.50442596147236e-14,
+        "min_conservative_clearance_m": null,
+        "obstacle_contact_points": 0,
+        "all_contact_points": 4845,
+        "max_tilt_deg": 0.8886506826850685,
+        "max_command_v_m_s": 0.15,
+        "max_command_w_rad_s": 0.0,
+        "max_applied_wheel_speed_rad_s": 4.545454545454545,
+        "hybrid_steps": 837,
+        "pid_steps": 813,
+        "fuzzy_steps": 0,
+        "emergency_steps": 0,
+        "native_encoder_steps": 969,
+        "ros_odom_messages": 958,
+        "native_scan_acquisitions": 193,
+        "received_scans": 192,
+        "accepted_scans": 192,
+        "max_scan_age_sim_s": 0.10000000000000142,
+        "max_scan_age_wall_s": 0.1058721339999984,
+        "mode_transitions": [],
+        "avoid_path_length_m": 0.0,
+        "first_applied_zero_after_terminal_clock_s": 0.0,
+        "physical_stable_window_start_after_terminal_clock_s": 0.0,
+        "physical_path_after_terminal_clock_m": 9.350742583861875e-10,
+        "stop_latency_reference": "last received simulator /clock recorded at terminal; includes transport/scheduling, not pure mechanical latency"
+      },
+      "checks": [
+        {
+          "name": "expected_terminal",
+          "passed": true
+        },
+        {
+          "name": "positive_measured_dt",
+          "passed": true
+        },
+        {
+          "name": "command_limits",
+          "passed": true
+        },
+        {
+          "name": "wheel_limits",
+          "passed": true
+        },
+        {
+          "name": "all_step_scans_recorded",
+          "passed": true
+        },
+        {
+          "name": "only_fresh_scans_used",
+          "passed": true
+        },
+        {
+          "name": "terminal_commands_zero",
+          "passed": true
+        },
+        {
+          "name": "post_terminal_observation",
+          "passed": true
+        },
+        {
+          "name": "physical_stop_observed",
+          "passed": true
+        },
+        {
+          "name": "no_geometrically_associated_obstacle_contacts",
+          "passed": true
+        },
+        {
+          "name": "odom_tolerance",
+          "passed": true
+        },
+        {
+          "name": "truth_diagnostic_tolerance",
+          "passed": true
+        },
+        {
+          "name": "settled_at_goal",
+          "passed": true
+        },
+        {
+          "name": "free_remained_pid",
+          "passed": true
+        }
+      ],
+      "configuration": {
+        "scenario": "free",
+        "rho_tolerance_m": 0.035,
+        "truth_diagnostic_tolerance_m": 0.08,
+        "settle_s": 0.5,
+        "terminal_hold_s": 1.2,
+        "warmup_s": 0.6,
+        "odom_stale_wall_s": 0.5,
+        "odom_stale_sim_s": 0.5,
+        "scan_stale_wall_s": 0.35,
+        "scan_stale_sim_s": 0.35,
+        "max_control_dt_s": 0.2,
+        "sim_timeout_s": 90.0,
+        "wall_timeout_s": 145.0,
+        "turn_enter_rad": 0.55,
+        "turn_release_rad": 0.2,
+        "obstacles": [],
+        "avoid_enter_front_m": 0.65,
+        "avoid_exit_front_m": 0.85,
+        "emergency_front_m": 0.28,
+        "emergency_w_rad_s": 0.65,
+        "clear_hold_s": 0.4,
+        "avoid_min_s": 0.6,
+        "corridor_half_width_m": 0.2,
+        "conservative_base_radius_m": 0.12,
+        "minimum_diagnostic_clearance_m": 0.03,
+        "fuzzy_avoid": {
+          "input_memberships": {
+            "front": {
+              "blocked": [
+                "trap",
+                0.12,
+                0.12,
+                0.4,
+                0.7
+              ],
+              "clear": [
+                "trap",
+                0.5,
+                0.9,
+                3.5,
+                3.5
+              ]
+            },
+            "side": {
+              "close": [
+                "trap",
+                0.12,
+                0.12,
+                0.3,
+                0.42
+              ],
+              "ideal": [
+                "tri",
+                0.3,
+                0.48,
+                0.7
+              ],
+              "far": [
+                "trap",
+                0.48,
+                0.8,
+                3.5,
+                3.5
+              ]
+            }
+          },
+          "linear": {
+            "universe": [
+              0.0,
+              0.1
+            ],
+            "grid_points": 201,
+            "outputs": {
+              "slow": [
+                "tri",
+                0.0,
+                0.015,
+                0.03
+              ],
+              "medium": [
+                "tri",
+                0.02,
+                0.045,
+                0.07
+              ],
+              "fast": [
+                "trap",
+                0.06,
+                0.09,
+                0.1,
+                0.1
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "medium"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "medium"
+              }
+            ]
+          },
+          "angular": {
+            "universe": [
+              -0.5,
+              0.65
+            ],
+            "grid_points": 461,
+            "outputs": {
+              "toward_slow": [
+                "tri",
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "zero": [
+                "tri",
+                -0.1,
+                0.0,
+                0.1
+              ],
+              "away_slow": [
+                "tri",
+                0.1,
+                0.3,
+                0.5
+              ],
+              "away_fast": [
+                "trap",
+                0.4,
+                0.6,
+                0.65,
+                0.65
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "away_fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "away_slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "zero"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "toward_slow"
+              }
+            ]
+          },
+          "convention": "positive angular output means away from obstacle; multiply by locked turn_sign (+left/-right)"
+        },
+        "pid_linear": {
+          "kp": 0.8,
+          "ki": 0.03,
+          "kd": 0.08,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": 0.0,
+          "output_max": 0.15
+        },
+        "pid_angular": {
+          "kp": 2.2,
+          "ki": 0.05,
+          "kd": 0.15,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": -0.8,
+          "output_max": 0.8
+        },
+        "target_odom_xy": [
+          2.4,
+          0.0
+        ],
+        "expected_terminal": "ARRIVED",
+        "seed": 199,
+        "target_frame": "odom",
+        "sensor_feedback": "wheel encoder odometry and native LiDAR only; truth evaluation separate"
+      }
+    },
+    {
+      "name": "avoid_left",
+      "selected_run": "attempts/20261018T230815Z_avoid_left",
+      "target_odom_xy": [
+        2.4,
+        0.0
+      ],
+      "expected_terminal": "ARRIVED",
+      "terminal": "ARRIVED",
+      "passed": true,
+      "metrics": {
+        "target_error_odom_final_m": 0.03314362860086798,
+        "target_error_truth_final_m": 0.03444114929593551,
+        "position_drift_final_m": 0.008552126566179083,
+        "truth_path_length_m": 3.4165364426854614,
+        "truth_yaw_travel_rad": 4.457223248034485,
+        "terminal_t_sim_s": 38.120000000000005,
+        "time_from_first_control_to_terminal_s": 37.440000000000005,
+        "final_t_sim_s": 39.64,
+        "settle_observed_s": 0.5,
+        "final_half_second_max_xy_speed_m_s": 1.9662233555867652e-11,
+        "final_half_second_max_yaw_speed_rad_s": 6.884013130015841e-12,
+        "min_conservative_clearance_m": 0.08391442147686182,
+        "obstacle_contact_points": 0,
+        "all_contact_points": 9910,
+        "max_tilt_deg": 0.8886506826850685,
+        "max_command_v_m_s": 0.15,
+        "max_command_w_rad_s": 0.8,
+        "max_applied_wheel_speed_rad_s": 5.418281167959131,
+        "hybrid_steps": 1799,
+        "pid_steps": 838,
+        "fuzzy_steps": 938,
+        "emergency_steps": 0,
+        "native_encoder_steps": 1982,
+        "ros_odom_messages": 1964,
+        "native_scan_acquisitions": 396,
+        "received_scans": 393,
+        "accepted_scans": 393,
+        "max_scan_age_sim_s": 0.10000000000000142,
+        "max_scan_age_wall_s": 0.11086820300000255,
+        "mode_transitions": [
+          {
+            "event": "mode_change",
+            "monotonic": 37.422342615,
+            "clock_sim_s": 3.1,
+            "previous": "PID",
+            "mode": "AVOID",
+            "t_sim": 3.1,
+            "reason": "front_and_blocked_corridor",
+            "scan_id": "scan_00030",
+            "scan_stamp_ns": 3100000000,
+            "turn_sign": 1,
+            "metrics": {
+              "front": 0.6461042761802673,
+              "left": 3.5,
+              "right": 0.524995744228363,
+              "corridor": {
+                "clear": false,
+                "range_covers_goal": true,
+                "half_width_m": 0.2,
+                "blocked_indices": [
+                  163,
+                  164,
+                  165,
+                  166,
+                  167,
+                  168,
+                  169,
+                  170,
+                  171,
+                  172,
+                  173,
+                  174,
+                  175,
+                  176,
+                  177,
+                  178,
+                  179,
+                  180,
+                  181,
+                  182,
+                  183,
+                  184,
+                  185,
+                  186,
+                  187,
+                  188,
+                  189,
+                  190,
+                  191,
+                  192,
+                  193,
+                  194,
+                  195,
+                  196
+                ],
+                "minimum_lateral_m": 0.0056382307982629325
+              }
+            },
+            "pid_reset": true
+          },
+          {
+            "event": "mode_change",
+            "monotonic": 57.402424711,
+            "clock_sim_s": 22.66,
+            "previous": "AVOID",
+            "mode": "PID",
+            "t_sim": 22.66,
+            "reason": "front_clear_and_goal_corridor_clear",
+            "scan_id": "scan_00225",
+            "scan_stamp_ns": 22600000000,
+            "turn_sign": 1,
+            "metrics": {
+              "front": 3.5,
+              "left": 3.5,
+              "right": 0.6746994256973267,
+              "corridor": {
+                "clear": true,
+                "range_covers_goal": true,
+                "half_width_m": 0.2,
+                "blocked_indices": [],
+                "minimum_lateral_m": 0.21667739334404304
+              },
+              "clear_duration_s": 0.41999999999999815,
+              "avoid_duration_s": 19.56
+            },
+            "pid_reset": true
+          }
+        ],
+        "avoid_path_length_m": 1.1654474606763852,
+        "first_applied_zero_after_terminal_clock_s": 0.0,
+        "physical_stable_window_start_after_terminal_clock_s": 0.0,
+        "physical_path_after_terminal_clock_m": 1.58158625863951e-09,
+        "stop_latency_reference": "last received simulator /clock recorded at terminal; includes transport/scheduling, not pure mechanical latency"
+      },
+      "checks": [
+        {
+          "name": "expected_terminal",
+          "passed": true
+        },
+        {
+          "name": "positive_measured_dt",
+          "passed": true
+        },
+        {
+          "name": "command_limits",
+          "passed": true
+        },
+        {
+          "name": "wheel_limits",
+          "passed": true
+        },
+        {
+          "name": "all_step_scans_recorded",
+          "passed": true
+        },
+        {
+          "name": "only_fresh_scans_used",
+          "passed": true
+        },
+        {
+          "name": "terminal_commands_zero",
+          "passed": true
+        },
+        {
+          "name": "post_terminal_observation",
+          "passed": true
+        },
+        {
+          "name": "physical_stop_observed",
+          "passed": true
+        },
+        {
+          "name": "no_geometrically_associated_obstacle_contacts",
+          "passed": true
+        },
+        {
+          "name": "minimum_body_clearance",
+          "passed": true
+        },
+        {
+          "name": "odom_tolerance",
+          "passed": true
+        },
+        {
+          "name": "truth_diagnostic_tolerance",
+          "passed": true
+        },
+        {
+          "name": "settled_at_goal",
+          "passed": true
+        },
+        {
+          "name": "entered_and_returned_from_avoid",
+          "passed": true
+        },
+        {
+          "name": "expected_side_observed",
+          "passed": true
+        },
+        {
+          "name": "actual_motion_during_avoid",
+          "passed": true
+        },
+        {
+          "name": "fuzzy_inference_used",
+          "passed": true
+        },
+        {
+          "name": "pid_returned_after_avoid",
+          "passed": true
+        }
+      ],
+      "configuration": {
+        "scenario": "avoid_left",
+        "rho_tolerance_m": 0.035,
+        "truth_diagnostic_tolerance_m": 0.08,
+        "settle_s": 0.5,
+        "terminal_hold_s": 1.2,
+        "warmup_s": 0.6,
+        "odom_stale_wall_s": 0.5,
+        "odom_stale_sim_s": 0.5,
+        "scan_stale_wall_s": 0.35,
+        "scan_stale_sim_s": 0.35,
+        "max_control_dt_s": 0.2,
+        "sim_timeout_s": 90.0,
+        "wall_timeout_s": 145.0,
+        "turn_enter_rad": 0.55,
+        "turn_release_rad": 0.2,
+        "obstacles": [
+          {
+            "name": "front_box",
+            "center": [
+              1.2,
+              0.0,
+              0.3
+            ],
+            "size": [
+              0.45,
+              0.65,
+              0.6
+            ]
+          },
+          {
+            "name": "right_barrier",
+            "center": [
+              0.6,
+              -0.65,
+              0.3
+            ],
+            "size": [
+              1.2,
+              0.25,
+              0.6
+            ]
+          }
+        ],
+        "avoid_enter_front_m": 0.65,
+        "avoid_exit_front_m": 0.85,
+        "emergency_front_m": 0.28,
+        "emergency_w_rad_s": 0.65,
+        "clear_hold_s": 0.4,
+        "avoid_min_s": 0.6,
+        "corridor_half_width_m": 0.2,
+        "conservative_base_radius_m": 0.12,
+        "minimum_diagnostic_clearance_m": 0.03,
+        "fuzzy_avoid": {
+          "input_memberships": {
+            "front": {
+              "blocked": [
+                "trap",
+                0.12,
+                0.12,
+                0.4,
+                0.7
+              ],
+              "clear": [
+                "trap",
+                0.5,
+                0.9,
+                3.5,
+                3.5
+              ]
+            },
+            "side": {
+              "close": [
+                "trap",
+                0.12,
+                0.12,
+                0.3,
+                0.42
+              ],
+              "ideal": [
+                "tri",
+                0.3,
+                0.48,
+                0.7
+              ],
+              "far": [
+                "trap",
+                0.48,
+                0.8,
+                3.5,
+                3.5
+              ]
+            }
+          },
+          "linear": {
+            "universe": [
+              0.0,
+              0.1
+            ],
+            "grid_points": 201,
+            "outputs": {
+              "slow": [
+                "tri",
+                0.0,
+                0.015,
+                0.03
+              ],
+              "medium": [
+                "tri",
+                0.02,
+                0.045,
+                0.07
+              ],
+              "fast": [
+                "trap",
+                0.06,
+                0.09,
+                0.1,
+                0.1
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "medium"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "medium"
+              }
+            ]
+          },
+          "angular": {
+            "universe": [
+              -0.5,
+              0.65
+            ],
+            "grid_points": 461,
+            "outputs": {
+              "toward_slow": [
+                "tri",
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "zero": [
+                "tri",
+                -0.1,
+                0.0,
+                0.1
+              ],
+              "away_slow": [
+                "tri",
+                0.1,
+                0.3,
+                0.5
+              ],
+              "away_fast": [
+                "trap",
+                0.4,
+                0.6,
+                0.65,
+                0.65
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "away_fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "away_slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "zero"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "toward_slow"
+              }
+            ]
+          },
+          "convention": "positive angular output means away from obstacle; multiply by locked turn_sign (+left/-right)"
+        },
+        "pid_linear": {
+          "kp": 0.8,
+          "ki": 0.03,
+          "kd": 0.08,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": 0.0,
+          "output_max": 0.15
+        },
+        "pid_angular": {
+          "kp": 2.2,
+          "ki": 0.05,
+          "kd": 0.15,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": -0.8,
+          "output_max": 0.8
+        },
+        "target_odom_xy": [
+          2.4,
+          0.0
+        ],
+        "expected_terminal": "ARRIVED",
+        "expected_turn_sign": 1,
+        "seed": 199,
+        "target_frame": "odom",
+        "sensor_feedback": "wheel encoder odometry and native LiDAR only; truth evaluation separate"
+      }
+    },
+    {
+      "name": "avoid_right",
+      "selected_run": "attempts/20261018T230859Z_avoid_right",
+      "target_odom_xy": [
+        2.4,
+        0.0
+      ],
+      "expected_terminal": "ARRIVED",
+      "terminal": "ARRIVED",
+      "passed": true,
+      "metrics": {
+        "target_error_odom_final_m": 0.03345486038559045,
+        "target_error_truth_final_m": 0.034875964487886116,
+        "position_drift_final_m": 0.008259734883101104,
+        "truth_path_length_m": 3.426771732943448,
+        "truth_yaw_travel_rad": 4.465261331409244,
+        "terminal_t_sim_s": 38.32,
+        "time_from_first_control_to_terminal_s": 37.64,
+        "final_t_sim_s": 39.660000000000004,
+        "settle_observed_s": 0.5,
+        "final_half_second_max_xy_speed_m_s": 1.2599203275921757e-10,
+        "final_half_second_max_yaw_speed_rad_s": 4.857228887188199e-11,
+        "min_conservative_clearance_m": 0.09021425202398009,
+        "obstacle_contact_points": 0,
+        "all_contact_points": 9915,
+        "max_tilt_deg": 0.8886506826850685,
+        "max_command_v_m_s": 0.15,
+        "max_command_w_rad_s": 0.8,
+        "max_applied_wheel_speed_rad_s": 5.443002237398719,
+        "hybrid_steps": 1805,
+        "pid_steps": 825,
+        "fuzzy_steps": 954,
+        "emergency_steps": 0,
+        "native_encoder_steps": 1983,
+        "ros_odom_messages": 1973,
+        "native_scan_acquisitions": 396,
+        "received_scans": 395,
+        "accepted_scans": 395,
+        "max_scan_age_sim_s": 0.10000000000000142,
+        "max_scan_age_wall_s": 0.11059946999999681,
+        "mode_transitions": [
+          {
+            "event": "mode_change",
+            "monotonic": 81.748892328,
+            "clock_sim_s": 3.1,
+            "previous": "PID",
+            "mode": "AVOID",
+            "t_sim": 3.1,
+            "reason": "front_and_blocked_corridor",
+            "scan_id": "scan_00030",
+            "scan_stamp_ns": 3100000000,
+            "turn_sign": -1,
+            "metrics": {
+              "front": 0.6461042761802673,
+              "left": 0.5250427722930908,
+              "right": 3.5,
+              "corridor": {
+                "clear": false,
+                "range_covers_goal": true,
+                "half_width_m": 0.2,
+                "blocked_indices": [
+                  163,
+                  164,
+                  165,
+                  166,
+                  167,
+                  168,
+                  169,
+                  170,
+                  171,
+                  172,
+                  173,
+                  174,
+                  175,
+                  176,
+                  177,
+                  178,
+                  179,
+                  180,
+                  181,
+                  182,
+                  183,
+                  184,
+                  185,
+                  186,
+                  187,
+                  188,
+                  189,
+                  190,
+                  191,
+                  192,
+                  193,
+                  194,
+                  195,
+                  196
+                ],
+                "minimum_lateral_m": 0.0056382307982629325
+              }
+            },
+            "pid_reset": true
+          },
+          {
+            "event": "mode_change",
+            "monotonic": 102.109032897,
+            "clock_sim_s": 23.020000000000003,
+            "previous": "AVOID",
+            "mode": "PID",
+            "t_sim": 23.020000000000003,
+            "reason": "front_clear_and_goal_corridor_clear",
+            "scan_id": "scan_00229",
+            "scan_stamp_ns": 23000000000,
+            "turn_sign": -1,
+            "metrics": {
+              "front": 3.5,
+              "left": 0.6810272932052612,
+              "right": 3.5,
+              "corridor": {
+                "clear": true,
+                "range_covers_goal": true,
+                "half_width_m": 0.2,
+                "blocked_indices": [],
+                "minimum_lateral_m": 0.21519188125888983
+              },
+              "clear_duration_s": 0.40000000000000213,
+              "avoid_duration_s": 19.92
+            },
+            "pid_reset": true
+          }
+        ],
+        "avoid_path_length_m": 1.1804807358195948,
+        "first_applied_zero_after_terminal_clock_s": 0.0,
+        "physical_stable_window_start_after_terminal_clock_s": 0.0,
+        "physical_path_after_terminal_clock_m": 1.7368635133765286e-09,
+        "stop_latency_reference": "last received simulator /clock recorded at terminal; includes transport/scheduling, not pure mechanical latency"
+      },
+      "checks": [
+        {
+          "name": "expected_terminal",
+          "passed": true
+        },
+        {
+          "name": "positive_measured_dt",
+          "passed": true
+        },
+        {
+          "name": "command_limits",
+          "passed": true
+        },
+        {
+          "name": "wheel_limits",
+          "passed": true
+        },
+        {
+          "name": "all_step_scans_recorded",
+          "passed": true
+        },
+        {
+          "name": "only_fresh_scans_used",
+          "passed": true
+        },
+        {
+          "name": "terminal_commands_zero",
+          "passed": true
+        },
+        {
+          "name": "post_terminal_observation",
+          "passed": true
+        },
+        {
+          "name": "physical_stop_observed",
+          "passed": true
+        },
+        {
+          "name": "no_geometrically_associated_obstacle_contacts",
+          "passed": true
+        },
+        {
+          "name": "minimum_body_clearance",
+          "passed": true
+        },
+        {
+          "name": "odom_tolerance",
+          "passed": true
+        },
+        {
+          "name": "truth_diagnostic_tolerance",
+          "passed": true
+        },
+        {
+          "name": "settled_at_goal",
+          "passed": true
+        },
+        {
+          "name": "entered_and_returned_from_avoid",
+          "passed": true
+        },
+        {
+          "name": "expected_side_observed",
+          "passed": true
+        },
+        {
+          "name": "actual_motion_during_avoid",
+          "passed": true
+        },
+        {
+          "name": "fuzzy_inference_used",
+          "passed": true
+        },
+        {
+          "name": "pid_returned_after_avoid",
+          "passed": true
+        }
+      ],
+      "configuration": {
+        "scenario": "avoid_right",
+        "rho_tolerance_m": 0.035,
+        "truth_diagnostic_tolerance_m": 0.08,
+        "settle_s": 0.5,
+        "terminal_hold_s": 1.2,
+        "warmup_s": 0.6,
+        "odom_stale_wall_s": 0.5,
+        "odom_stale_sim_s": 0.5,
+        "scan_stale_wall_s": 0.35,
+        "scan_stale_sim_s": 0.35,
+        "max_control_dt_s": 0.2,
+        "sim_timeout_s": 90.0,
+        "wall_timeout_s": 145.0,
+        "turn_enter_rad": 0.55,
+        "turn_release_rad": 0.2,
+        "obstacles": [
+          {
+            "name": "front_box",
+            "center": [
+              1.2,
+              0.0,
+              0.3
+            ],
+            "size": [
+              0.45,
+              0.65,
+              0.6
+            ]
+          },
+          {
+            "name": "left_barrier",
+            "center": [
+              0.6,
+              0.65,
+              0.3
+            ],
+            "size": [
+              1.2,
+              0.25,
+              0.6
+            ]
+          }
+        ],
+        "avoid_enter_front_m": 0.65,
+        "avoid_exit_front_m": 0.85,
+        "emergency_front_m": 0.28,
+        "emergency_w_rad_s": 0.65,
+        "clear_hold_s": 0.4,
+        "avoid_min_s": 0.6,
+        "corridor_half_width_m": 0.2,
+        "conservative_base_radius_m": 0.12,
+        "minimum_diagnostic_clearance_m": 0.03,
+        "fuzzy_avoid": {
+          "input_memberships": {
+            "front": {
+              "blocked": [
+                "trap",
+                0.12,
+                0.12,
+                0.4,
+                0.7
+              ],
+              "clear": [
+                "trap",
+                0.5,
+                0.9,
+                3.5,
+                3.5
+              ]
+            },
+            "side": {
+              "close": [
+                "trap",
+                0.12,
+                0.12,
+                0.3,
+                0.42
+              ],
+              "ideal": [
+                "tri",
+                0.3,
+                0.48,
+                0.7
+              ],
+              "far": [
+                "trap",
+                0.48,
+                0.8,
+                3.5,
+                3.5
+              ]
+            }
+          },
+          "linear": {
+            "universe": [
+              0.0,
+              0.1
+            ],
+            "grid_points": 201,
+            "outputs": {
+              "slow": [
+                "tri",
+                0.0,
+                0.015,
+                0.03
+              ],
+              "medium": [
+                "tri",
+                0.02,
+                0.045,
+                0.07
+              ],
+              "fast": [
+                "trap",
+                0.06,
+                0.09,
+                0.1,
+                0.1
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "medium"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "medium"
+              }
+            ]
+          },
+          "angular": {
+            "universe": [
+              -0.5,
+              0.65
+            ],
+            "grid_points": 461,
+            "outputs": {
+              "toward_slow": [
+                "tri",
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "zero": [
+                "tri",
+                -0.1,
+                0.0,
+                0.1
+              ],
+              "away_slow": [
+                "tri",
+                0.1,
+                0.3,
+                0.5
+              ],
+              "away_fast": [
+                "trap",
+                0.4,
+                0.6,
+                0.65,
+                0.65
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "away_fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "away_slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "zero"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "toward_slow"
+              }
+            ]
+          },
+          "convention": "positive angular output means away from obstacle; multiply by locked turn_sign (+left/-right)"
+        },
+        "pid_linear": {
+          "kp": 0.8,
+          "ki": 0.03,
+          "kd": 0.08,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": 0.0,
+          "output_max": 0.15
+        },
+        "pid_angular": {
+          "kp": 2.2,
+          "ki": 0.05,
+          "kd": 0.15,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": -0.8,
+          "output_max": 0.8
+        },
+        "target_odom_xy": [
+          2.4,
+          0.0
+        ],
+        "expected_terminal": "ARRIVED",
+        "expected_turn_sign": -1,
+        "seed": 199,
+        "target_frame": "odom",
+        "sensor_feedback": "wheel encoder odometry and native LiDAR only; truth evaluation separate"
+      }
+    },
+    {
+      "name": "scan_loss",
+      "selected_run": "attempts/20261018T230944Z_scan_loss",
+      "target_odom_xy": [
+        2.4,
+        0.0
+      ],
+      "expected_terminal": "SCAN_STALE",
+      "terminal": "SCAN_STALE",
+      "passed": true,
+      "metrics": {
+        "target_error_odom_final_m": 2.0041716,
+        "target_error_truth_final_m": 2.0040639386839776,
+        "position_drift_final_m": 0.00011174928434934728,
+        "truth_path_length_m": 0.3959375486916077,
+        "truth_yaw_travel_rad": 0.00014976900387120314,
+        "terminal_t_sim_s": 3.3400000000000003,
+        "time_from_first_control_to_terminal_s": 2.66,
+        "final_t_sim_s": 4.8,
+        "settle_observed_s": 0,
+        "final_half_second_max_xy_speed_m_s": 2.897128567838137e-08,
+        "final_half_second_max_yaw_speed_rad_s": 1.556946602176676e-11,
+        "min_conservative_clearance_m": null,
+        "obstacle_contact_points": 0,
+        "all_contact_points": 1200,
+        "max_tilt_deg": 0.8886506826850685,
+        "max_command_v_m_s": 0.15,
+        "max_command_w_rad_s": 0.0,
+        "max_applied_wheel_speed_rad_s": 4.545454545454545,
+        "hybrid_steps": 129,
+        "pid_steps": 129,
+        "fuzzy_steps": 0,
+        "emergency_steps": 0,
+        "native_encoder_steps": 240,
+        "ros_odom_messages": 225,
+        "native_scan_acquisitions": 48,
+        "received_scans": 45,
+        "accepted_scans": 30,
+        "max_scan_age_sim_s": 0.3200000000000003,
+        "max_scan_age_wall_s": 0.33832129399999644,
+        "mode_transitions": [],
+        "avoid_path_length_m": 0.0,
+        "first_applied_zero_after_terminal_clock_s": 0.02,
+        "physical_stable_window_start_after_terminal_clock_s": 0.060000000000000005,
+        "physical_path_after_terminal_clock_m": 0.0035107500506968525,
+        "stop_latency_reference": "last received simulator /clock recorded at terminal; includes transport/scheduling, not pure mechanical latency",
+        "watchdog_trigger": {
+          "clock": "monotonic_wall",
+          "age_s": 0.35828089800000384
+        },
+        "first_stop_latency_wall_s": 0.3592970800000046,
+        "injection_header_t_sim_s": 3.1,
+        "injection_last_clock_sim_s": 3.1,
+        "displacement_before_injection_m": 0.35642647955635404
+      },
+      "checks": [
+        {
+          "name": "expected_terminal",
+          "passed": true
+        },
+        {
+          "name": "positive_measured_dt",
+          "passed": true
+        },
+        {
+          "name": "command_limits",
+          "passed": true
+        },
+        {
+          "name": "wheel_limits",
+          "passed": true
+        },
+        {
+          "name": "all_step_scans_recorded",
+          "passed": true
+        },
+        {
+          "name": "only_fresh_scans_used",
+          "passed": true
+        },
+        {
+          "name": "terminal_commands_zero",
+          "passed": true
+        },
+        {
+          "name": "post_terminal_observation",
+          "passed": true
+        },
+        {
+          "name": "physical_stop_observed",
+          "passed": true
+        },
+        {
+          "name": "no_geometrically_associated_obstacle_contacts",
+          "passed": true
+        },
+        {
+          "name": "fault_after_motion",
+          "passed": true
+        },
+        {
+          "name": "watchdog_latency_bounded",
+          "passed": true
+        }
+      ],
+      "configuration": {
+        "scenario": "scan_loss",
+        "rho_tolerance_m": 0.035,
+        "truth_diagnostic_tolerance_m": 0.08,
+        "settle_s": 0.5,
+        "terminal_hold_s": 1.2,
+        "warmup_s": 0.6,
+        "odom_stale_wall_s": 0.5,
+        "odom_stale_sim_s": 0.5,
+        "scan_stale_wall_s": 0.35,
+        "scan_stale_sim_s": 0.35,
+        "max_control_dt_s": 0.2,
+        "sim_timeout_s": 90.0,
+        "wall_timeout_s": 145.0,
+        "turn_enter_rad": 0.55,
+        "turn_release_rad": 0.2,
+        "obstacles": [],
+        "avoid_enter_front_m": 0.65,
+        "avoid_exit_front_m": 0.85,
+        "emergency_front_m": 0.28,
+        "emergency_w_rad_s": 0.65,
+        "clear_hold_s": 0.4,
+        "avoid_min_s": 0.6,
+        "corridor_half_width_m": 0.2,
+        "conservative_base_radius_m": 0.12,
+        "minimum_diagnostic_clearance_m": 0.03,
+        "fuzzy_avoid": {
+          "input_memberships": {
+            "front": {
+              "blocked": [
+                "trap",
+                0.12,
+                0.12,
+                0.4,
+                0.7
+              ],
+              "clear": [
+                "trap",
+                0.5,
+                0.9,
+                3.5,
+                3.5
+              ]
+            },
+            "side": {
+              "close": [
+                "trap",
+                0.12,
+                0.12,
+                0.3,
+                0.42
+              ],
+              "ideal": [
+                "tri",
+                0.3,
+                0.48,
+                0.7
+              ],
+              "far": [
+                "trap",
+                0.48,
+                0.8,
+                3.5,
+                3.5
+              ]
+            }
+          },
+          "linear": {
+            "universe": [
+              0.0,
+              0.1
+            ],
+            "grid_points": 201,
+            "outputs": {
+              "slow": [
+                "tri",
+                0.0,
+                0.015,
+                0.03
+              ],
+              "medium": [
+                "tri",
+                0.02,
+                0.045,
+                0.07
+              ],
+              "fast": [
+                "trap",
+                0.06,
+                0.09,
+                0.1,
+                0.1
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "medium"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "medium"
+              }
+            ]
+          },
+          "angular": {
+            "universe": [
+              -0.5,
+              0.65
+            ],
+            "grid_points": 461,
+            "outputs": {
+              "toward_slow": [
+                "tri",
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "zero": [
+                "tri",
+                -0.1,
+                0.0,
+                0.1
+              ],
+              "away_slow": [
+                "tri",
+                0.1,
+                0.3,
+                0.5
+              ],
+              "away_fast": [
+                "trap",
+                0.4,
+                0.6,
+                0.65,
+                0.65
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "away_fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "away_slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "zero"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "toward_slow"
+              }
+            ]
+          },
+          "convention": "positive angular output means away from obstacle; multiply by locked turn_sign (+left/-right)"
+        },
+        "pid_linear": {
+          "kp": 0.8,
+          "ki": 0.03,
+          "kd": 0.08,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": 0.0,
+          "output_max": 0.15
+        },
+        "pid_angular": {
+          "kp": 2.2,
+          "ki": 0.05,
+          "kd": 0.15,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": -0.8,
+          "output_max": 0.8
+        },
+        "target_odom_xy": [
+          2.4,
+          0.0
+        ],
+        "expected_terminal": "SCAN_STALE",
+        "drop_scan_after_sim_s": 3.0,
+        "seed": 199,
+        "target_frame": "odom",
+        "sensor_feedback": "wheel encoder odometry and native LiDAR only; truth evaluation separate"
+      }
+    },
+    {
+      "name": "odom_loss",
+      "selected_run": "attempts/20261018T230952Z_odom_loss",
+      "target_odom_xy": [
+        2.4,
+        0.0
+      ],
+      "expected_terminal": "ODOM_STALE",
+      "terminal": "ODOM_STALE",
+      "passed": true,
+      "metrics": {
+        "target_error_odom_final_m": 1.9683190799999999,
+        "target_error_truth_final_m": 1.9680639360679324,
+        "position_drift_final_m": 0.0002572289270198903,
+        "truth_path_length_m": 0.43193755145881996,
+        "truth_yaw_travel_rad": 0.00014979427232234682,
+        "terminal_t_sim_s": 3.56,
+        "time_from_first_control_to_terminal_s": 2.88,
+        "final_t_sim_s": 4.94,
+        "settle_observed_s": 0,
+        "final_half_second_max_xy_speed_m_s": 7.164428011658593e-08,
+        "final_half_second_max_yaw_speed_rad_s": 1.0115164269453761e-11,
+        "min_conservative_clearance_m": null,
+        "obstacle_contact_points": 0,
+        "all_contact_points": 1235,
+        "max_tilt_deg": 0.8886506826850685,
+        "max_command_v_m_s": 0.15,
+        "max_command_w_rad_s": 0.0,
+        "max_applied_wheel_speed_rad_s": 4.545454545454545,
+        "hybrid_steps": 117,
+        "pid_steps": 117,
+        "fuzzy_steps": 0,
+        "emergency_steps": 0,
+        "native_encoder_steps": 247,
+        "ros_odom_messages": 235,
+        "native_scan_acquisitions": 49,
+        "received_scans": 47,
+        "accepted_scans": 47,
+        "max_scan_age_sim_s": 0.10000000000000009,
+        "max_scan_age_wall_s": 0.10926239400001236,
+        "mode_transitions": [],
+        "avoid_path_length_m": 0.0,
+        "first_applied_zero_after_terminal_clock_s": 0.02,
+        "physical_stable_window_start_after_terminal_clock_s": 0.060000000000000005,
+        "physical_path_after_terminal_clock_m": 0.0035107500506588287,
+        "stop_latency_reference": "last received simulator /clock recorded at terminal; includes transport/scheduling, not pure mechanical latency",
+        "watchdog_trigger": {
+          "clock": "monotonic_wall",
+          "age_s": 0.5190481710000086
+        },
+        "first_stop_latency_wall_s": 0.5199704350000047,
+        "injection_header_t_sim_s": 3.08,
+        "injection_last_clock_sim_s": 3.06,
+        "displacement_before_injection_m": 0.35642648232367463
+      },
+      "checks": [
+        {
+          "name": "expected_terminal",
+          "passed": true
+        },
+        {
+          "name": "positive_measured_dt",
+          "passed": true
+        },
+        {
+          "name": "command_limits",
+          "passed": true
+        },
+        {
+          "name": "wheel_limits",
+          "passed": true
+        },
+        {
+          "name": "all_step_scans_recorded",
+          "passed": true
+        },
+        {
+          "name": "only_fresh_scans_used",
+          "passed": true
+        },
+        {
+          "name": "terminal_commands_zero",
+          "passed": true
+        },
+        {
+          "name": "post_terminal_observation",
+          "passed": true
+        },
+        {
+          "name": "physical_stop_observed",
+          "passed": true
+        },
+        {
+          "name": "no_geometrically_associated_obstacle_contacts",
+          "passed": true
+        },
+        {
+          "name": "fault_after_motion",
+          "passed": true
+        },
+        {
+          "name": "watchdog_latency_bounded",
+          "passed": true
+        }
+      ],
+      "configuration": {
+        "scenario": "odom_loss",
+        "rho_tolerance_m": 0.035,
+        "truth_diagnostic_tolerance_m": 0.08,
+        "settle_s": 0.5,
+        "terminal_hold_s": 1.2,
+        "warmup_s": 0.6,
+        "odom_stale_wall_s": 0.5,
+        "odom_stale_sim_s": 0.5,
+        "scan_stale_wall_s": 0.35,
+        "scan_stale_sim_s": 0.35,
+        "max_control_dt_s": 0.2,
+        "sim_timeout_s": 90.0,
+        "wall_timeout_s": 145.0,
+        "turn_enter_rad": 0.55,
+        "turn_release_rad": 0.2,
+        "obstacles": [],
+        "avoid_enter_front_m": 0.65,
+        "avoid_exit_front_m": 0.85,
+        "emergency_front_m": 0.28,
+        "emergency_w_rad_s": 0.65,
+        "clear_hold_s": 0.4,
+        "avoid_min_s": 0.6,
+        "corridor_half_width_m": 0.2,
+        "conservative_base_radius_m": 0.12,
+        "minimum_diagnostic_clearance_m": 0.03,
+        "fuzzy_avoid": {
+          "input_memberships": {
+            "front": {
+              "blocked": [
+                "trap",
+                0.12,
+                0.12,
+                0.4,
+                0.7
+              ],
+              "clear": [
+                "trap",
+                0.5,
+                0.9,
+                3.5,
+                3.5
+              ]
+            },
+            "side": {
+              "close": [
+                "trap",
+                0.12,
+                0.12,
+                0.3,
+                0.42
+              ],
+              "ideal": [
+                "tri",
+                0.3,
+                0.48,
+                0.7
+              ],
+              "far": [
+                "trap",
+                0.48,
+                0.8,
+                3.5,
+                3.5
+              ]
+            }
+          },
+          "linear": {
+            "universe": [
+              0.0,
+              0.1
+            ],
+            "grid_points": 201,
+            "outputs": {
+              "slow": [
+                "tri",
+                0.0,
+                0.015,
+                0.03
+              ],
+              "medium": [
+                "tri",
+                0.02,
+                0.045,
+                0.07
+              ],
+              "fast": [
+                "trap",
+                0.06,
+                0.09,
+                0.1,
+                0.1
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "medium"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "medium"
+              }
+            ]
+          },
+          "angular": {
+            "universe": [
+              -0.5,
+              0.65
+            ],
+            "grid_points": 461,
+            "outputs": {
+              "toward_slow": [
+                "tri",
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "zero": [
+                "tri",
+                -0.1,
+                0.0,
+                0.1
+              ],
+              "away_slow": [
+                "tri",
+                0.1,
+                0.3,
+                0.5
+              ],
+              "away_fast": [
+                "trap",
+                0.4,
+                0.6,
+                0.65,
+                0.65
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "away_fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "away_slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "zero"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "toward_slow"
+              }
+            ]
+          },
+          "convention": "positive angular output means away from obstacle; multiply by locked turn_sign (+left/-right)"
+        },
+        "pid_linear": {
+          "kp": 0.8,
+          "ki": 0.03,
+          "kd": 0.08,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": 0.0,
+          "output_max": 0.15
+        },
+        "pid_angular": {
+          "kp": 2.2,
+          "ki": 0.05,
+          "kd": 0.15,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": -0.8,
+          "output_max": 0.8
+        },
+        "target_odom_xy": [
+          2.4,
+          0.0
+        ],
+        "expected_terminal": "ODOM_STALE",
+        "drop_odom_after_sim_s": 3.0,
+        "seed": 199,
+        "target_frame": "odom",
+        "sensor_feedback": "wheel encoder odometry and native LiDAR only; truth evaluation separate"
+      }
+    },
+    {
+      "name": "short_timeout",
+      "selected_run": "attempts/20261018T231001Z_short_timeout",
+      "target_odom_xy": [
+        3.0,
+        0.0
+      ],
+      "expected_terminal": "TIMEOUT",
+      "terminal": "TIMEOUT",
+      "passed": true,
+      "metrics": {
+        "target_error_odom_final_m": 2.7900658799999998,
+        "target_error_truth_final_m": 2.790063931730326,
+        "position_drift_final_m": 1.594391926623034e-05,
+        "truth_path_length_m": 0.20993755492953095,
+        "truth_yaw_travel_rad": 0.000149585399367399,
+        "terminal_t_sim_s": 2.06,
+        "time_from_first_control_to_terminal_s": 1.4,
+        "final_t_sim_s": 3.42,
+        "settle_observed_s": 0,
+        "final_half_second_max_xy_speed_m_s": 8.984315280992593e-08,
+        "final_half_second_max_yaw_speed_rad_s": 2.5488700770388543e-11,
+        "min_conservative_clearance_m": null,
+        "obstacle_contact_points": 0,
+        "all_contact_points": 855,
+        "max_tilt_deg": 0.8886506826850685,
+        "max_command_v_m_s": 0.15,
+        "max_command_w_rad_s": 0.0,
+        "max_applied_wheel_speed_rad_s": 4.545454545454545,
+        "hybrid_steps": 68,
+        "pid_steps": 68,
+        "fuzzy_steps": 0,
+        "emergency_steps": 0,
+        "native_encoder_steps": 171,
+        "ros_odom_messages": 161,
+        "native_scan_acquisitions": 34,
+        "received_scans": 32,
+        "accepted_scans": 32,
+        "max_scan_age_sim_s": 0.08000000000000007,
+        "max_scan_age_wall_s": 0.1008184480000125,
+        "mode_transitions": [],
+        "avoid_path_length_m": 0.0,
+        "first_applied_zero_after_terminal_clock_s": 0.02,
+        "physical_stable_window_start_after_terminal_clock_s": 0.060000000000000005,
+        "physical_path_after_terminal_clock_m": 0.003510750050931382,
+        "stop_latency_reference": "last received simulator /clock recorded at terminal; includes transport/scheduling, not pure mechanical latency"
+      },
+      "checks": [
+        {
+          "name": "expected_terminal",
+          "passed": true
+        },
+        {
+          "name": "positive_measured_dt",
+          "passed": true
+        },
+        {
+          "name": "command_limits",
+          "passed": true
+        },
+        {
+          "name": "wheel_limits",
+          "passed": true
+        },
+        {
+          "name": "all_step_scans_recorded",
+          "passed": true
+        },
+        {
+          "name": "only_fresh_scans_used",
+          "passed": true
+        },
+        {
+          "name": "terminal_commands_zero",
+          "passed": true
+        },
+        {
+          "name": "post_terminal_observation",
+          "passed": true
+        },
+        {
+          "name": "physical_stop_observed",
+          "passed": true
+        },
+        {
+          "name": "no_geometrically_associated_obstacle_contacts",
+          "passed": true
+        },
+        {
+          "name": "timeout_before_goal",
+          "passed": true
+        }
+      ],
+      "configuration": {
+        "scenario": "short_timeout",
+        "rho_tolerance_m": 0.035,
+        "truth_diagnostic_tolerance_m": 0.08,
+        "settle_s": 0.5,
+        "terminal_hold_s": 1.2,
+        "warmup_s": 0.6,
+        "odom_stale_wall_s": 0.5,
+        "odom_stale_sim_s": 0.5,
+        "scan_stale_wall_s": 0.35,
+        "scan_stale_sim_s": 0.35,
+        "max_control_dt_s": 0.2,
+        "sim_timeout_s": 2.0,
+        "wall_timeout_s": 145.0,
+        "turn_enter_rad": 0.55,
+        "turn_release_rad": 0.2,
+        "obstacles": [],
+        "avoid_enter_front_m": 0.65,
+        "avoid_exit_front_m": 0.85,
+        "emergency_front_m": 0.28,
+        "emergency_w_rad_s": 0.65,
+        "clear_hold_s": 0.4,
+        "avoid_min_s": 0.6,
+        "corridor_half_width_m": 0.2,
+        "conservative_base_radius_m": 0.12,
+        "minimum_diagnostic_clearance_m": 0.03,
+        "fuzzy_avoid": {
+          "input_memberships": {
+            "front": {
+              "blocked": [
+                "trap",
+                0.12,
+                0.12,
+                0.4,
+                0.7
+              ],
+              "clear": [
+                "trap",
+                0.5,
+                0.9,
+                3.5,
+                3.5
+              ]
+            },
+            "side": {
+              "close": [
+                "trap",
+                0.12,
+                0.12,
+                0.3,
+                0.42
+              ],
+              "ideal": [
+                "tri",
+                0.3,
+                0.48,
+                0.7
+              ],
+              "far": [
+                "trap",
+                0.48,
+                0.8,
+                3.5,
+                3.5
+              ]
+            }
+          },
+          "linear": {
+            "universe": [
+              0.0,
+              0.1
+            ],
+            "grid_points": 201,
+            "outputs": {
+              "slow": [
+                "tri",
+                0.0,
+                0.015,
+                0.03
+              ],
+              "medium": [
+                "tri",
+                0.02,
+                0.045,
+                0.07
+              ],
+              "fast": [
+                "trap",
+                0.06,
+                0.09,
+                0.1,
+                0.1
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "medium"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "medium"
+              }
+            ]
+          },
+          "angular": {
+            "universe": [
+              -0.5,
+              0.65
+            ],
+            "grid_points": 461,
+            "outputs": {
+              "toward_slow": [
+                "tri",
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "zero": [
+                "tri",
+                -0.1,
+                0.0,
+                0.1
+              ],
+              "away_slow": [
+                "tri",
+                0.1,
+                0.3,
+                0.5
+              ],
+              "away_fast": [
+                "trap",
+                0.4,
+                0.6,
+                0.65,
+                0.65
+              ]
+            },
+            "rules": [
+              {
+                "if": [
+                  [
+                    "front",
+                    "blocked"
+                  ]
+                ],
+                "then": "away_fast"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "close"
+                  ]
+                ],
+                "then": "away_slow"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "ideal"
+                  ]
+                ],
+                "then": "zero"
+              },
+              {
+                "if": [
+                  [
+                    "front",
+                    "clear"
+                  ],
+                  [
+                    "side",
+                    "far"
+                  ]
+                ],
+                "then": "toward_slow"
+              }
+            ]
+          },
+          "convention": "positive angular output means away from obstacle; multiply by locked turn_sign (+left/-right)"
+        },
+        "pid_linear": {
+          "kp": 0.8,
+          "ki": 0.03,
+          "kd": 0.08,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": 0.0,
+          "output_max": 0.15
+        },
+        "pid_angular": {
+          "kp": 2.2,
+          "ki": 0.05,
+          "kd": 0.15,
+          "derivative_tau_s": 0.12,
+          "integral_limit": 1.0,
+          "output_min": -0.8,
+          "output_max": 0.8
+        },
+        "target_odom_xy": [
+          3.0,
+          0.0
+        ],
+        "expected_terminal": "TIMEOUT",
+        "seed": 199,
+        "target_frame": "odom",
+        "sensor_feedback": "wheel encoder odometry and native LiDAR only; truth evaluation separate"
+      }
+    }
+  ],
+  "feedback": "wheel encoder odometry and native LiDAR; truth evaluation only",
+  "limits": [
+    "Reactive latest scan and current odom without motion compensation; timestamps and ages preserved.",
+    "Known static obstacle cases are not a universal collision-avoidance or stability proof.",
+    "Point-corridor visibility is limited to the measured sensor range."
+  ]
+}

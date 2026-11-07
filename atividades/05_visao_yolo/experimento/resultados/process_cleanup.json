@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-10-19T00:56:35.027556+00:00",
+  "method": "Read /proc cmdline; match exact task script arguments, not process names. No process was killed by this check.",
+  "no_owned_processes_remaining": true,
+  "active_owned_processes": [],
+  "attempt_processes": [
+    {
+      "attempt": "20261019T004629Z_smoke",
+      "recorded_pid": 688,
+      "status": "complete",
+      "same_owned_process_alive": false,
+      "pid_currently_exists": false
+    },
+    {
+      "attempt": "20261019T004800Z_train",
+      "recorded_pid": 664,
+      "status": "complete",
+      "same_owned_process_alive": false,
+      "pid_currently_exists": false
+    },
+    {
+      "attempt": "20261019T005228Z_evaluate",
+      "recorded_pid": 667,
+      "status": "complete",
+      "same_owned_process_alive": false,
+      "pid_currently_exists": false
+    }
+  ],
+  "scope": "Executor WSL model/setup processes only. Download process exit codes are preserved in setup logs; root checks its ROS replay processes separately."
+}

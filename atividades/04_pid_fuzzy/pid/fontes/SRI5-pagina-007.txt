@@ -1,0 +1,5 @@
+O Controlador PID
+ PID: Proporcional, Integral, Derivativo
+ A saída do controlador, u(t), é a soma de 
+três partes que analisam o erro no 
+presente, passado e futuro.

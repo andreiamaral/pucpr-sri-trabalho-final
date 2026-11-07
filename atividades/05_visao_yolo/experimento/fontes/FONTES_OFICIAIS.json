@@ -1,0 +1,37 @@
+{
+  "consulted_on": "2026-10-18",
+  "sources": [
+    {
+      "url": "https://docs.ultralytics.com/datasets/detect/construction-ppe/",
+      "purpose": "Dataset escolhido; licença explicitamente atribuída, autoria, splits e classes."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/main/ultralytics/cfg/datasets/construction-ppe.yaml",
+      "purpose": "Configuração e URL pública de download; preservar hash da versão efetivamente usada."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/main/docs/en/models/yolo12.md",
+      "purpose": "Arquitetura vs pesos pré-treinados; YOLO12n.pt disponível para detecção; FlashAttention extra não obrigatório."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cocodataset/cocoapi/master/PythonAPI/pycocotools/cocoeval.py",
+      "purpose": "Referência de IoU, associação e avaliação AP; não afirmar identidade com o protocolo local ou biblioteca de outra versão."
+    },
+    {
+      "url": "https://docs.ultralytics.com/datasets/detect/african-wildlife/",
+      "purpose": "Candidato descartado: documentação atual informa licença original não especificada."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.3.221/ultralytics/engine/trainer.py",
+      "purpose": "Versão proposta: loop de treino, seleção de best e callback de validação final distinto das épocas."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.3.221/ultralytics/utils/metrics.py",
+      "purpose": "Versão proposta: fitness de detecção usa mAP50:95; P/R/F1 nativos e interpolação AP."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.3.221/ultralytics/data/utils.py",
+      "purpose": "Carregador efetivamente usado: conversão float32 e remoção de linhas de rótulos repetidas em memória com np.unique(axis=0). Fonte consultada durante o smoke, antes da avaliação de teste."
+    }
+  ]
+}

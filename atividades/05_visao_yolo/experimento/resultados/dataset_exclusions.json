@@ -1,0 +1,14 @@
+{
+  "decision": "Remove seven reviewed training images from selected training list before any model execution; preserve all original files, validation and held-out test.",
+  "evidence": "resultados/audit_perceptual_review.json",
+  "screening": "dHash256 candidate screening followed by visual review; heuristic, not proof of exhaustive scene independence",
+  "excluded_images": [
+    {"image_path":"datasets/original/images/train/image42.jpg","reason":"Visually confirmed near-duplicate or neighboring frame of held-out test image40.jpg","related_test":"datasets/original/images/test/image40.jpg","category":"near_duplicate"},
+    {"image_path":"datasets/original/images/train/image78.jpg","reason":"Conservative exclusion: strongly related construction scene, different pose/equipment, compared with test image63.jpg","related_test":"datasets/original/images/test/image63.jpg","category":"scene_correlation"},
+    {"image_path":"datasets/original/images/train/image681.jpg","reason":"Conservative exclusion: strongly related construction scene, different pose/equipment, compared with test image708.jpg","related_test":"datasets/original/images/test/image708.jpg","category":"scene_correlation"},
+    {"image_path":"datasets/original/images/train/image690.jpg","reason":"Conservative exclusion: strongly related construction scene, different pose/equipment, compared with test image708.jpg","related_test":"datasets/original/images/test/image708.jpg","category":"scene_correlation"},
+    {"image_path":"datasets/original/images/train/image713.jpg","reason":"Conservative exclusion: strongly related construction scene, different pose/equipment, compared with test image708.jpg","related_test":"datasets/original/images/test/image708.jpg","category":"scene_correlation"},
+    {"image_path":"datasets/original/images/train/image833.jpg","reason":"Visually confirmed near-duplicate or neighboring frame of held-out test image834.jpg","related_test":"datasets/original/images/test/image834.jpg","category":"near_duplicate"},
+    {"image_path":"datasets/original/images/train/image926.jpg","reason":"Visually confirmed near-duplicate or neighboring frame of held-out test image927.jpg","related_test":"datasets/original/images/test/image927.jpg","category":"near_duplicate"}
+  ]
+}

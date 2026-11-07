@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-10-18T21:03:31.713999+00:00",
+  "recorded_groups": [
+    746,
+    685,
+    681,
+    866,
+    805,
+    802,
+    986,
+    925,
+    921,
+    1101,
+    1041,
+    1037,
+    1217,
+    1157,
+    1153
+  ],
+  "operation": "Read-only ps verification; no signals sent by verifier.",
+  "remaining_processes": [],
+  "all_recorded_groups_absent": true,
+  "operating_system": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n"
+}

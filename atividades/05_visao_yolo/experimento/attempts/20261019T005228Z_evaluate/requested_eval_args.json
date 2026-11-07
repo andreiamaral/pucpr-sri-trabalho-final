@@ -1,0 +1,20 @@
+{
+  "imgsz": 416,
+  "batch": 8,
+  "device": 0,
+  "workers": 2,
+  "conf": 0.001,
+  "iou": 0.7,
+  "max_det": 300,
+  "half": false,
+  "augment": false,
+  "agnostic_nms": false,
+  "rect": false,
+  "data": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/datasets/selected.yaml",
+  "split": "test",
+  "project": "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/attempts/20261019T005228Z_evaluate",
+  "name": "native_test",
+  "plots": true,
+  "save_json": false,
+  "verbose": false
+}

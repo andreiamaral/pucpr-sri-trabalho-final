@@ -1,0 +1,15 @@
+{
+  "pid_source": {
+    "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\pid_turtlebot3_2026-10-18\\scripts\\pid_controller.py",
+    "sha256": "c3c5e0dce79ab24eea7082293936d2781dcb8be46c1b12a9132898ecab8f0357"
+  },
+  "lidar_driver_source": {
+    "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\lidar_odom_2026-10-18\\scripts\\odom_driver.py",
+    "sha256": "0c4a75b0384c10df96b51a3b05943c67d9ba618478d51ac0fcb1cff0233725f5"
+  },
+  "changes": [
+    "new ROS namespace and run variable",
+    "motor command subscriber KEEP_LAST depth1 to avoid stale command backlog",
+    "PID class preserved; scanner/encoders and timestamps preserved"
+  ]
+}

@@ -1,0 +1,6 @@
+{"event": "state_change", "monotonic": 28.344679887, "clock_sim_s": 0.1, "previous": "WAIT_ODOM", "state": "WARMUP"}
+{"event": "state_change", "monotonic": 28.923714222, "clock_sim_s": 0.68, "previous": "WARMUP", "state": "ALIGN"}
+{"event": "state_change", "monotonic": 30.163749455, "clock_sim_s": 1.8800000000000001, "previous": "ALIGN", "state": "APPROACH"}
+{"event": "state_change", "monotonic": 44.403740838, "clock_sim_s": 15.700000000000001, "previous": "APPROACH", "state": "SETTLING"}
+{"event": "state_change", "monotonic": 44.945265188, "clock_sim_s": 16.220000000000002, "previous": "SETTLING", "state": "ARRIVED"}
+{"event": "terminal", "monotonic": 44.945860015, "clock_sim_s": 16.220000000000002, "reason": "ARRIVED", "trigger": null, "last_accepted_odom": {"stamp_ns": 16220000000, "t_sim": 16.220000000000002, "x": 1.1777822040811488, "y": 0.9814007445976448, "yaw": 0.6895575539568346}}

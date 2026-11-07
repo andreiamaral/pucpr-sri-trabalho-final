@@ -1,0 +1,168 @@
+{
+  "mode": "target",
+  "status": "pose_unavailable",
+  "waypoints": [],
+  "criteria": {
+    "position_tolerance": 0.05,
+    "max_linear_velocity": 2.0,
+    "max_angular_velocity": 3.0,
+    "heading_gate_rad": 0.08,
+    "pose_timeout_s": 1.0,
+    "deadline_s": 60.0
+  },
+  "final_pose": null,
+  "duration_s": 5.628762224999996,
+  "commands": [
+    {
+      "at": 39.033312045,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.054214134,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.074654886,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.095317165,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.116207326,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.13681463,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.157436862,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.178085966,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.198476187,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.219306978,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.23983693,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.260359358,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.2807524,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.301130835,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.321633302,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.342009194,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.362577133,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.383112145,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.403738488,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.424539555,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.445494259,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.466135687,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.486751707,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.507324317,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.527655151,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.548236424,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.568650681,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.589084516,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.609705815,
+      "linear": 0.0,
+      "angular": 0.0
+    },
+    {
+      "at": 39.63010137,
+      "linear": 0.0,
+      "angular": 0.0
+    }
+  ],
+  "stop_zero_commands": 30
+}

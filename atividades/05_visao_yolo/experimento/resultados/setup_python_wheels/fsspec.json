@@ -1,0 +1,44 @@
+{
+  "name": "fsspec",
+  "requested_version": "2026.9.0",
+  "started_utc": "2026-10-19T00:28:08.958814+00:00",
+  "verified": true,
+  "version": "2026.9.0",
+  "metadata_url": "https://pypi.org/pypi/fsspec/2026.9.0/json",
+  "wheel_metadata": {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c"
+    },
+    "digests": {
+      "blake2b_256": "6cc0a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e",
+      "md5": "ae7d13b164771efb34b6a5840b09b70c",
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
+    },
+    "downloads": -1,
+    "filename": "fsspec-2026.9.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "ae7d13b164771efb34b6a5840b09b70c",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 221738,
+    "upload_time": "2026-09-18T17:50:41",
+    "upload_time_iso_8601": "2026-09-18T17:50:41.341146Z",
+    "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\fsspec-2026.9.0-py3-none-any.whl",
+  "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\fsspec-2026.9.0-py3-none-any.whl.20261019T002809990973Z.part",
+  "bytes_received": 221738,
+  "ranges": [
+    {
+      "start": 0,
+      "end": 221737,
+      "retry": 0
+    }
+  ],
+  "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+  "elapsed_s": 2.055166999984067
+}

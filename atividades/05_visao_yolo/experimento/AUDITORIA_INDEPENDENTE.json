@@ -1,0 +1,1027 @@
+{
+  "all_passed": true,
+  "check_count": 42,
+  "failed_count": 0,
+  "checks": [
+    {
+      "name": "dataset_bytes_labels_pixels_dimensions_recalculated",
+      "passed": true
+    },
+    {
+      "name": "official_split_counts_and_all_classes",
+      "passed": true
+    },
+    {
+      "name": "no_exact_byte_RGB_or_filename_family_duplicates",
+      "passed": true
+    },
+    {
+      "name": "exactly_seven_reviewed_training_exclusions_originals_unchanged",
+      "passed": true
+    },
+    {
+      "name": "perceptual_screen_visual_review_recorded_before_training",
+      "passed": true
+    },
+    {
+      "name": "actual_training_validation_test_file_lists_match_effective_manifest",
+      "passed": true
+    },
+    {
+      "name": "one_training_label_duplicate_only_no_validation_test_float32_collapse",
+      "passed": true
+    },
+    {
+      "name": "dataset_manifest_frozen_in_protocol",
+      "passed": true
+    },
+    {
+      "name": "pinned_runtime_matches_training_evaluation_and_CUDA_probe",
+      "passed": true
+    },
+    {
+      "name": "dependency_report_scoped_and_inherited_pip_warnings_preserved",
+      "passed": true
+    },
+    {
+      "name": "twenty_unique_epochs_plus_separate_final_validation",
+      "passed": true
+    },
+    {
+      "name": "predeclared_train_parameters_executed",
+      "passed": true
+    },
+    {
+      "name": "real_CUDA_training_parameters_and_epoch_allocations",
+      "passed": true
+    },
+    {
+      "name": "frozen_protocol_dataset_and_scripts_match_attempt_snapshots",
+      "passed": true
+    },
+    {
+      "name": "checkpoint_identities_and_restarting_pretrained_source",
+      "passed": true
+    },
+    {
+      "name": "validation_fitness_is_mAP50_95_and_running_best",
+      "passed": true
+    },
+    {
+      "name": "successful_train_finished_before_test_evaluation",
+      "passed": true
+    },
+    {
+      "name": "predictions_cover_exactly_all_141_test_images_once",
+      "passed": true
+    },
+    {
+      "name": "prediction_classes_scores_coordinates_original_dimensions_valid",
+      "passed": true
+    },
+    {
+      "name": "native_test_config_and_postNMS_export_settings_declared",
+      "passed": true
+    },
+    {
+      "name": "association_export_unique_complete_image_class_threshold_coverage",
+      "passed": true
+    },
+    {
+      "name": "micro_counts_and_ratios_independent_conf_0.25",
+      "passed": true
+    },
+    {
+      "name": "every_class_counts_support_ratios_conf_0.25",
+      "passed": true
+    },
+    {
+      "name": "all_pairs_IoU_FP_FN_indices_independent_conf_0.25",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "micro_counts_and_ratios_independent_conf_0.5",
+      "passed": true
+    },
+    {
+      "name": "every_class_counts_support_ratios_conf_0.5",
+      "passed": true
+    },
+    {
+      "name": "all_pairs_IoU_FP_FN_indices_independent_conf_0.5",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "micro_counts_and_ratios_independent_conf_0.75",
+      "passed": true
+    },
+    {
+      "name": "every_class_counts_support_ratios_conf_0.75",
+      "passed": true
+    },
+    {
+      "name": "all_pairs_IoU_FP_FN_indices_independent_conf_0.75",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "native_AP_matrix_class_IoU_dimensions_finite",
+      "passed": true
+    },
+    {
+      "name": "native_mAP_means_consistent_without_independent_AP_claim",
+      "passed": true
+    },
+    {
+      "name": "native_P_R_F1_vectors_are_distinct_curve_operating_point",
+      "passed": true
+    },
+    {
+      "name": "ROS_sample_is_first_twelve_hashes_selected_before_training",
+      "passed": true
+    },
+    {
+      "name": "ROS_three_actual_processes_recorded_and_cleaned",
+      "passed": true
+    },
+    {
+      "name": "ROS_selected_checkpoint_executed_on_CUDA",
+      "passed": true
+    },
+    {
+      "name": "ROS_twelve_valid_and_one_invalid_unique_image_messages",
+      "passed": true
+    },
+    {
+      "name": "ROS_pixels_independently_decoded_and_delivery_hashes_match",
+      "passed": true
+    },
+    {
+      "name": "ROS_boxes_headers_dimensions_transport_preserved",
+      "passed": true
+    },
+    {
+      "name": "ROS_invalid_encoding_rejected_without_prediction",
+      "passed": true
+    },
+    {
+      "name": "ROS_raw_observer_events_not_just_overwritten_dictionary",
+      "passed": true
+    },
+    {
+      "name": "plot_recorded_inputs_and_outputs_have_current_hashes",
+      "passed": true
+    }
+  ],
+  "metrics": {
+    "dataset_original": {
+      "test": {
+        "images": 141,
+        "boxes": 1251,
+        "class_counts": {
+          "0": 192,
+          "6": 236,
+          "2": 178,
+          "1": 163,
+          "3": 211,
+          "4": 52,
+          "7": 40,
+          "8": 33,
+          "5": 65,
+          "9": 58,
+          "10": 23
+        }
+      },
+      "train": {
+        "images": 1132,
+        "boxes": 9098,
+        "class_counts": {
+          "0": 1341,
+          "6": 1770,
+          "5": 651,
+          "4": 419,
+          "2": 1269,
+          "1": 1146,
+          "3": 1235,
+          "7": 400,
+          "8": 337,
+          "9": 442,
+          "10": 88
+        }
+      },
+      "val": {
+        "images": 143,
+        "boxes": 1172,
+        "class_counts": {
+          "0": 201,
+          "3": 151,
+          "6": 239,
+          "1": 136,
+          "2": 171,
+          "4": 47,
+          "8": 41,
+          "5": 81,
+          "9": 56,
+          "7": 45,
+          "10": 4
+        }
+      }
+    },
+    "dataset_duplicates": {
+      "bytes": [],
+      "RGB": []
+    },
+    "dataset_effective": {
+      "train": {
+        "images": 1125,
+        "boxes": 9051,
+        "class_counts": {
+          "0": 1334,
+          "6": 1764,
+          "5": 651,
+          "4": 419,
+          "2": 1261,
+          "1": 1134,
+          "3": 1221,
+          "7": 400,
+          "8": 337,
+          "9": 442,
+          "10": 88
+        }
+      },
+      "val": {
+        "images": 143,
+        "boxes": 1172,
+        "class_counts": {
+          "0": 201,
+          "3": 151,
+          "6": 239,
+          "1": 136,
+          "2": 171,
+          "4": 47,
+          "8": 41,
+          "5": 81,
+          "9": 56,
+          "7": 45,
+          "10": 4
+        }
+      },
+      "test": {
+        "images": 141,
+        "boxes": 1251,
+        "class_counts": {
+          "0": 192,
+          "6": 236,
+          "2": 178,
+          "1": 163,
+          "3": 211,
+          "4": 52,
+          "7": 40,
+          "8": 33,
+          "5": 65,
+          "9": 58,
+          "10": 23
+        }
+      }
+    },
+    "perceptual_exclusions": {
+      "images": [
+        "datasets/original/images/train/image42.jpg",
+        "datasets/original/images/train/image681.jpg",
+        "datasets/original/images/train/image690.jpg",
+        "datasets/original/images/train/image713.jpg",
+        "datasets/original/images/train/image78.jpg",
+        "datasets/original/images/train/image833.jpg",
+        "datasets/original/images/train/image926.jpg"
+      ],
+      "classification_counts": {
+        "near_duplicate_frame": 3,
+        "related_scene": 4
+      },
+      "not_a_guarantee_of_scene_independence": true
+    },
+    "loader_label_deduplication": {
+      "splits": {
+        "train": {
+          "images": 1125,
+          "original_boxes": 9051,
+          "duplicates_exact_numeric": 1,
+          "duplicates_after_float32": 1,
+          "effective_unique_float32_boxes": 9050
+        },
+        "val": {
+          "images": 143,
+          "original_boxes": 1172,
+          "duplicates_exact_numeric": 0,
+          "duplicates_after_float32": 0,
+          "effective_unique_float32_boxes": 1172
+        },
+        "test": {
+          "images": 141,
+          "original_boxes": 1251,
+          "duplicates_exact_numeric": 0,
+          "duplicates_after_float32": 0,
+          "effective_unique_float32_boxes": 1251
+        }
+      },
+      "duplicates": [
+        {
+          "image_path": "datasets/original/images/train/image187.jpg",
+          "label_path": "datasets/original/labels/train/image187.txt",
+          "split": "train",
+          "original_boxes": 6,
+          "effective_boxes": 5,
+          "duplicate_groups": [
+            {
+              "line_numbers_1based": [
+                1,
+                6
+              ],
+              "values_float32": [
+                6.0,
+                0.5001170039176941,
+                0.5172659754753113,
+                0.642765998840332,
+                0.9654690027236938
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "runtime_dependencies": {
+      "recorded_dependency_relations": 55,
+      "recorded_visited_packages": 38,
+      "recorded_relations_passed": 55,
+      "global_pip_check_passed": false,
+      "unchanged_inherited_pip_check_warnings": [
+        "ipywidgets 8.1.1 requires jupyterlab-widgets, which is not installed.",
+        "pynacl 1.5.0 requires cffi, which is not installed.",
+        "tables 3.9.2 requires blosc2, which is not installed.",
+        "types-flask-cors 4.0 requires flask, which is not installed.",
+        "types-flask-migrate 4.0 requires flask, which is not installed.",
+        "types-flask-migrate 4.0 requires flask-sqlalchemy, which is not installed.",
+        "types-flask-socketio 5.3 requires flask, which is not installed.",
+        "types-jsonschema 4.19 requires referencing, which is not installed.",
+        "types-python-datemath 1.5 requires arrow, which is not installed.",
+        "types-seaborn 0.13 has requirement matplotlib>=3.8, but you have matplotlib 3.6.3.",
+        "types-seaborn 0.13 requires pandas-stubs, which is not installed."
+      ],
+      "scope": "The audit verifies the saved report consistency and actual detector execution, not a clean dependency state for every inherited system package."
+    },
+    "degenerate_predictions": {
+      "count": 436,
+      "maximum_confidence": 0.009439673274755478,
+      "counts_at_fixed_thresholds": {
+        "0.25": 0,
+        "0.5": 0,
+        "0.75": 0
+      },
+      "handling": "Preserved in original postNMS export. Non-inverted zero-area predictions have IoU 0 and count as FP if above an evaluation threshold; none excluded from raw."
+    },
+    "training": {
+      "epoch_count": 20,
+      "validation_best_fitness": 0.28196,
+      "best_epochs": [
+        20
+      ],
+      "selected_native_checkpoint_tie_policy": "Ultralytics updates best.pt on equality; final matching best epoch is the last equal maximum",
+      "elapsed_training_s": 230.82258388900027,
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "device": "cuda:0",
+      "parameters_total": 2570193,
+      "parameters_trainable": 2570177,
+      "frozen_parameters": [
+        {
+          "name": "model.21.dfl.conv.weight",
+          "numel": 16
+        }
+      ]
+    },
+    "test_images": 141,
+    "ground_truth_boxes": 1251,
+    "predictions_low_confidence": 30808,
+    "fixed_thresholds": [
+      {
+        "confidence": 0.25,
+        "matching_IoU": 0.5,
+        "classes": [
+          {
+            "class_id": 0,
+            "class_name": "helmet",
+            "support": 192,
+            "TP": 173,
+            "FP": 25,
+            "FN": 19,
+            "precision": 0.8737373737373737,
+            "recall": 0.9010416666666666,
+            "F1": 0.8871794871794871
+          },
+          {
+            "class_id": 1,
+            "class_name": "gloves",
+            "support": 163,
+            "TP": 114,
+            "FP": 20,
+            "FN": 49,
+            "precision": 0.8507462686567164,
+            "recall": 0.6993865030674846,
+            "F1": 0.7676767676767676
+          },
+          {
+            "class_id": 2,
+            "class_name": "vest",
+            "support": 178,
+            "TP": 153,
+            "FP": 43,
+            "FN": 25,
+            "precision": 0.7806122448979592,
+            "recall": 0.8595505617977528,
+            "F1": 0.8181818181818182
+          },
+          {
+            "class_id": 3,
+            "class_name": "boots",
+            "support": 211,
+            "TP": 140,
+            "FP": 88,
+            "FN": 71,
+            "precision": 0.6140350877192983,
+            "recall": 0.6635071090047393,
+            "F1": 0.6378132118451025
+          },
+          {
+            "class_id": 4,
+            "class_name": "goggles",
+            "support": 52,
+            "TP": 37,
+            "FP": 8,
+            "FN": 15,
+            "precision": 0.8222222222222222,
+            "recall": 0.7115384615384616,
+            "F1": 0.7628865979381443
+          },
+          {
+            "class_id": 5,
+            "class_name": "none",
+            "support": 65,
+            "TP": 35,
+            "FP": 32,
+            "FN": 30,
+            "precision": 0.5223880597014925,
+            "recall": 0.5384615384615384,
+            "F1": 0.5303030303030303
+          },
+          {
+            "class_id": 6,
+            "class_name": "Person",
+            "support": 236,
+            "TP": 193,
+            "FP": 47,
+            "FN": 43,
+            "precision": 0.8041666666666667,
+            "recall": 0.8177966101694916,
+            "F1": 0.8109243697478992
+          },
+          {
+            "class_id": 7,
+            "class_name": "no_helmet",
+            "support": 40,
+            "TP": 8,
+            "FP": 20,
+            "FN": 32,
+            "precision": 0.2857142857142857,
+            "recall": 0.2,
+            "F1": 0.23529411764705882
+          },
+          {
+            "class_id": 8,
+            "class_name": "no_goggle",
+            "support": 33,
+            "TP": 2,
+            "FP": 1,
+            "FN": 31,
+            "precision": 0.6666666666666666,
+            "recall": 0.06060606060606061,
+            "F1": 0.1111111111111111
+          },
+          {
+            "class_id": 9,
+            "class_name": "no_gloves",
+            "support": 58,
+            "TP": 8,
+            "FP": 32,
+            "FN": 50,
+            "precision": 0.2,
+            "recall": 0.13793103448275862,
+            "F1": 0.16326530612244897
+          },
+          {
+            "class_id": 10,
+            "class_name": "no_boots",
+            "support": 23,
+            "TP": 0,
+            "FP": 0,
+            "FN": 23,
+            "precision": null,
+            "recall": 0.0,
+            "F1": 0.0
+          }
+        ],
+        "micro": {
+          "TP": 863,
+          "FP": 316,
+          "FN": 388,
+          "precision": 0.7319762510602206,
+          "recall": 0.6898481215027977,
+          "F1": 0.7102880658436214
+        }
+      },
+      {
+        "confidence": 0.5,
+        "matching_IoU": 0.5,
+        "classes": [
+          {
+            "class_id": 0,
+            "class_name": "helmet",
+            "support": 192,
+            "TP": 163,
+            "FP": 8,
+            "FN": 29,
+            "precision": 0.9532163742690059,
+            "recall": 0.8489583333333334,
+            "F1": 0.8980716253443526
+          },
+          {
+            "class_id": 1,
+            "class_name": "gloves",
+            "support": 163,
+            "TP": 98,
+            "FP": 5,
+            "FN": 65,
+            "precision": 0.9514563106796117,
+            "recall": 0.6012269938650306,
+            "F1": 0.7368421052631579
+          },
+          {
+            "class_id": 2,
+            "class_name": "vest",
+            "support": 178,
+            "TP": 148,
+            "FP": 16,
+            "FN": 30,
+            "precision": 0.9024390243902439,
+            "recall": 0.8314606741573034,
+            "F1": 0.8654970760233918
+          },
+          {
+            "class_id": 3,
+            "class_name": "boots",
+            "support": 211,
+            "TP": 119,
+            "FP": 19,
+            "FN": 92,
+            "precision": 0.8623188405797102,
+            "recall": 0.5639810426540285,
+            "F1": 0.6819484240687679
+          },
+          {
+            "class_id": 4,
+            "class_name": "goggles",
+            "support": 52,
+            "TP": 22,
+            "FP": 2,
+            "FN": 30,
+            "precision": 0.9166666666666666,
+            "recall": 0.4230769230769231,
+            "F1": 0.5789473684210527
+          },
+          {
+            "class_id": 5,
+            "class_name": "none",
+            "support": 65,
+            "TP": 29,
+            "FP": 16,
+            "FN": 36,
+            "precision": 0.6444444444444445,
+            "recall": 0.4461538461538462,
+            "F1": 0.5272727272727272
+          },
+          {
+            "class_id": 6,
+            "class_name": "Person",
+            "support": 236,
+            "TP": 177,
+            "FP": 21,
+            "FN": 59,
+            "precision": 0.8939393939393939,
+            "recall": 0.75,
+            "F1": 0.815668202764977
+          },
+          {
+            "class_id": 7,
+            "class_name": "no_helmet",
+            "support": 40,
+            "TP": 3,
+            "FP": 5,
+            "FN": 37,
+            "precision": 0.375,
+            "recall": 0.075,
+            "F1": 0.125
+          },
+          {
+            "class_id": 8,
+            "class_name": "no_goggle",
+            "support": 33,
+            "TP": 0,
+            "FP": 0,
+            "FN": 33,
+            "precision": null,
+            "recall": 0.0,
+            "F1": 0.0
+          },
+          {
+            "class_id": 9,
+            "class_name": "no_gloves",
+            "support": 58,
+            "TP": 1,
+            "FP": 5,
+            "FN": 57,
+            "precision": 0.16666666666666666,
+            "recall": 0.017241379310344827,
+            "F1": 0.03125
+          },
+          {
+            "class_id": 10,
+            "class_name": "no_boots",
+            "support": 23,
+            "TP": 0,
+            "FP": 0,
+            "FN": 23,
+            "precision": null,
+            "recall": 0.0,
+            "F1": 0.0
+          }
+        ],
+        "micro": {
+          "TP": 760,
+          "FP": 97,
+          "FN": 491,
+          "precision": 0.8868144690781797,
+          "recall": 0.6075139888089528,
+          "F1": 0.7210626185958254
+        }
+      },
+      {
+        "confidence": 0.75,
+        "matching_IoU": 0.5,
+        "classes": [
+          {
+            "class_id": 0,
+            "class_name": "helmet",
+            "support": 192,
+            "TP": 118,
+            "FP": 1,
+            "FN": 74,
+            "precision": 0.9915966386554622,
+            "recall": 0.6145833333333334,
+            "F1": 0.7588424437299035
+          },
+          {
+            "class_id": 1,
+            "class_name": "gloves",
+            "support": 163,
+            "TP": 35,
+            "FP": 1,
+            "FN": 128,
+            "precision": 0.9722222222222222,
+            "recall": 0.2147239263803681,
+            "F1": 0.35175879396984927
+          },
+          {
+            "class_id": 2,
+            "class_name": "vest",
+            "support": 178,
+            "TP": 128,
+            "FP": 8,
+            "FN": 50,
+            "precision": 0.9411764705882353,
+            "recall": 0.7191011235955056,
+            "F1": 0.8152866242038217
+          },
+          {
+            "class_id": 3,
+            "class_name": "boots",
+            "support": 211,
+            "TP": 92,
+            "FP": 2,
+            "FN": 119,
+            "precision": 0.9787234042553191,
+            "recall": 0.43601895734597157,
+            "F1": 0.6032786885245902
+          },
+          {
+            "class_id": 4,
+            "class_name": "goggles",
+            "support": 52,
+            "TP": 0,
+            "FP": 0,
+            "FN": 52,
+            "precision": null,
+            "recall": 0.0,
+            "F1": 0.0
+          },
+          {
+            "class_id": 5,
+            "class_name": "none",
+            "support": 65,
+            "TP": 12,
+            "FP": 3,
+            "FN": 53,
+            "precision": 0.8,
+            "recall": 0.18461538461538463,
+            "F1": 0.3
+          },
+          {
+            "class_id": 6,
+            "class_name": "Person",
+            "support": 236,
+            "TP": 117,
+            "FP": 6,
+            "FN": 119,
+            "precision": 0.9512195121951219,
+            "recall": 0.4957627118644068,
+            "F1": 0.6518105849582173
+          },
+          {
+            "class_id": 7,
+            "class_name": "no_helmet",
+            "support": 40,
+            "TP": 0,
+            "FP": 0,
+            "FN": 40,
+            "precision": null,
+            "recall": 0.0,
+            "F1": 0.0
+          },
+          {
+            "class_id": 8,
+            "class_name": "no_goggle",
+            "support": 33,
+            "TP": 0,
+            "FP": 0,
+            "FN": 33,
+            "precision": null,
+            "recall": 0.0,
+            "F1": 0.0
+          },
+          {
+            "class_id": 9,
+            "class_name": "no_gloves",
+            "support": 58,
+            "TP": 0,
+            "FP": 0,
+            "FN": 58,
+            "precision": null,
+            "recall": 0.0,
+            "F1": 0.0
+          },
+          {
+            "class_id": 10,
+            "class_name": "no_boots",
+            "support": 23,
+            "TP": 0,
+            "FP": 0,
+            "FN": 23,
+            "precision": null,
+            "recall": 0.0,
+            "F1": 0.0
+          }
+        ],
+        "micro": {
+          "TP": 502,
+          "FP": 21,
+          "FN": 749,
+          "precision": 0.9598470363288719,
+          "recall": 0.4012789768185452,
+          "F1": 0.5659526493799324
+        }
+      }
+    ],
+    "native_AP": {
+      "mAP50": 0.5364115235515338,
+      "mAP50_95": 0.26541016823393954,
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "helmet",
+          "AP50": 0.9199283290075362,
+          "AP50_95": 0.496490001789805
+        },
+        {
+          "class_id": 1,
+          "class_name": "gloves",
+          "AP50": 0.7319715908462621,
+          "AP50_95": 0.34093798824395927
+        },
+        {
+          "class_id": 2,
+          "class_name": "vest",
+          "AP50": 0.8871363833152217,
+          "AP50_95": 0.5546730809254268
+        },
+        {
+          "class_id": 3,
+          "class_name": "boots",
+          "AP50": 0.6982273562338468,
+          "AP50_95": 0.37571109196796515
+        },
+        {
+          "class_id": 4,
+          "class_name": "goggles",
+          "AP50": 0.7306801640107108,
+          "AP50_95": 0.28957997199555324
+        },
+        {
+          "class_id": 5,
+          "class_name": "none",
+          "AP50": 0.4607366412751062,
+          "AP50_95": 0.16754879813686224
+        },
+        {
+          "class_id": 6,
+          "class_name": "Person",
+          "AP50": 0.8309996883763164,
+          "AP50_95": 0.5046464990699302
+        },
+        {
+          "class_id": 7,
+          "class_name": "no_helmet",
+          "AP50": 0.18978581028720992,
+          "AP50_95": 0.05566125505294496
+        },
+        {
+          "class_id": 8,
+          "class_name": "no_goggle",
+          "AP50": 0.2697918182664217,
+          "AP50_95": 0.09340803047961796
+        },
+        {
+          "class_id": 9,
+          "class_name": "no_gloves",
+          "AP50": 0.09325439389447432,
+          "AP50_95": 0.02422641578977755
+        },
+        {
+          "class_id": 10,
+          "class_name": "no_boots",
+          "AP50": 0.08801458355376574,
+          "AP50_95": 0.016628717121492158
+        }
+      ],
+      "not_independently_recalculated": true
+    },
+    "ROS_replay": {
+      "valid_images": 12,
+      "invalid_messages": 1,
+      "detections_delivered": 78,
+      "predict_synchronized_wall_s": {
+        "min": 0.008741734999603068,
+        "mean": 0.011042842416751833,
+        "max": 0.013303317999998399
+      },
+      "scope": "Twelve retained test images replayed through ROS2 with fresh inference and one rejected encoding; not a new test set, camera run, calibrated 3D pose or model benchmark."
+    }
+  },
+  "method": "Independent file/RGB/label and greedy matching audit; does not import executor modules, load model weights or execute inference/training. Native AP checked for internal consistency only.",
+  "source_sha256": {
+    "attempts/20261019T004800Z_train/dataset.yaml": "f332036f6d46871479d0be47530ada5cc0414a9c5ab0bc01c7d335f205274cf6",
+    "attempts/20261019T004800Z_train/epoch_timings.json": "6a4942de0d43c638d810fe3c3f15199bd6f19b979103b0f517f4396da9a800d9",
+    "attempts/20261019T004800Z_train/execution.json": "3911c413683faf302ed026449cd7254c188ffa7f2ea0720741c4e7f1ed360f1c",
+    "attempts/20261019T004800Z_train/model_training_structure.json": "0616b6cf294ab56bcae9c0ec5c0f7afba14daa9b8512014540257292d06329a7",
+    "attempts/20261019T004800Z_train/protocol.json": "e7c86eddf10a27eeb5db40db597f6e02cedbc814fe4b609df182b3a6fdb9d463",
+    "attempts/20261019T004800Z_train/requested_train_args.json": "53b78051bdccef4126523b178fa6e73d1a18fe10a6ad721486848a34baecb138",
+    "attempts/20261019T004800Z_train/scripts/assemble_offline_manifest.py": "08690b80d6efec9a08d4b49f02d78c39f63ebc588db97ba5433d6e2da3e4cc5b",
+    "attempts/20261019T004800Z_train/scripts/count_detections.py": "09a76b129e70a1c41ff321929217e67a6f07fc58d59efea6d2e1e6ababddf039",
+    "attempts/20261019T004800Z_train/scripts/fetch_assets.py": "6e1230c430020c0940291d66f213198a47cb532a8d7ee279a5636dd2af44f6af",
+    "attempts/20261019T004800Z_train/scripts/fetch_python_wheels.py": "3aafb12bbeceff8fcdc6baf242d6417c3b0774e902125e2a5ab8a2686ceca464",
+    "attempts/20261019T004800Z_train/scripts/fetch_torch_segmented.py": "86725a8be0018c21df72218280f6143edbe511a206f621ff9ff313e9e1a6bd9e",
+    "attempts/20261019T004800Z_train/scripts/finish_runtime.py": "874d770544d7a57faaa140fd03fb054189f8068d6416655dfe45fb08a03f604e",
+    "attempts/20261019T004800Z_train/scripts/install_preserved_gpu.py": "4d002764efcee34b84c2fc807a8b0d94924822a090d110e6c6ad1f692c5c1cbe",
+    "attempts/20261019T004800Z_train/scripts/inventory_dataset.py": "a1ca2c8bb6ddcc49dffb0478bd874bf5ad838be0b5f3cc07020bd86d81ada842",
+    "attempts/20261019T004800Z_train/scripts/prefetch_torch.py": "15a959f498c125a03f41661d477250fedba26afbec0022e3dd3421e1ee6557a9",
+    "attempts/20261019T004800Z_train/scripts/prepare_font.py": "4f4bfd008db950446f489031abf50db014df76698b27dcc62bbe966b2c0c02f2",
+    "attempts/20261019T004800Z_train/scripts/prepare_wheelhouse.py": "7b7fc09122311e5843f2c37d4a10dd5f0bff450103ce3cc1e705a0fb584fb20d",
+    "attempts/20261019T004800Z_train/scripts/probe_runtime.py": "f03316517753c410b54ba85a8fd4ecbdfd096ffe2d0d6ba9f42aaf2ad41edc46",
+    "attempts/20261019T004800Z_train/scripts/relocate_archive.py": "1c24520a64a9e8555ee91d56360faa83f418cf0611a47a0ad98b398f751cac4b",
+    "attempts/20261019T004800Z_train/scripts/resume_runtime.py": "880507b502db5f506260fe3bab9d43c014746348702922de5869080c82b55b99",
+    "attempts/20261019T004800Z_train/scripts/run_detection.py": "0c793e3662c2dcd31356e68ac7af30e7167690253c99ad7c3aef8c9b07504774",
+    "attempts/20261019T004800Z_train/scripts/select_dataset.py": "4e7378841a6bac75e731187520afa297bb240b27d8984148759b7ae1dc468041",
+    "attempts/20261019T004800Z_train/scripts/setup_runtime.py": "fdf4e33cafb5ccbf7cb788011f1fed52f625a2e8f7217e08411c4cf2832640d5",
+    "attempts/20261019T004800Z_train/scripts/stop_prefetch.py": "c764e4a32c4a2c6aff6e08b4fa81d3b6a1412a3f76b8d76ed60a1de40772c803",
+    "attempts/20261019T004800Z_train/scripts/summarize_detection.py": "ea35b4c24efc9db89a3fc023794333cade0a25c7a93d61625e372b8e18314a50",
+    "attempts/20261019T004800Z_train/scripts/validate_runtime_dependencies.py": "a61f93a97cb36598d5e6c2f0d7170dcf910d407de6b58f0fe84e157828dc49bf",
+    "attempts/20261019T004800Z_train/scripts/verify_detection_artifacts.py": "84d6f363ef17a8e735bf3b131c88122bf07d8e5095a18811874103b43dc29602",
+    "attempts/20261019T004800Z_train/training/args.yaml": "aaa1d2ed3fc0c4d63b553b6f0cfc370f81b3099dc5f8b6291337f0720b00ea62",
+    "attempts/20261019T004800Z_train/training/results.csv": "8775b4e602f21d17a7dadcbc7c2b1bc90bfa4bdbed10a4ebbd1843b4072ecbbe",
+    "attempts/20261019T004800Z_train/validation_results.json": "7b8cef854bf82d65ab12832a8b643ba0acb33df32d8da52400b3bb23582d2ec5",
+    "attempts/20261019T005228Z_evaluate/dataset.yaml": "f332036f6d46871479d0be47530ada5cc0414a9c5ab0bc01c7d335f205274cf6",
+    "attempts/20261019T005228Z_evaluate/execution.json": "e2780cbb5c5d015393f257c363c7eae1859ae72a5e5b52cacb4986e9c867d309",
+    "attempts/20261019T005228Z_evaluate/native_test_metrics.json": "8b966602706a1a3dd08fe837eef566ad272ca7291fe154696571171b0c5e9d28",
+    "attempts/20261019T005228Z_evaluate/predictions_test.jsonl": "ac1d55d572b428094cd670e5946062fd5bc780ec386fe6e14892a6a03aa2b119",
+    "attempts/20261019T005228Z_evaluate/protocol.json": "e7c86eddf10a27eeb5db40db597f6e02cedbc814fe4b609df182b3a6fdb9d463",
+    "attempts/20261019T005228Z_evaluate/requested_eval_args.json": "424def22683184b703cfbc2dce7ae397e88ce7d77799b9a3ce0baf63b3113325",
+    "attempts/20261019T005228Z_evaluate/scripts/assemble_offline_manifest.py": "08690b80d6efec9a08d4b49f02d78c39f63ebc588db97ba5433d6e2da3e4cc5b",
+    "attempts/20261019T005228Z_evaluate/scripts/count_detections.py": "09a76b129e70a1c41ff321929217e67a6f07fc58d59efea6d2e1e6ababddf039",
+    "attempts/20261019T005228Z_evaluate/scripts/fetch_assets.py": "6e1230c430020c0940291d66f213198a47cb532a8d7ee279a5636dd2af44f6af",
+    "attempts/20261019T005228Z_evaluate/scripts/fetch_python_wheels.py": "3aafb12bbeceff8fcdc6baf242d6417c3b0774e902125e2a5ab8a2686ceca464",
+    "attempts/20261019T005228Z_evaluate/scripts/fetch_torch_segmented.py": "86725a8be0018c21df72218280f6143edbe511a206f621ff9ff313e9e1a6bd9e",
+    "attempts/20261019T005228Z_evaluate/scripts/finish_runtime.py": "874d770544d7a57faaa140fd03fb054189f8068d6416655dfe45fb08a03f604e",
+    "attempts/20261019T005228Z_evaluate/scripts/install_preserved_gpu.py": "4d002764efcee34b84c2fc807a8b0d94924822a090d110e6c6ad1f692c5c1cbe",
+    "attempts/20261019T005228Z_evaluate/scripts/inventory_dataset.py": "a1ca2c8bb6ddcc49dffb0478bd874bf5ad838be0b5f3cc07020bd86d81ada842",
+    "attempts/20261019T005228Z_evaluate/scripts/prefetch_torch.py": "15a959f498c125a03f41661d477250fedba26afbec0022e3dd3421e1ee6557a9",
+    "attempts/20261019T005228Z_evaluate/scripts/prepare_font.py": "4f4bfd008db950446f489031abf50db014df76698b27dcc62bbe966b2c0c02f2",
+    "attempts/20261019T005228Z_evaluate/scripts/prepare_wheelhouse.py": "7b7fc09122311e5843f2c37d4a10dd5f0bff450103ce3cc1e705a0fb584fb20d",
+    "attempts/20261019T005228Z_evaluate/scripts/probe_runtime.py": "f03316517753c410b54ba85a8fd4ecbdfd096ffe2d0d6ba9f42aaf2ad41edc46",
+    "attempts/20261019T005228Z_evaluate/scripts/relocate_archive.py": "1c24520a64a9e8555ee91d56360faa83f418cf0611a47a0ad98b398f751cac4b",
+    "attempts/20261019T005228Z_evaluate/scripts/resume_runtime.py": "880507b502db5f506260fe3bab9d43c014746348702922de5869080c82b55b99",
+    "attempts/20261019T005228Z_evaluate/scripts/run_detection.py": "0c793e3662c2dcd31356e68ac7af30e7167690253c99ad7c3aef8c9b07504774",
+    "attempts/20261019T005228Z_evaluate/scripts/select_dataset.py": "4e7378841a6bac75e731187520afa297bb240b27d8984148759b7ae1dc468041",
+    "attempts/20261019T005228Z_evaluate/scripts/setup_runtime.py": "fdf4e33cafb5ccbf7cb788011f1fed52f625a2e8f7217e08411c4cf2832640d5",
+    "attempts/20261019T005228Z_evaluate/scripts/stop_prefetch.py": "c764e4a32c4a2c6aff6e08b4fa81d3b6a1412a3f76b8d76ed60a1de40772c803",
+    "attempts/20261019T005228Z_evaluate/scripts/summarize_detection.py": "ea35b4c24efc9db89a3fc023794333cade0a25c7a93d61625e372b8e18314a50",
+    "attempts/20261019T005228Z_evaluate/scripts/validate_runtime_dependencies.py": "a61f93a97cb36598d5e6c2f0d7170dcf910d407de6b58f0fe84e157828dc49bf",
+    "attempts/20261019T005228Z_evaluate/scripts/verify_detection_artifacts.py": "b1b7f4539259260e1ad0e86363e785411413d3524d965bcf2a58b04dc74e746f",
+    "audit_data_similarity.py": "26a9c9704eb22839ac70ea9a57011242157635a6f3cd6612f75e140aa4d74438",
+    "audit_detection.py": "a9656cbe1b82d0f299599058d81a7e80af90077de21c09a1017ffa7741822f56",
+    "datasets/selected.yaml": "f332036f6d46871479d0be47530ada5cc0414a9c5ab0bc01c7d335f205274cf6",
+    "datasets/test.txt": "4764e600076b1a6133dc4b59e0ac2a2a15f0a8ba52a2307f9aecf3da5e6966d3",
+    "datasets/train.txt": "476d7e400181973b63ca377b423606e99ba6d5f2552866e77213c8b94308350b",
+    "datasets/val.txt": "1072604183c7859a7035a66d3f71aadf16db5e6b3cc59444e715110e29aa874a",
+    "fontes/Aula6-1-nota-consultada.md.txt": "8fcb36109f14f7db87038e087066b40eb68c5d15ad549b48f30b16e91f1b9399",
+    "fontes/Aula6-2-nota-consultada.md.txt": "bcb1c1a508adc69664cdc01f1bb43624f02152fd8e1649251a3bc66eb39b5b5e",
+    "fontes/FONTES_OFICIAIS.json": "7692608389ea905b68a0620b817d539d41dd1cb9029ff9312b8a7202cce6fb30",
+    "fontes/SRI6-pagina-018.png": "65bfa084364e34496b030fef513c66003f5f4db12e09a58a83baf326d448380c",
+    "fontes/SRI6-pagina-018.txt": "84088558af323724060a5150ddc87af2ab29ad4d33bf73f6b7115b653200c154",
+    "fontes/SRI6-pagina-019.png": "d894ea176d3c80c568dc5199eaa2e1aa13095b9d0ee8e435edb50c31a506cd78",
+    "fontes/SRI6-pagina-019.txt": "a6be501f094c01f7cb74fa7092ce84d1d4afe199862deaf3a4c3810ef007851c",
+    "fontes/SRI6-pagina-020.png": "c490e7f86cdd6b79aff0f3be944e513897d6118a3e05ef1e18daaf8ab7955c72",
+    "fontes/SRI6-pagina-020.txt": "5f0bbe492888755ecde61fccc6eb38cb6ebf8d3855ce24cd0b6fbc94b41c2160",
+    "METODO_E_CRITERIOS.md": "2105ef984b58e657309e95b1bbd1041c083eaef91e436c105e97cef96eccdca5",
+    "models/fine_tuned_best.pt": "68770796523e4048db953e429b666ceada66f6363c4293d56a0f82cf8ca58456",
+    "models/fine_tuned_last.pt": "56eee9e0c4fbb0a473f35af59062030d17412696d3198ce8c369d1059eca4cd2",
+    "models/yolo12n.pt": "419ff3dca37d69bacc93a50fa0c186a1c6f9fe62fae0f108b0872829689e9ca6",
+    "README_EXECUCAO.md": "78f0aa0d350ada280e4fb15c7a8b601d782ab62ebaa5f69118f888c6a2d5f846",
+    "resultados/audit_label_duplicates.json": "fa7b41d7de05d89a72e5aade326ca1d29318763ef0c2a96d4b11b72cb25d4b2a",
+    "resultados/audit_perceptual_candidates_d16.json": "e35b0ac48d749c0b0d7c76aaaea9cb7b9880f45de6f1694d3449c5f4bda511db",
+    "resultados/audit_perceptual_review.json": "b0858c0c8a280a6c8a327d927f55369cd34024717ef378d0c809d411821f50ec",
+    "resultados/contagens/associations.jsonl": "023d49290f83bbd0547f940a24c75e94e1b793d766e5fd44ab5ec0cbbc90e306",
+    "resultados/contagens/metrics.json": "13b27bc79f6d597ed381c273188d63b1c5b1877b7a0fd6fb18851b80ad5b8aff",
+    "resultados/dataset_exclusions.json": "08656ac9f63e153821fca7963ba2840982a2bb79fe2ecda4e6e47f479576e3ca",
+    "resultados/dataset_inventory_original.json": "c132df78c2b78ed378734493656980ff661ad19a3454816e33234fead83c9e91",
+    "resultados/dataset_manifest_selected.json": "6382fd55bbf9b2f23434cf167f2155a0eeaeb246581ae6c23a6f4f8cf5fa553c",
+    "resultados/download_manifest.json": "dd7dcfced3cb26660013ba955a00a3d50dbc506c5eb314cd3dbd22a0a017eeed",
+    "resultados/environment_ready.json": "8850859818ae1c3c2891d524337867b67755dedd7f4e603f08f0a6eed8568948",
+    "resultados/evaluation_selection.json": "e4a33231b9e786de57bd4e60816e4d436b01702624adb263d6ef0c3aa356ccfa",
+    "resultados/predeclared_protocol.json": "e7c86eddf10a27eeb5db40db597f6e02cedbc814fe4b609df182b3a6fdb9d463",
+    "resultados/provenance_checks.json": "3af73e478c0629fa29a6cb741e1e011ef2ffad90444ac8f1f5c00a8a8fac1307",
+    "resultados/runtime_dependency_validation.json": "460335231cfd0fc88a7dad68199380de35ac34c7f7d09aaf13d453730c835997",
+    "resultados/runtime_requirements_lock.txt": "a3a565628a232f3bc222a4263552019c4c2f29b582238a408f6a72a7c951df48",
+    "resultados/training_selection.json": "a6ca858d3b55194125d36258826f2127059b3f3da8e542fff76eec60de3f3edb",
+    "ros/attempts/20261019T005304Z/annotated_01.jpg": "45623e3be78ca39c57ad1cc101ca09bbcb3f6ca8d4be0d810a01e0d03355b40f",
+    "ros/attempts/20261019T005304Z/annotated_02.jpg": "9106f28932d5982fdc480fea6d6f8c3098038c2dd9d52cc9a35b225592001137",
+    "ros/attempts/20261019T005304Z/annotated_03.jpg": "8373b5fe6bd59e217ab9c881bdc0ea31f10286ec639f5d9ce1409b8b6c3eee3d",
+    "ros/attempts/20261019T005304Z/annotated_04.jpg": "7bc23fee0d60e6d9554768516a76d1ffa671b3212c8975d6ba454dd939cbc021",
+    "ros/attempts/20261019T005304Z/annotated_05.jpg": "f1527914d24f1be0af8a5ef75d6830779d2cd1fccf6ca3ad2b0ffa03e56ffa91",
+    "ros/attempts/20261019T005304Z/annotated_06.jpg": "e0ad0ab9edf97e6b9797711939853a005d8be450b89e42c79e5c69d76034a6c9",
+    "ros/attempts/20261019T005304Z/annotated_07.jpg": "971b70142230879d3506815e6f6d3d7a1de893d871bde3d5d5985ff9bb8dca10",
+    "ros/attempts/20261019T005304Z/annotated_08.jpg": "d74f30e9b990e708ccb633bcdc7f52c2ce5f684139f3d4a7e817e5c8506686c8",
+    "ros/attempts/20261019T005304Z/annotated_09.jpg": "9d44d7ee0e601a101004e56e952579cc8cee5422570c3ea79d2e7c6432f337c4",
+    "ros/attempts/20261019T005304Z/annotated_10.jpg": "ac8e1aba182bbf48b19b5aa1a565a1219bf66c788e1085871cb59b507de8a77c",
+    "ros/attempts/20261019T005304Z/annotated_11.jpg": "6d77058a1a9f8f6ee8ffd73d92b79288f05adc58fa2a8574b62dcb7fc3224ec7",
+    "ros/attempts/20261019T005304Z/annotated_12.jpg": "40d404796fabff90406cb98e975a809cb25f0959ca6c998455e3a133b938b94f",
+    "ros/attempts/20261019T005304Z/detector.jsonl": "bdedde5d537968cf8c215b35b5c03cb5a04b18feaa970134aab82f55d4a4387e",
+    "ros/attempts/20261019T005304Z/detector.log": "92b689ad4b3b867a68db0ef63e8d04f47d15a8133d2b3190179b0018dafa4a92",
+    "ros/attempts/20261019T005304Z/execution.json": "5237b84975a84c3395e5fc336ce815d4db93f0d6594f7be5db3e7c41c9883970",
+    "ros/attempts/20261019T005304Z/observed.json": "d5536f3aa2218b6377fbaff31ff9c137ea93e7180a75f70919b49430dba2e53a",
+    "ros/attempts/20261019T005304Z/observer.jsonl": "b14be4c49e2c78881c1331b0d9b66ed9d7b631773298385bdb3bdf408a9e7066",
+    "ros/attempts/20261019T005304Z/observer.log": "79626460801cbd875ff1495ca58511e22ea4957d0ed4f97234fe8066d7b7dcf5",
+    "ros/attempts/20261019T005304Z/published.json": "6dd18ac303fa6b7046d7052185326ed7cc62b018c14dbab83b438d69de742920",
+    "ros/attempts/20261019T005304Z/publisher.jsonl": "c8010a761f483ff9d343cb113057f6e0ff73c96fee260c44c72f12019b8b9b3c",
+    "ros/attempts/20261019T005304Z/publisher.log": "631098b0cdb8b841af6b8498bd3125ff3f512feeaa76d7651fbf105ce490a9ca",
+    "ros/attempts/20261019T005304Z/replay_nodes.py": "18b4903ea7af9392a78aa9b4274e5c54dcc1f7a5900d7e8b305c6c0da58ced81",
+    "ros/attempts/20261019T005304Z/run_replay.py": "539d8d1dd231aaf8684f1063058bb6051272ad8aca2837ca1ac5d7b5c6e4b97e",
+    "ros/attempts/20261019T005304Z/selection.json": "ab19239a5d342000bcf6e9c4acc7ebeb38a51edfefd7ee9a3ba921b9e01de3e2",
+    "ros/attempts/20261019T005304Z/verification.json": "8df07c7bd4781510a01459572a1e6b090d30b7cf946b651063e43b1ff7b3b0c3",
+    "ros/selected_run.json": "9e496888a3ccf97041b2a796b92d5977cbba785a4fe03822bca3552eaba11727",
+    "ros/selection.json": "ab19239a5d342000bcf6e9c4acc7ebeb38a51edfefd7ee9a3ba921b9e01de3e2",
+    "visuais/amostra_teste.png": "ad2403fd05123493b4483d172aff555e223fa8b3cb9277b2343a9f75a9f838a8",
+    "visuais/curvas_treino.png": "e6f9835c9f0bd4a39b290a18b1f47ba5541965e0700ee7213e3083c99b7cf298",
+    "visuais/generate_figures.py": "6128108def0bddf2f009cb299c4e2e3e2dc405606f230cf55b7cf928d24e3e0e",
+    "visuais/metricas_teste.png": "8f8a1e0b669391fdf889a1b6693bfba2377ccadf30b48eef83662f39f6b68ac9",
+    "visuais/proveniencia_figuras.json": "d8effe37f8fb0a644b1602489faaa71f3257dc2ea421e737d582ef6e8009afe1"
+  },
+  "audit_script_sha256": "a9656cbe1b82d0f299599058d81a7e80af90077de21c09a1017ffa7741822f56"
+}

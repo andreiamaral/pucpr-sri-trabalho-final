@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-10-19T00:00:36.292280+00:00",
+  "operation": "Hard-links to complete ZIP-format wheels downloaded by this task; no processes stopped, no original removed",
+  "wheels": [
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-2w3einra/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl",
+      "size_bytes": 267506905,
+      "sha256": "4376c11ad263152bd50ea295c05370360776f8c3427b30991df774f9fb26c450"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-5tr1e7s5/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "size_bytes": 193118695,
+      "sha256": "4d2dd21ec0b88cf61b62e6b43564355e5222e4a3fb394cac0db101f2dd0d4f74"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-86r5mdya/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "size_bytes": 954765,
+      "sha256": "adade8dcbd0edf427b7204d480d6066d33902cab2a4707dcfc48a2d0fd44ab90"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-_e5i_q7n/nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "size_bytes": 10248621,
+      "sha256": "ea0cb07ebda26bb9b29ba82cda34849e73c166c18162d3913575b0c9db9a6182"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-fb3ex1n2/nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "size_bytes": 88040029,
+      "sha256": "a7756528852ef889772a84c6cd89d41dfa74667e24cca16bb31f8f061e3e9994"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-gmqzebk7/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "size_bytes": 288216466,
+      "sha256": "1ec05d76bbbd8b61b06a80e1eaf8cf4959c3d4ce8e711b65ebd0443bb0ebb13b"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-jmthcnv6/nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_x86_64.whl",
+      "size_bytes": 706758467,
+      "sha256": "949452be657fa16687d0930933f032835951ef0892b37d2d53824d1a84dc97a8"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-mfpix5gw/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl",
+      "size_bytes": 594346921,
+      "sha256": "8ac4e771d5a348c551b2a426eda6193c19aa630236b418086020df5ba9667142"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-z5wy6bkw/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl",
+      "size_bytes": 63619976,
+      "sha256": "b32331d4f4df5d6eefa0554c565b626c7216f87a06a4f56fab27c3b68a830ec9"
+    },
+    {
+      "source": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-zw6jzren/nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl",
+      "preserved_path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/wheelhouse/nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl",
+      "size_bytes": 287193691,
+      "sha256": "f1bb701d6b930d5a7cea44c19ceb973311500847f81b634d802b7b539dc55623"
+    }
+  ],
+  "partials_not_selected": [
+    {
+      "path": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/tmp/pip-unpack-av9896ae/nvidia_nccl_cu12-2.27.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "size_bytes": 110346240
+    }
+  ]
+}

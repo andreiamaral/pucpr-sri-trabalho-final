@@ -1,0 +1,15 @@
+Defuzzificação
+
+Traduzindo Palavras de Volta para Números
+
+Após a máquina de inferência avaliar todas as regras, teremos uma 
+conclusão fuzzy (uma área formada pela combinação das regras 
+ativadas).
+
+A Defuzzificação calcula um número "crisp" (exato) a partir dessa 
+conclusão. O método mais comum é o Centroide (ou centro de 
+gravidade) da área resultante.
+
+O objetivo: Transformar a conclusão "vá com uma velocidade entre 
+LENTA e MÉDIA" em um comando numérico como "velocidade = 0.8 
+m/s".

@@ -1,0 +1,24 @@
+{
+  "prefix": "/home/andre/puc_simulators/a06_yolo_runtime_20261018",
+  "venv": "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv",
+  "commands": [
+    {
+      "command": [
+        "/home/andre/puc_simulators/a06_yolo_runtime_20261018/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--report",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/deteccao_objetos_2026-10-18/resultados/setup/torch_install_report.json",
+        "torch==2.9.1",
+        "torchvision==0.24.1",
+        "--index-url",
+        "https://download.pytorch.org/whl/cu128"
+      ],
+      "started_utc": "2026-10-18T23:39:13.628073+00:00",
+      "returncode": -15,
+      "elapsed_s": 2124.828989982605
+    }
+  ]
+}

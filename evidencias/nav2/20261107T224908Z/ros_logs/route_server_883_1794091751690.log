@@ -1,0 +1,20 @@
+[INFO] [1794091751.756428715] [route_server]: 
+	route_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794091752.133750596] [route_server]: Configuring
+[INFO] [1794091752.175893419] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[INFO] [1794091752.175931471] [route_server]: Configuring geojson graph file loader
+[INFO] [1794091752.175937409] [route_server]: No graph file provided to load yet.
+[INFO] [1794091752.189084291] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[INFO] [1794091752.189122728] [route_server]: Configuring distance scorer.
+[INFO] [1794091752.189264451] [route_server]: Created edge cost function plugin DynamicEdgesScorer of type nav2_route::DynamicEdgesScorer
+[INFO] [1794091752.189268940] [route_server]: Configuring adjust edges scorer.
+[INFO] [1794091752.202469078] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[INFO] [1794091752.202503208] [route_server]: Configuring Adjust speed limit operation.
+[INFO] [1794091752.203131191] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[INFO] [1794091752.203139897] [route_server]: Configuring Rerouting service operation.
+[INFO] [1794091878.786427164] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794091878.786513207] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[INFO] [1794091878.786618964] [route_server]: Cleaning up
+[INFO] [1794091878.816081721] [route_server]: Destroying bond (route_server) to lifecycle manager.

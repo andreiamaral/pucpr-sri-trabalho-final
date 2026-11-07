@@ -1,0 +1,15 @@
+Controle Fuzzy
+
+Além do Preto e Branco (0 ou 1)
+
+A lógica clássica é binária: algo é VERDADEIRO ou 
+FALSO. Uma porta está ABERTA ou FECHADA.
+
+A Lógica Fuzzy (ou Difusa) trabalha com graus de 
+verdade. Ela permite que algo seja "meio verdadeiro" ou 
+"parcialmente aberto".
+ Pergunta Clássica: A temperatura de 25°C é "Quente"? 
+Resposta: Falso.
+ Pergunta Fuzzy: Qual o grau de pertinência da temperatura 
+25°C ao conjunto "Quente"? Resposta: Talvez 0.6 (60% 
+quente).

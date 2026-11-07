@@ -1,0 +1,44 @@
+{
+  "all_passed": false,
+  "failure": "goal_rejected",
+  "started_at_utc": "2026-11-07T22:51:42.747904+00:00",
+  "config": {
+    "frame": "map",
+    "initial_pose": [
+      -1.5,
+      -1.5,
+      0.0
+    ],
+    "goals": [
+      [
+        1.5,
+        -1.5,
+        0.0
+      ],
+      [
+        1.5,
+        1.5,
+        1.5707963267948966
+      ],
+      [
+        -1.5,
+        1.5,
+        3.141592653589793
+      ],
+      [
+        -1.5,
+        -1.5,
+        -1.5707963267948966
+      ]
+    ],
+    "arrival_tolerance_m": 0.22,
+    "pose_max_age_wall_s": 1.0,
+    "startup_timeout_wall_s": 120.0,
+    "goal_timeout_wall_s": 180.0
+  },
+  "goals": [],
+  "odom_samples": 20,
+  "truth_samples": 0,
+  "tf_lookups_unavailable": 0,
+  "scope": "Gazebo/ROS 2/Nav2; odometry transformed to map at acquisition timestamp; no physical hardware."
+}

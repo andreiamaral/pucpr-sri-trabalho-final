@@ -1,0 +1,147 @@
+---
+tipo: nota-de-aula
+disciplina: Sistemas Robóticos Inteligentes
+aula: "6-2"
+fonte_video: "Aula PPGIa - 6 -2.mp4"
+duracao: "01:05:32"
+consulta: 2026-10-12
+cobertura_audio: "áudio integralmente processado por transcrição automática; texto integralmente lido"
+cobertura_visual: "amostrada; 66 quadros regulares inspecionados pelo agente responsável, 179 cenas por mudança consultadas em 9 folhas e 8 quadros ampliados nesta síntese"
+tags: [mestrado, robotica, ROS2, visao-computacional, YOLO, dataset]
+---
+
+# Aula 6-2 — Treinamento YOLO e dataset Roboflow
+
+## Propósito e resultado da demonstração
+
+Construir um detector de objetos customizados: coletar imagens da webcam via ROS 2, anotar **Chave** e **Tomada**, organizar treino/validação/teste, treinar com Ultralytics/YOLO, examinar métricas e inserir o modelo resultante no fluxo de imagens do ROS/RViz. A demonstração deixa visível que a facilidade de chamar a API de treinamento não elimina o trabalho de criar um dataset representativo.
+
+O conjunto criado contém **42 imagens**, embora a fala o arredonde em alguns momentos para cerca de 50. São imagens de uma mesma webcam e de um ambiente praticamente fixo. Depois de resultados iniciais ruins, o docente aumenta o treinamento para 100 e depois 500 épocas; a demonstração final reconhece os objetos em algumas posições, mas ainda sofre com o fundo da cadeira e a iluminação. Isso é resultado didático local, sem evidência de desempenho geral em uma aplicação comercial.
+
+## Modelo, arquitetura e reaproveitamento de conhecimento
+
+- A documentação da Ultralytics e o repositório/artigo do YOLO12 são explorados durante a aula. As variantes N/L/X aparecem na discussão do compromisso entre desempenho e custo de processamento; o modelo X é descrito como mais exigente em memória.
+- A explicação conceitual percorre camadas convolucionais, extração de características, pesos ajustados no treinamento e a etapa final de identificação das classes. Treinar todos os pesos de uma rede grande exige mais dados e processamento; reaproveitar uma rede existente é apresentado como alternativa prática.
+- A fala explica *transfer learning/fine-tuning* como reaproveitamento do extrator e retreinamento da parte final. **Essa é uma simplificação da exposição, e não uma comprovação das camadas efetivamente congeladas nesta execução.** O trecho de código observado usa `YOLO('yolo12n.yaml')`; não mostra uma configuração `freeze` nem prova, sozinho, carregamento de pesos pré-treinados. A distinção entre configurar uma arquitetura por YAML e carregar pesos `.pt` deve ser preservada ao reproduzir o estudo.
+- Para classes já contempladas pelo modelo de exemplo associado ao COCO, como pessoa ou maçã, a aula propõe primeiro tentar a inferência disponível; para classes específicas do projeto, preparar os dados próprios.
+- Comentário aplicado: câmeras IP também podem servir como entrada de inferência. São mencionados detecção de gato em câmera de monitoramento, localização de AGV por câmeras de fábrica, contagem de pessoas e contagem de animais por drone. Na contagem, o docente destaca a dificuldade de não contar novamente a mesma entidade.
+
+## Coleta de imagens com ROS 2
+
+1. Abrir a webcam por um nó ROS e visualizar o tópico de imagem no RViz.
+2. Assinar o tópico `image_raw`, mantendo a imagem mais recente no callback.
+3. Converter `sensor_msgs/msg/Image` para a representação OpenCV com `CvBridge`.
+4. Usar um timer para salvar imagens no diretório do dataset. O intervalo começa em cinco segundos e é reduzido para dois segundos para acelerar a demonstração.
+5. Mover a ferramenta em diferentes posições e orientações; tentar incluir variações que a distingam do fundo, sobretudo porque parte da chave é escura.
+
+O código exibido contém `QoSProfile`, confiabilidade `BEST_EFFORT`, histórico `KEEP_LAST`, profundidade 5, uma assinatura de `Image` e um timer com `self.create_timer(self.period, self.cb_timer)`. Isso documenta a estrutura do coletor; a aula não fornece aqui uma especificação completa de aquisição robusta.
+
+Um assistente de código é usado para gerar esse exemplo. O docente recomenda compreender callbacks e o funcionamento do ROS antes de depender da geração automática; o trecho produzido é analisado em aula antes do uso. A síntese não executou esse coletor.
+
+## Anotação e organização do dataset
+
+- Criar um projeto de **detecção de objetos** no Roboflow, enviar as fotos e desenhar uma caixa delimitadora por objeto.
+- Classes do projeto: `Chave` e `Tomada`. A ferramenta de mão é rotulada genericamente como Chave; o objeto fixo na parede é a Tomada.
+- A anotação é feita manualmente, imagem por imagem. Um erro de classe é identificado e corrigido antes da exportação, mostrando a necessidade de revisar os rótulos.
+- Cada imagem tem um arquivo de labels correspondente; o primeiro campo identifica a classe por índice, seguido das informações normalizadas da caixa. A fala descreve essas coordenadas de modo impreciso: esta nota não transforma essa descrição em uma especificação inequívoca do formato de caixa.
+- Criar/versionar o dataset, definir pré-processamento e exportar em formato YOLO. São discutidas variações e *data augmentation*, por exemplo rotações, para ampliar situações de treinamento; não há prova de uma receita extensa de augmentation aplicada nesta execução.
+- A primeira exportação reúne apenas dados de treino. O docente percebe a falta de validação/teste, retorna à interface e cria uma versão com separação. São mencionadas aproximadamente 26 imagens de treino, 10 de validação e 5 de teste; a contagem exata desse split fica incerta na transcrição. O total de 42 imagens aparece explicitamente na demonstração.
+- O export contém as pastas `train`, `valid`, `test` e `data.yaml`. A tela confirma o vínculo entre caminhos e nomes de classes:
+
+```yaml
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+nc: 2
+names: ['Chave', 'Tomada']
+```
+
+O bloco acima transcreve apenas a configuração técnica relevante. Metadados do workspace, identificadores pessoais e URLs específicas do projeto da conta demonstrada foram omitidos.
+
+O trabalho de anotação é apresentado como um dos maiores custos do projeto. Há uma discussão sobre anotação automática/assistida, colaboração e revisão de labels, incluindo Roboflow e Labelbox; um exemplo de pesquisa sobre boca aberta/fechada para um braço de alimentação ilustra a dificuldade de obter e preparar imagens. Limites gratuitos e preços comentados na aula são históricos e não foram usados como orientação atual de contratação. Nenhum cadastro, upload ou contratação foi realizado nesta consulta.
+
+## API de treino, validação e inferência
+
+O padrão mostrado na tela é:
+
+```python
+from ultralytics import YOLO
+
+model = YOLO('yolo12n.yaml')
+results = model.train(data='Dataset/data.yaml', epochs=100, imgsz=640)
+metrics = model.val()
+results = model('cavalo.jpg')
+results[0].show()
+```
+
+Este é um **trecho exibido na demonstração**, com o caminho/exemplo que ainda estava sendo adaptado ao dataset da aula; não é um script validado para reutilização imediata. O docente corrige o caminho até `data.yaml` da nova pasta e testa depois com imagens de ferramenta. Os parâmetros discutidos incluem número de épocas e resolução da imagem. A fala também explora a escolha da variante do modelo.
+
+As execuções geram diretórios em `runs`, gráficos, configurações, imagens de validação e checkpoints. São diferenciados:
+
+- `best.pt`: checkpoint selecionado pelo melhor resultado de validação durante o treinamento; não necessariamente corresponde à última época.
+- `last.pt`: checkpoint da etapa final executada.
+
+Na demonstração, o `best.pt` é copiado para o exemplo ROS e o caminho do modelo é alterado no launch. O pacote utilizado é apresentado como um exemplo pouco preparado, com travamentos/possíveis problemas de configuração; quando o resultado não aparece no ROS, a inferência é testada diretamente em Python para separar o problema do detector do problema de integração.
+
+## Métricas e evolução dos experimentos
+
+As curvas e a matriz de confusão são examinadas em paralelo ao treinamento. A aula diferencia precisão, recall e F1:
+
+$$P=\frac{TP}{TP+FP},\qquad R=\frac{TP}{TP+FN},\qquad F1=\frac{2PR}{P+R}.$$
+
+As duas primeiras frações são a notação compacta das definições verbais; a fórmula F1 aparece no slide SRI6, p. 20.
+
+| Saída examinada | Pergunta de estudo |
+|---|---|
+| F1 × confidence | Qual limiar de confiança equilibra precisão e recall neste conjunto? |
+| Precision × confidence | Ao aceitar apenas previsões mais confiantes, qual proporção fica correta? |
+| Precision–recall | Qual o compromisso entre cobertura dos objetos e acerto das previsões? |
+| Matriz de confusão | Quais classes são reconhecidas, confundidas ou tratadas como fundo? |
+| Curvas/resultados de treino | O aumento do treinamento melhora a validação ou apenas se ajusta ao conjunto pequeno? |
+
+O slide associa a área sob a curva PR a AP e a média entre classes a mAP. A matriz inclui `background`, que ajuda a visualizar detecções perdidas e falsos positivos; não representa uma terceira classe de ferramenta anotada.
+
+**Sequência observada:**
+
+1. Treino inicial curto: os objetos são confundidos com o fundo e não aparecem satisfatoriamente na inferência.
+2. Teste em Python: também falha, apoiando a hipótese de problema no modelo/dados além da integração ROS.
+3. Treino com 100 épocas: a Tomada melhora; a Chave ainda é difícil de diferenciar do fundo.
+4. Treino com 500 épocas: as curvas/matriz ficam melhores e o detector passa a reconhecer a Chave no teste demonstrado.
+5. Reintrodução no ROS/RViz: o reconhecimento funciona em algumas posições, mas piora junto à cadeira. O docente alerta que mudança de iluminação pode alterar o resultado e levanta a possibilidade de *overfitting* ao pequeno conjunto.
+6. Tentativa de variante X: ocorre problema ao carregar/baixar o modelo, sem comparação final controlada de desempenho entre variantes.
+
+A fala alterna 20/50 épocas ao descrever a primeira tentativa; a captura do código inicial mostra 100 como valor naquele instante. Por isso não se registra uma tabela numérica de experimentos como se fosse um protocolo fixo. Nem um bom gráfico no conjunto pequeno nem o teste com imagem já vista provam generalização; o próprio docente chama atenção para essa limitação.
+
+## Atividades e indicações
+
+- Prática demonstrada: coletar, anotar, dividir e treinar um detector customizado, interpretar as saídas e testá-lo em ROS.
+- Indicações de exploração: tutoriais da Ultralytics/YOLO, escolha de variantes, mais imagens e situações, ferramenta de anotação colaborativa ou assistida e avaliação de overfitting.
+- **Não há tarefa formal confirmada nesta gravação.** Ao encerrar, o docente comenta que não havia deixado tarefa. Não se infere prazo, entrega, rubrica ou atividade concluída pelo usuário.
+
+## Linha do tempo aproximada
+
+| Tempo | Conteúdo |
+|---|---|
+| 00:02–09:19 | Objetivo; documentação YOLO12; arquitetura, pesos e reaproveitamento; classes COCO/customizadas |
+| 09:19–12:57 | Exemplos com câmeras IP, AGV e contagens; dificuldade de duplicar contagens |
+| 12:57–20:46 | Captura da webcam via ROS; callbacks, CvBridge, timer; variações de posição e fundo |
+| 20:46–23:43 | Labels, projeto Roboflow e inclusão de Chave/Tomada |
+| 23:43–33:30 | Anotação manual; ferramentas assistidas, colaboração e custo do dataset |
+| 33:30–39:23 | Correção de label, versionamento/exportação, split treino/validação/teste, YAML |
+| 39:56–46:37 | API de treino, diretórios de resultados, best/last, primeiras métricas |
+| 46:37–52:40 | F1/precision/recall; integração ROS e teste direto em Python |
+| 52:40–59:38 | Treinamento ampliado para 100 e 500 épocas; análise do efeito |
+| 59:38–01:03:24 | Possível overfitting; novo best.pt; reconhecimento no ROS e influência do fundo/luz |
+| 01:03:24–01:05:32 | Tentativa da variante X, limitações e encerramento |
+
+## Fontes, relações e cobertura real
+
+- Vídeo local: `integracao_mestrado/videos/media/Aula PPGIa - 6 -2.mp4`; duração 3932,288 s. Original preservado no ZIP registrado em `inventory.json`.
+- Transcrição bruta: `transcripts/Aula_PPGIa_-_6_-2.json` e `.md`; status `complete`, **125/125 segmentos integralmente lidos** (intervalos 0–39, 40–79 e 80–124). Todos os segmentos produzidos foram consultados, incluindo os trechos repetitivos ou pouco confiáveis.
+- O áudio foi integralmente processado por **OpenAI Whisper base multilingual / faster-whisper / CTranslate2 int8 CPU**, com VAD; isso não equivale a escuta humana ou verificação palavra por palavra. A transcrição bruta foi preservada sem correção silenciosa.
+- Visuais: 66 quadros a cada 60 s, começando em 15 s, examinados nas seis folhas de contato pelo agente responsável; nesta síntese foram consultadas todas as nove folhas com 179 cenas selecionadas por mudança e ampliados adicionalmente os quadros 1035, 2295, 2355, 2535, 3675 e 3795 s e as cenas 2300 e 2322 s. A seleção por mudança foi gerada sobre amostras de 2 s; mesmo sua consulta completa não equivale à revisão de cada frame do vídeo.
+- Apoio: texto integral de **SRI6 (21 páginas)**, especialmente pp. 19–20; detalhes técnicos do código/YAML conferidos nos quadros indicados.
+- Referências mostradas: [Ultralytics YOLO12](https://docs.ultralytics.com/pt/models/yolo12/), Roboflow e Labelbox. Os links identificam o material da aula, sem afirmar consulta externa atual nesta nota.
+- Relação: [[Aula6-1 - Visão computacional, YOLO e MediaPipe no ROS]]; material SRI6; tutorial complementar YOLOv7.
+
+Limitações específicas: `quality_review.json` assinala dez segmentos por critérios automáticos de confiança/repetição, sem garantir a correção dos demais. O reconhecimento automático troca grafias técnicas (YOLO, Ultralytics, callback, dataset, RViz) e repete frases em diversos trechos; os nomes foram normalizados nesta síntese a partir das telas e do contexto. Quantidade exata do split e protocolo de épocas permanecem incertos. A exposição de fine-tuning é simplificada e não prova congelamento de camadas; os exemplos não foram executados nem submetidos a nova validação nesta consulta.

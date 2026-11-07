@@ -1,0 +1,740 @@
+{
+  "all_passed": true,
+  "check_count": 214,
+  "failed": [],
+  "counts": {
+    "straight": {
+      "native_encoder": 687,
+      "native_truth": 687,
+      "odom_received": 667,
+      "odom_accepted": 667,
+      "ros_encoder": 666,
+      "ros_truth": 666,
+      "clock": 667,
+      "dynamic_tf": 667,
+      "static_tf": 1,
+      "fuzzy_steps": 562,
+      "settling_steps": 23,
+      "commands": 874,
+      "events": 5
+    },
+    "diagonal": {
+      "native_encoder": 882,
+      "native_truth": 882,
+      "odom_received": 869,
+      "odom_accepted": 869,
+      "ros_encoder": 869,
+      "ros_truth": 869,
+      "clock": 869,
+      "dynamic_tf": 869,
+      "static_tf": 1,
+      "fuzzy_steps": 762,
+      "settling_steps": 27,
+      "commands": 1029,
+      "events": 6
+    },
+    "behind": {
+      "native_encoder": 827,
+      "native_truth": 827,
+      "odom_received": 807,
+      "odom_accepted": 807,
+      "ros_encoder": 807,
+      "ros_truth": 807,
+      "clock": 807,
+      "dynamic_tf": 807,
+      "static_tf": 1,
+      "fuzzy_steps": 713,
+      "settling_steps": 26,
+      "commands": 966,
+      "events": 6
+    },
+    "odom_loss": {
+      "native_encoder": 245,
+      "native_truth": 245,
+      "odom_received": 235,
+      "odom_accepted": 150,
+      "ros_encoder": 235,
+      "ros_truth": 235,
+      "clock": 235,
+      "dynamic_tf": 235,
+      "static_tf": 1,
+      "fuzzy_steps": 118,
+      "settling_steps": 0,
+      "commands": 383,
+      "events": 5
+    },
+    "short_timeout": {
+      "native_encoder": 182,
+      "native_truth": 182,
+      "odom_received": 161,
+      "odom_accepted": 161,
+      "ros_encoder": 161,
+      "ros_truth": 162,
+      "clock": 162,
+      "dynamic_tf": 161,
+      "static_tf": 1,
+      "fuzzy_steps": 69,
+      "settling_steps": 0,
+      "commands": 299,
+      "events": 4
+    },
+    "nan_input": {
+      "native_encoder": 229,
+      "native_truth": 229,
+      "odom_received": 211,
+      "odom_accepted": 210,
+      "ros_encoder": 211,
+      "ros_truth": 211,
+      "clock": 211,
+      "dynamic_tf": 211,
+      "static_tf": 1,
+      "fuzzy_steps": 117,
+      "settling_steps": 0,
+      "commands": 354,
+      "events": 5
+    }
+  },
+  "metrics": {
+    "straight": {
+      "terminal": "ARRIVED",
+      "target_odom_xy": [
+        1.2,
+        0.0
+      ],
+      "final_odom_xy": [
+        1.1717349600000002,
+        0.0
+      ],
+      "final_truth_xy_aligned": [
+        1.1720076495719853,
+        -8.86691126413227e-05
+      ],
+      "final_odom_error_m": 0.02826503999999974,
+      "final_truth_error_m": 0.027992490862663633,
+      "truth_path_m": 1.1720082255691768,
+      "truth_net_displacement_m": 1.1720076529261492,
+      "encoder_truth_drift_m": {
+        "count": 687,
+        "min": 0.0,
+        "max": 0.00044777405879408463,
+        "mean": 0.00020822971713687976,
+        "median": 0.00023635048558784586,
+        "p95": 0.0004008214590156564
+      },
+      "max_encoder_arc_error": 0.0,
+      "max_odom_error": 0.0,
+      "max_fuzzy_recalculation_error": 4.996003610813204e-16,
+      "max_pose_error_recalculation": 0.0,
+      "settling_duration_s": 0.5,
+      "first_fuzzy_sim_s": 0.7000000000000001,
+      "terminal_sim_s": 12.22,
+      "terminal_command_latency_wall_s": 0.0009339879999998857,
+      "final_half_second_max_xy_speed_m_s": 1.0329142591128936e-10,
+      "final_half_second_max_yaw_speed_rad_s": 7.695609115919891e-14,
+      "max_wheel_rate_rad_s": 3.9394360269360256,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 438,
+          "near": 206,
+          "very_near": 64
+        },
+        "angular": {
+          "zero": 539
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 539,
+          "min": 0.0,
+          "max": 3.583578299118373e-06,
+          "mean": 1.152417004182286e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.610891645663358e-06
+        },
+        "angular": {
+          "count": 539,
+          "min": 8.829471442179107e-19,
+          "max": 8.829471442179107e-19,
+          "mean": 8.829471442179107e-19,
+          "median": 8.829471442179107e-19,
+          "p95": 8.829471442179107e-19
+        }
+      },
+      "failure": {},
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 12.22,
+        "first_applied_zero_sim_s": 12.22,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "first_stable_half_second_sim_s": 12.22,
+        "received_clock_to_stable_window_s": 0.0,
+        "truth_path_after_received_terminal_clock_m": 7.152335414756466e-09,
+        "truth_net_displacement_after_received_terminal_clock_m": 7.152335412433818e-09,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000,
+          80000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          13420000000,
+          13440000000,
+          13460000000,
+          13480000000,
+          13500000000,
+          13520000000,
+          13540000000,
+          13560000000,
+          13580000000,
+          13600000000,
+          13620000000,
+          13640000000,
+          13660000000,
+          13680000000,
+          13700000000,
+          13720000000,
+          13740000000
+        ]
+      },
+      "truth_yaw_travel_rad": 7.690325805853604e-05
+    },
+    "diagonal": {
+      "terminal": "ARRIVED",
+      "target_odom_xy": [
+        1.2,
+        1.0
+      ],
+      "final_odom_xy": [
+        1.1777822040811488,
+        0.9814007445976448
+      ],
+      "final_truth_xy_aligned": [
+        1.176728343154151,
+        0.9837690642123686
+      ],
+      "final_odom_error_m": 0.02897520935237155,
+      "final_truth_error_m": 0.028372756103226145,
+      "truth_path_m": 1.534130140769676,
+      "truth_net_displacement_m": 1.5337832849798543,
+      "encoder_truth_drift_m": {
+        "count": 882,
+        "min": 0.0,
+        "max": 0.0025979015929132186,
+        "mean": 0.0014825554995535892,
+        "median": 0.0015906520405867355,
+        "p95": 0.0025922117597496474
+      },
+      "max_encoder_arc_error": 2.7755575615628914e-17,
+      "max_odom_error": 1.1102230246251565e-16,
+      "max_fuzzy_recalculation_error": 1.5543122344752192e-15,
+      "max_pose_error_recalculation": 4.440892098500626e-16,
+      "settling_duration_s": 0.5200000000000014,
+      "first_fuzzy_sim_s": 0.68,
+      "terminal_sim_s": 16.220000000000002,
+      "terminal_command_latency_wall_s": 0.0009116139999960637,
+      "final_half_second_max_xy_speed_m_s": 1.9776378459507444e-10,
+      "final_half_second_max_yaw_speed_rad_s": 1.0562041914854905e-10,
+      "max_wheel_rate_rad_s": 4.647541302023915,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 633,
+          "near": 209,
+          "very_near": 64
+        },
+        "angular": {
+          "positive_big": 68,
+          "positive": 400,
+          "zero": 667,
+          "negative": 318
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 735,
+          "min": 0.0,
+          "max": 3.1323152934192855e-06,
+          "mean": 1.212250375354709e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.4054356913185959e-06
+        },
+        "angular": {
+          "count": 735,
+          "min": 5.430939295503201e-09,
+          "max": 3.356732270796449e-05,
+          "mean": 1.2926545828048688e-05,
+          "median": 1.1902244317379528e-05,
+          "p95": 2.815275903862087e-05
+        }
+      },
+      "failure": {},
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 16.220000000000002,
+        "first_applied_zero_sim_s": 16.22,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "first_stable_half_second_sim_s": 16.22,
+        "received_clock_to_stable_window_s": 0.0,
+        "truth_path_after_received_terminal_clock_m": 4.937638793746508e-08,
+        "truth_net_displacement_after_received_terminal_clock_m": 4.937637770119515e-08,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          17460000000,
+          17480000000,
+          17500000000,
+          17520000000,
+          17540000000,
+          17560000000,
+          17580000000,
+          17600000000,
+          17620000000,
+          17640000000
+        ]
+      },
+      "truth_yaw_travel_rad": 1.2836863510727112
+    },
+    "behind": {
+      "terminal": "ARRIVED",
+      "target_odom_xy": [
+        -0.8,
+        -0.6
+      ],
+      "final_odom_xy": [
+        -0.7767208614254008,
+        -0.5826944763477289
+      ],
+      "final_truth_xy_aligned": [
+        -0.7791058608265493,
+        -0.58086743306287
+      ],
+      "final_odom_error_m": 0.02900688610752129,
+      "final_truth_error_m": 0.028330551872550708,
+      "truth_path_m": 0.9721884590811296,
+      "truth_net_displacement_m": 0.9718090950219216,
+      "encoder_truth_drift_m": {
+        "count": 827,
+        "min": 0.0,
+        "max": 0.003005884287151636,
+        "mean": 0.0015283617340860463,
+        "median": 0.0015850047583763494,
+        "p95": 0.003004381881424013
+      },
+      "max_encoder_arc_error": 5.551115123125783e-17,
+      "max_odom_error": 1.1102230246251565e-16,
+      "max_fuzzy_recalculation_error": 5.329070518200751e-15,
+      "max_pose_error_recalculation": 4.440892098500626e-16,
+      "settling_duration_s": 0.5,
+      "first_fuzzy_sim_s": 0.7000000000000001,
+      "terminal_sim_s": 15.020000000000001,
+      "terminal_command_latency_wall_s": 0.0002986530000015364,
+      "final_half_second_max_xy_speed_m_s": 8.647567756600685e-11,
+      "final_half_second_max_yaw_speed_rad_s": 4.498844227206253e-11,
+      "max_wheel_rate_rad_s": 4.642979755357056,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 583,
+          "near": 212,
+          "very_near": 66
+        },
+        "angular": {
+          "negative_big": 224,
+          "negative": 292,
+          "zero": 463,
+          "positive": 222
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 687,
+          "min": 0.0,
+          "max": 3.6346040979129413e-06,
+          "mean": 1.198715784925465e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.42359322124752e-06
+        },
+        "angular": {
+          "count": 687,
+          "min": 4.735531203281518e-09,
+          "max": 3.356548991895886e-05,
+          "mean": 1.1932625511484096e-05,
+          "median": 9.785408633389281e-06,
+          "p95": 2.6979248410590767e-05
+        }
+      },
+      "failure": {},
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 15.020000000000001,
+        "first_applied_zero_sim_s": 15.02,
+        "received_clock_to_first_applied_zero_s": 0.0,
+        "first_stable_half_second_sim_s": 15.02,
+        "received_clock_to_stable_window_s": 0.0,
+        "truth_path_after_received_terminal_clock_m": 5.7081662285864977e-08,
+        "truth_net_displacement_after_received_terminal_clock_m": 5.708164838638257e-08,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000,
+          80000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          16240000000,
+          16260000000,
+          16280000000,
+          16300000000,
+          16320000000,
+          16340000000,
+          16360000000,
+          16380000000,
+          16400000000,
+          16420000000,
+          16440000000,
+          16460000000,
+          16480000000,
+          16500000000,
+          16520000000,
+          16540000000
+        ]
+      },
+      "truth_yaw_travel_rad": 2.924679837644154
+    },
+    "odom_loss": {
+      "terminal": "ODOM_STALE",
+      "target_odom_xy": [
+        1.2,
+        0.0
+      ],
+      "final_odom_xy": [
+        0.3742754399999998,
+        0.0
+      ],
+      "final_truth_xy_aligned": [
+        0.37434907766290804,
+        -2.8250307875479135e-05
+      ],
+      "final_odom_error_m": 0.8257245600000002,
+      "final_truth_error_m": 0.8256509228203954,
+      "truth_path_m": 0.37435047886299894,
+      "truth_net_displacement_m": 0.37434907872886486,
+      "encoder_truth_drift_m": {
+        "count": 245,
+        "min": 0.0,
+        "max": 0.00026381122323116025,
+        "mean": 7.381929619652722e-05,
+        "median": 7.887069403018264e-05,
+        "p95": 0.0001868966497410382
+      },
+      "max_encoder_arc_error": 0.0,
+      "max_odom_error": 0.0,
+      "max_fuzzy_recalculation_error": 2.7755575615628914e-17,
+      "max_pose_error_recalculation": 0.0,
+      "settling_duration_s": 0.0,
+      "first_fuzzy_sim_s": 0.68,
+      "terminal_sim_s": 3.56,
+      "terminal_command_latency_wall_s": 0.000437086000005138,
+      "final_half_second_max_xy_speed_m_s": 9.107064448577716e-07,
+      "final_half_second_max_yaw_speed_rad_s": 6.106598705116204e-10,
+      "max_wheel_rate_rad_s": 3.9394360269360256,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 118
+        },
+        "angular": {
+          "zero": 118
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 118,
+          "min": 1.3888888888702322e-06,
+          "max": 1.3888888888702322e-06,
+          "mean": 1.3888888888702322e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.3888888888702322e-06
+        },
+        "angular": {
+          "count": 118,
+          "min": 8.829471442179107e-19,
+          "max": 8.829471442179107e-19,
+          "mean": 8.829471442179107e-19,
+          "median": 8.829471442179107e-19,
+          "p95": 8.829471442179107e-19
+        }
+      },
+      "failure": {
+        "last_received_clock_at_injection_s": 3.06,
+        "injected_message_stamp_ns": 3080000000,
+        "injected_message_sim_s": 3.08,
+        "last_accepted_sim_s": 3.06,
+        "wall_age_at_terminal_s": 0.5199724879999934,
+        "sim_age_at_terminal_s": 0.5,
+        "injection_to_terminal_wall_s": 0.49879796400000487,
+        "watchdog_trigger": {
+          "clock": "monotonic_wall",
+          "age_s": 0.5195646049999993
+        },
+        "last_accepted_odom_to_zero_command_wall_s": 0.5204095739999985
+      },
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 3.56,
+        "first_applied_zero_sim_s": 3.7800000000000002,
+        "received_clock_to_first_applied_zero_s": 0.22,
+        "first_stable_half_second_sim_s": 3.8200000000000003,
+        "received_clock_to_stable_window_s": 0.26,
+        "truth_path_after_received_terminal_clock_m": 0.028715624639563436,
+        "truth_net_displacement_after_received_terminal_clock_m": 0.028714543590006154,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          4780000000,
+          4800000000,
+          4820000000,
+          4840000000,
+          4860000000,
+          4880000000,
+          4900000000
+        ]
+      },
+      "truth_yaw_travel_rad": 0.0001494388100620192
+    },
+    "short_timeout": {
+      "terminal": "TIMEOUT",
+      "target_odom_xy": [
+        3.0,
+        0.0
+      ],
+      "final_odom_xy": [
+        0.18195671999999996,
+        0.0
+      ],
+      "final_truth_xy_aligned": [
+        0.18194702265753168,
+        -1.3680855425734826e-05
+      ],
+      "final_odom_error_m": 2.81804328,
+      "final_truth_error_m": 2.818052977375677,
+      "truth_path_m": 0.18194842331064756,
+      "truth_net_displacement_m": 0.18194702317187317,
+      "encoder_truth_drift_m": {
+        "count": 182,
+        "min": 0.0,
+        "max": 0.00026381122323114985,
+        "mean": 5.554575569934874e-05,
+        "median": 1.6769120759192842e-05,
+        "p95": 0.00020373678254115144
+      },
+      "max_encoder_arc_error": 0.0,
+      "max_odom_error": 0.0,
+      "max_fuzzy_recalculation_error": 2.7755575615628914e-17,
+      "max_pose_error_recalculation": 0.0,
+      "settling_duration_s": 0.0,
+      "first_fuzzy_sim_s": 0.7000000000000001,
+      "terminal_sim_s": 2.1,
+      "terminal_command_latency_wall_s": 0.00024462300000038795,
+      "final_half_second_max_xy_speed_m_s": 7.55152250539373e-08,
+      "final_half_second_max_yaw_speed_rad_s": 4.354701249859462e-11,
+      "max_wheel_rate_rad_s": 3.9394360269360256,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 69
+        },
+        "angular": {
+          "zero": 69
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 69,
+          "min": 1.3888888888702322e-06,
+          "max": 1.3888888888702322e-06,
+          "mean": 1.3888888888702322e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.3888888888702322e-06
+        },
+        "angular": {
+          "count": 69,
+          "min": 8.829471442179107e-19,
+          "max": 8.829471442179107e-19,
+          "mean": 8.829471442179107e-19,
+          "median": 8.829471442179107e-19,
+          "p95": 8.829471442179107e-19
+        }
+      },
+      "failure": {
+        "elapsed_sim_at_timeout_s": 2.0
+      },
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 2.1,
+        "first_applied_zero_sim_s": 2.3000000000000003,
+        "received_clock_to_first_applied_zero_s": 0.2,
+        "first_stable_half_second_sim_s": 2.34,
+        "received_clock_to_stable_window_s": 0.24,
+        "truth_path_after_received_terminal_clock_m": 0.02611559686564045,
+        "truth_net_displacement_after_received_terminal_clock_m": 0.026114515811429793,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000,
+          80000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          3320000000,
+          3340000000,
+          3360000000,
+          3380000000,
+          3400000000,
+          3420000000,
+          3440000000,
+          3460000000,
+          3480000000,
+          3500000000,
+          3520000000,
+          3540000000,
+          3560000000,
+          3580000000,
+          3600000000,
+          3620000000,
+          3640000000
+        ]
+      },
+      "truth_yaw_travel_rad": 0.00014925466210424787
+    },
+    "nan_input": {
+      "terminal": "INVALID_ODOM",
+      "target_odom_xy": [
+        1.2,
+        0.0
+      ],
+      "final_odom_xy": [
+        0.30671519999999985,
+        0.0
+      ],
+      "final_truth_xy_aligned": [
+        0.3067483553446694,
+        -2.3129885526582012e-05
+      ],
+      "final_odom_error_m": 0.8932848000000001,
+      "final_truth_error_m": 0.8932516449547936,
+      "truth_path_m": 0.3067497563555223,
+      "truth_net_displacement_m": 0.306748356216706,
+      "encoder_truth_drift_m": {
+        "count": 229,
+        "min": 0.0,
+        "max": 0.0002638114701052677,
+        "mean": 6.442181739281077e-05,
+        "median": 4.0429680324464565e-05,
+        "p95": 0.00019581235619399814
+      },
+      "max_encoder_arc_error": 0.0,
+      "max_odom_error": 0.0,
+      "max_fuzzy_recalculation_error": 2.7755575615628914e-17,
+      "max_pose_error_recalculation": 0.0,
+      "settling_duration_s": 0.0,
+      "first_fuzzy_sim_s": 0.7000000000000001,
+      "terminal_sim_s": 3.1,
+      "terminal_command_latency_wall_s": 0.0007240049999950315,
+      "final_half_second_max_xy_speed_m_s": 1.187522528040592e-07,
+      "final_half_second_max_yaw_speed_rad_s": 5.38569844371261e-11,
+      "max_wheel_rate_rad_s": 3.9394360269360256,
+      "rule_activation_counts": {
+        "linear": {
+          "far": 117
+        },
+        "angular": {
+          "zero": 117
+        }
+      },
+      "centroid_quadrature_error_vs_exact": {
+        "linear": {
+          "count": 117,
+          "min": 1.3888888888702322e-06,
+          "max": 1.3888888888702322e-06,
+          "mean": 1.3888888888702322e-06,
+          "median": 1.3888888888702322e-06,
+          "p95": 1.3888888888702322e-06
+        },
+        "angular": {
+          "count": 117,
+          "min": 8.829471442179107e-19,
+          "max": 8.829471442179107e-19,
+          "mean": 8.829471442179107e-19,
+          "median": 8.829471442179107e-19,
+          "p95": 8.829471442179107e-19
+        }
+      },
+      "failure": {
+        "last_received_clock_at_nan_injection_s": 3.1,
+        "injected_message_stamp_ns": 3100000000,
+        "nan_control_x": "NaN",
+        "original_ros_x": 0.28329707999999987,
+        "nan_injection_to_terminal_wall_s": 0.002418461000004868,
+        "nan_injection_to_zero_command_wall_s": 0.0031424659999998994
+      },
+      "stop_dynamics": {
+        "reference": "last /clock received in terminal event; not exact simulator time of wall event",
+        "terminal_clock_received_s": 3.1,
+        "first_applied_zero_sim_s": 3.2800000000000002,
+        "received_clock_to_first_applied_zero_s": 0.18,
+        "first_stable_half_second_sim_s": 3.3200000000000003,
+        "received_clock_to_stable_window_s": 0.22,
+        "truth_path_after_received_terminal_clock_m": 0.023515569086689187,
+        "truth_net_displacement_after_received_terminal_clock_m": 0.023514488032448377,
+        "sampling_period_s": 0.02
+      },
+      "ros_encoder_capture_boundaries": {
+        "before_first_ros_stamp": [
+          20000000,
+          40000000,
+          60000000,
+          80000000
+        ],
+        "within_ros_span": [],
+        "after_last_ros_stamp": [
+          4320000000,
+          4340000000,
+          4360000000,
+          4380000000,
+          4400000000,
+          4420000000,
+          4440000000,
+          4460000000,
+          4480000000,
+          4500000000,
+          4520000000,
+          4540000000,
+          4560000000,
+          4580000000
+        ]
+      },
+      "truth_yaw_travel_rad": 0.00014934882857309262
+    }
+  }
+}

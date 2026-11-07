@@ -1,0 +1,8 @@
+[INFO] [1794091751.686132535] [lifecycle_manager_localization]: Creating
+[INFO] [1794091751.693142093] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1794091751.794682305] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1794091751.794735187] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[ERROR] [1794091751.880717158] [lifecycle_manager_localization]: Failed to change state for node: map_server
+[ERROR] [1794091751.881108491] [lifecycle_manager_localization]: Failed to bring up all requested nodes. Aborting bringup.
+[INFO] [1794091878.785957789] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794091878.786004073] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)

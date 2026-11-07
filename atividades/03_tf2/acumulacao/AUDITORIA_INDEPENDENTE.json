@@ -1,0 +1,1767 @@
+{
+  "selected_run": {
+    "folder": "attempts/20261018T203622Z",
+    "raw_data": "attempts/20261018T203622Z",
+    "world": "attempts/20261018T203622Z/scenario.wbt"
+  },
+  "all_passed": true,
+  "check_count": 46,
+  "failed_count": 0,
+  "checks": [
+    {
+      "name": "successful_selected_execution",
+      "passed": true
+    },
+    {
+      "name": "executed_world_hash",
+      "passed": true
+    },
+    {
+      "name": "executed_snapshot_hashes",
+      "passed": true
+    },
+    {
+      "name": "asset_hashes",
+      "passed": true
+    },
+    {
+      "name": "installed_calibration_hash",
+      "passed": true
+    },
+    {
+      "name": "calibration_matches_official_preserved_source",
+      "passed": true
+    },
+    {
+      "name": "published_result_copies_exact",
+      "passed": true
+    },
+    {
+      "name": "geometry_matches_executed_six_world_boxes",
+      "passed": true
+    },
+    {
+      "name": "noise_zero_in_world",
+      "passed": true
+    },
+    {
+      "name": "native_sensor_sampling_configuration",
+      "passed": true
+    },
+    {
+      "name": "origin_is_first_encoder_pair",
+      "passed": true
+    },
+    {
+      "name": "native_encoder_and_truth_unique_synchronized",
+      "passed": true
+    },
+    {
+      "name": "native_time_regular_20ms",
+      "passed": true
+    },
+    {
+      "name": "ros_encoder_subset_equals_native",
+      "passed": true
+    },
+    {
+      "name": "ros_truth_subset_equals_native",
+      "passed": true
+    },
+    {
+      "name": "encoder_arc_independent_recalculation",
+      "passed": true,
+      "detail": 4.440892098500626e-16
+    },
+    {
+      "name": "all_recorded_encoder_deltas_correct",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "odometry_values_and_velocities_match_encoder_integration",
+      "passed": true
+    },
+    {
+      "name": "odometry_frames_and_unknown_covariance_documented",
+      "passed": true
+    },
+    {
+      "name": "dynamic_tf_matches_encoders_without_truth",
+      "passed": true
+    },
+    {
+      "name": "static_tf_exact_extrinsic",
+      "passed": true
+    },
+    {
+      "name": "quaternion_unit_norm",
+      "passed": true
+    },
+    {
+      "name": "clock_monotone_20ms",
+      "passed": true
+    },
+    {
+      "name": "one_native_acquisition_each_100ms",
+      "passed": true
+    },
+    {
+      "name": "every_acquisition_received_once",
+      "passed": true
+    },
+    {
+      "name": "all_scan_times_have_native_ros_tf_clock_truth",
+      "passed": true
+    },
+    {
+      "name": "scan_angles_are_native_pixel_centers",
+      "passed": true
+    },
+    {
+      "name": "scan_snapshot_metadata",
+      "passed": true
+    },
+    {
+      "name": "one_transform_and_filter_record_per_scan",
+      "passed": true
+    },
+    {
+      "name": "scan_tf_exact_timestamp_and_frames",
+      "passed": true
+    },
+    {
+      "name": "scan_tf_composition_matches_encoder_extrinsic",
+      "passed": true,
+      "detail": 4.440892098500626e-16
+    },
+    {
+      "name": "filter_reasons_inclusive_bounds_and_original_indices",
+      "passed": true
+    },
+    {
+      "name": "ray_accounting_closes",
+      "passed": true
+    },
+    {
+      "name": "point_csv_exactly_one_row_for_each_valid_ray",
+      "passed": true
+    },
+    {
+      "name": "all_local_and_odom_coordinates_recalculated",
+      "passed": true,
+      "detail": 1.831026719408895e-15
+    },
+    {
+      "name": "all_angles_ranges_times_preserved",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "truth3d_projection_separate_and_correct",
+      "passed": true,
+      "detail": 1.2560739669470201e-15
+    },
+    {
+      "name": "every_scan_valid_count_matches_point_csv",
+      "passed": true
+    },
+    {
+      "name": "grid_cell_count_recomputed",
+      "passed": true
+    },
+    {
+      "name": "coverage_cumulative_accounting_recomputed",
+      "passed": true
+    },
+    {
+      "name": "no_unreported_scan_failures_or_duplicates",
+      "passed": true
+    },
+    {
+      "name": "observed_motion_includes_translation_and_turn",
+      "passed": true
+    },
+    {
+      "name": "no_observed_pose_teleport",
+      "passed": true,
+      "detail": 0.0030018832981442752
+    },
+    {
+      "name": "no_recorded_obstacle_contacts",
+      "passed": true,
+      "detail": {
+        "obstacle_points": 0,
+        "total_points": 9090
+      }
+    },
+    {
+      "name": "final_stop_observed",
+      "passed": true
+    },
+    {
+      "name": "odom_reduces_surface_residual_vs_fixed_sensor",
+      "passed": true
+    }
+  ],
+  "counts": {
+    "native_encoder_rows": 1818,
+    "native_truth_rows": 1818,
+    "ros_encoder_rows": 1815,
+    "ros_truth_rows": 1816,
+    "odom_rows": 1815,
+    "dynamic_tf": 1815,
+    "static_tf": 1,
+    "clock_rows": 1815,
+    "acquisitions": 363,
+    "scans": 363,
+    "scan_transforms": 363,
+    "raw_rays": 130680,
+    "valid_points": 108842,
+    "rejected_rays": {
+      "positive_infinity": 21838
+    },
+    "cells_0p10m": 384
+  },
+  "metrics": {
+    "max_encoder_arc_error": 4.440892098500626e-16,
+    "max_encoder_delta_error": 0.0,
+    "max_odom_message_error": 4.440892098500626e-16,
+    "max_dynamic_tf_error": 4.440892098500626e-16,
+    "max_scan_tf_composition_error": 4.440892098500626e-16,
+    "max_point_conversion_error_m": 1.831026719408895e-15,
+    "max_truth_point_conversion_error_m": 1.2560739669470201e-15,
+    "surface_residual_m": {
+      "odom": {
+        "count": 108842,
+        "mean": 0.00951138101285009,
+        "median": 0.0069269616406972545,
+        "p95": 0.02795896075532811,
+        "max": 0.5508950657505423,
+        "min": 1.0045164700045461e-10
+      },
+      "truth": {
+        "count": 108842,
+        "mean": 0.005709404875124031,
+        "median": 0.0003136963488147293,
+        "p95": 0.024886950209726477,
+        "max": 0.5509386120647632,
+        "min": 1.2804868276816705e-11
+      },
+      "sensor_anchored_initial": {
+        "count": 108842,
+        "mean": 0.5152727751534234,
+        "median": 0.42774608299016226,
+        "p95": 1.3174630611188909,
+        "max": 1.9182308526476324,
+        "min": 3.636793799444149e-08
+      }
+    },
+    "truth_ray_box_range_residual_m": {
+      "count": 108842,
+      "mean": 0.009345765821675449,
+      "median": 0.000509612413714694,
+      "p95": 0.032032165201559826,
+      "max": 3.3411007896412963,
+      "min": 1.3067324999838092e-11
+    },
+    "valid_rays_without_analytic_box_hit": 0,
+    "truth_z_min_m": 0.16071032351729936,
+    "truth_z_max_m": 0.18695963089661766,
+    "truth_path_m": 4.650322637275184,
+    "truth_net_displacement_m": 4.222307440611984,
+    "max_truth_step_m": 0.0030018832981442752,
+    "truth_yaw_span_rad": 1.0041032660565348,
+    "encoder_vs_truth_position_error_m": {
+      "count": 1818,
+      "mean": 0.010242070009406074,
+      "median": 0.010119456821044303,
+      "p95": 0.023286798375933455,
+      "max": 0.024640352126359802,
+      "min": 0.0
+    },
+    "encoder_vs_truth_yaw_error_rad": {
+      "count": 1818,
+      "mean": 0.006094576436465893,
+      "median": 0.005149700276087299,
+      "p95": 0.01565638265134836,
+      "max": 0.0156707694536026,
+      "min": 0.0
+    },
+    "final_position_error_m": 0.02463995906807118,
+    "final_yaw_error_rad": 0.015591636203442328,
+    "max_tilt_deg": 0.8886506826850685,
+    "min_circle_0p12_clearance_m": 0.17240429157010262,
+    "obstacle_contact_points": 0,
+    "floor_or_other_contact_points": 9090,
+    "final_half_second_max_xy_speed_m_s": 1.7716686300531597e-07,
+    "final_half_second_max_yaw_speed_rad_s": 5.854297577113768e-11
+  },
+  "largest_surface_residuals": [
+    {
+      "scan_id": "scan_00035",
+      "beam_index": 315,
+      "stamp_ns": 3600000000,
+      "theta_rad": -2.364919124171138,
+      "range_m": 1.3541024923324585,
+      "neighbor_ranges": [
+        0.5514377355575562,
+        0.5608124732971191,
+        1.3541024923324585,
+        2.145256519317627,
+        2.1946933269500732
+      ],
+      "neighbor_start_index": 313,
+      "truth_world_point": [
+        -0.5589576780969295,
+        -0.9490613879352368,
+        0.16997058845109408
+      ],
+      "odom_world_point": [
+        -0.5581251494951608,
+        -0.9491049342494577,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.406922613184691,
+        -2.974675198177996e-05,
+        0.17275746622480678
+      ],
+      "truth_ray_direction_world": [
+        -0.7132992493189194,
+        -0.7008565795847078,
+        -0.0020580995821906194
+      ],
+      "surface_residual_m": {
+        "odom": 0.5508950657505423,
+        "truth": 0.5509386120647632,
+        "sensor_anchored_initial": 0.5041839705048393
+      },
+      "nearest_surface": [
+        0.5509386120647632,
+        "wall_bottom"
+      ],
+      "first_analytic_ray_hit": [
+        2.140195721836306,
+        "wall_bottom"
+      ],
+      "range_residual_m": 0.7860932295038476
+    },
+    {
+      "scan_id": "scan_00034",
+      "beam_index": 314,
+      "stamp_ns": 3500000000,
+      "theta_rad": -2.3474658466875553,
+      "range_m": 2.866852045059204,
+      "neighbor_ranges": [
+        0.5425345301628113,
+        0.5514388084411621,
+        2.866852045059204,
+        2.1403636932373047,
+        2.1452579498291016
+      ],
+      "neighbor_start_index": 312,
+      "truth_world_point": [
+        -1.617623285147864,
+        -2.044663616618598,
+        0.16695970987266226
+      ],
+      "odom_world_point": [
+        -1.6166331694168956,
+        -2.0447875629278913,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.39192261323010413,
+        -2.8608458533832195e-05,
+        0.17275746622496035
+      ],
+      "truth_ray_direction_world": [
+        -0.7009590543192712,
+        -0.7131986499560844,
+        -0.0020223423675770334
+      ],
+      "surface_residual_m": {
+        "odom": 0.44509845928758723,
+        "truth": 0.44501271006987453,
+        "sensor_anchored_initial": 0.6252285831611394
+      },
+      "nearest_surface": [
+        0.44501271006987453,
+        "wall_bottom"
+      ],
+      "first_analytic_ray_hit": [
+        2.103160727567036,
+        "wall_bottom"
+      ],
+      "range_residual_m": 0.7636913174921682
+    },
+    {
+      "scan_id": "scan_00271",
+      "beam_index": 299,
+      "stamp_ns": 27200000000,
+      "theta_rad": -2.085666684433818,
+      "range_m": 3.4994451999664307,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        3.4994451999664307,
+        2.713477849960327,
+        2.5479447841644287
+      ],
+      "neighbor_start_index": 297,
+      "truth_world_point": [
+        1.3588508806673665,
+        -0.948845234548906,
+        0.16777108495514587
+      ],
+      "odom_world_point": [
+        1.367465638855007,
+        -0.9470537061011517,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        2.1929897979407182,
+        2.4497286004771053,
+        0.17275727936826046
+      ],
+      "truth_ray_direction_world": [
+        -0.23836318890816,
+        -0.9711750408489359,
+        -0.001424852834718605
+      ],
+      "surface_residual_m": {
+        "odom": 0.24705370610115163,
+        "truth": 0.24884523454890595,
+        "sensor_anchored_initial": 1.4538601883269087
+      },
+      "nearest_surface": [
+        0.24884523454890595,
+        "side_barrier"
+      ],
+      "first_analytic_ray_hit": [
+        4.066958513497751,
+        "wall_bottom"
+      ],
+      "range_residual_m": 0.56751331353132
+    },
+    {
+      "scan_id": "scan_00282",
+      "beam_index": 315,
+      "stamp_ns": 28300000000,
+      "theta_rad": -2.364919124171138,
+      "range_m": 2.9304473400115967,
+      "neighbor_ranges": [
+        2.4804816246032715,
+        2.4944214820861816,
+        2.9304473400115967,
+        3.328606128692627,
+        3.3749423027038574
+      ],
+      "neighbor_start_index": 313,
+      "truth_world_point": [
+        0.8959222639418549,
+        -0.04878576454472139,
+        0.16672620004938404
+      ],
+      "odom_world_point": [
+        0.898640710708955,
+        -0.05007308771625647,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        2.351828603567222,
+        2.494405531179618,
+        0.17275746622357224
+      ],
+      "truth_ray_direction_world": [
+        -0.49682050919215837,
+        -0.8678508775777132,
+        -0.002058138391309326
+      ],
+      "surface_residual_m": {
+        "odom": 0.20135928929104507,
+        "truth": 0.20407773605814516,
+        "sensor_anchored_initial": 0.6903968232655104
+      },
+      "nearest_surface": [
+        0.20407773605814516,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.3351415617142512,
+        "side_barrier"
+      ],
+      "range_residual_m": 0.40469422170265457
+    },
+    {
+      "scan_id": "scan_00283",
+      "beam_index": 315,
+      "stamp_ns": 28400000000,
+      "theta_rad": -2.364919124171138,
+      "range_m": 2.9351272583007812,
+      "neighbor_ranges": [
+        2.485072612762451,
+        2.4990384578704834,
+        2.9351272583007812,
+        3.3332762718200684,
+        3.3796777725219727
+      ],
+      "neighbor_start_index": 313,
+      "truth_world_point": [
+        0.908036854201554,
+        -0.04878574508936895,
+        0.1667165918679908
+      ],
+      "odom_world_point": [
+        0.9106803693093712,
+        -0.05001918060852272,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        2.3662682828701467,
+        2.498467016357839,
+        0.1727574662243438
+      ],
+      "truth_ray_direction_world": [
+        -0.4968205124819016,
+        -0.8678508757136058,
+        -0.002058130303982185
+      ],
+      "surface_residual_m": {
+        "odom": 0.18931963069062885,
+        "truth": 0.1919631457984461,
+        "sensor_anchored_initial": 0.6950686288412787
+      },
+      "nearest_surface": [
+        0.1919631457984461,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        2.5332313164402933,
+        "box_front"
+      ],
+      "range_residual_m": 0.40189594186048794
+    },
+    {
+      "scan_id": "scan_00283",
+      "beam_index": 302,
+      "stamp_ns": 28400000000,
+      "theta_rad": -2.1380265168845654,
+      "range_m": 3.4609687328338623,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        3.4609687328338623,
+        2.8356268405914307,
+        2.6862027645111084
+      ],
+      "neighbor_start_index": 300,
+      "truth_world_point": [
+        1.3665200181333668,
+        -0.8149570819146259,
+        0.16739819419040747
+      ],
+      "odom_world_point": [
+        1.3741554659737798,
+        -0.8131814361840786,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        2.3662682828701467,
+        2.498467016357839,
+        0.1727574662243438
+      ],
+      "truth_ray_direction_world": [
+        -0.2888637089530075,
+        -0.9573689778929071,
+        -0.0015484890062985618
+      ],
+      "surface_residual_m": {
+        "odom": 0.1131814361840785,
+        "truth": 0.11495708191462584,
+        "sensor_anchored_initial": 1.3503687924319718
+      },
+      "nearest_surface": [
+        0.11495708191462584,
+        "side_barrier"
+      ],
+      "first_analytic_ray_hit": [
+        4.176516169510888,
+        "wall_bottom"
+      ],
+      "range_residual_m": 0.715547436677026
+    },
+    {
+      "scan_id": "scan_00254",
+      "beam_index": 339,
+      "stamp_ns": 25500000000,
+      "theta_rad": -2.7837977837771177,
+      "range_m": 2.8631391525268555,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        2.8631391525268555,
+        2.663006067276001,
+        2.489203691482544
+      ],
+      "neighbor_start_index": 337,
+      "truth_world_point": [
+        1.501583519854057,
+        -0.38163765622430423,
+        0.16500896329882395
+      ],
+      "odom_world_point": [
+        1.502034544619597,
+        -0.3777140750594194,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        2.1391965860629947,
+        2.4095906298953107,
+        0.17275746622477622
+      ],
+      "truth_ray_direction_world": [
+        -0.22269719781038727,
+        -0.9748839079847811,
+        -0.0027062963108565167
+      ],
+      "surface_residual_m": {
+        "odom": 0.07774070255760623,
+        "truth": 0.08165301249143153,
+        "sensor_anchored_initial": 1.111824165461761
+      },
+      "nearest_surface": [
+        0.08165301249143153,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        4.010314046497055,
+        "wall_bottom"
+      ],
+      "range_residual_m": 1.1471748939701998
+    },
+    {
+      "scan_id": "scan_00291",
+      "beam_index": 304,
+      "stamp_ns": 29200000000,
+      "theta_rad": -2.1729330718517303,
+      "range_m": 3.495068311691284,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        3.495068311691284,
+        2.8998422622680664,
+        2.7636070251464844
+      ],
+      "neighbor_start_index": 302,
+      "truth_world_point": [
+        1.3560269280101604,
+        -0.7778380362513375,
+        0.16705085197963127
+      ],
+      "odom_world_point": [
+        1.3634166597207606,
+        -0.776150756415027,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        2.4817857202553646,
+        2.530958887046471,
+        0.17275746622482854
+      ],
+      "truth_ray_direction_world": [
+        -0.3220992243497647,
+        -0.9467045070992223,
+        -0.0016327618622240367
+      ],
+      "surface_residual_m": {
+        "odom": 0.07615075641502689,
+        "truth": 0.07783803625133745,
+        "sensor_anchored_initial": 1.3443101371742883
+      },
+      "nearest_surface": [
+        0.07783803625133745,
+        "side_barrier"
+      ],
+      "first_analytic_ray_hit": [
+        3.358548045060373,
+        "side_barrier"
+      ],
+      "range_residual_m": 0.1365202666309111
+    },
+    {
+      "scan_id": "scan_00215",
+      "beam_index": 334,
+      "stamp_ns": 21600000000,
+      "theta_rad": -2.6965313963592052,
+      "range_m": 2.308131694793701,
+      "neighbor_ranges": [
+        3.4351282119750977,
+        3.4262335300445557,
+        2.308131694793701,
+        2.0559730529785156,
+        1.8523454666137695
+      ],
+      "neighbor_start_index": 332,
+      "truth_world_point": [
+        1.5014963540987598,
+        -0.3653743257236577,
+        0.16673958204112618
+      ],
+      "odom_world_point": [
+        1.5020966335708519,
+        -0.3611514703482742,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        1.817440151107353,
+        1.921023544882635,
+        0.17275746622472773
+      ],
+      "truth_ray_direction_world": [
+        -0.13688291604904812,
+        -0.9905838023729616,
+        -0.0026072533890400106
+      ],
+      "surface_residual_m": {
+        "odom": 0.06118740228254739,
+        "truth": 0.06539144851899037,
+        "sensor_anchored_initial": 0.5132871457799184
+      },
+      "nearest_surface": [
+        0.06539144851899037,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.4535427862716013,
+        "wall_bottom"
+      ],
+      "range_residual_m": 1.1454110914779
+    },
+    {
+      "scan_id": "scan_00253",
+      "beam_index": 339,
+      "stamp_ns": 25400000000,
+      "theta_rad": -2.7837977837771177,
+      "range_m": 2.8261828422546387,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        2.8261828422546387,
+        2.6286330223083496,
+        2.4570746421813965
+      ],
+      "neighbor_start_index": 337,
+      "truth_world_point": [
+        1.5015633974669376,
+        -0.3581368992769498,
+        0.1651089865878148
+      ],
+      "odom_world_point": [
+        1.5019364644169497,
+        -0.354147652844172,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        2.1309464200583847,
+        2.3970632694017993,
+        0.17275746622470012
+      ],
+      "truth_ray_direction_world": [
+        -0.22269720599157883,
+        -0.974883906124325,
+        -0.0027062932810049925
+      ],
+      "surface_residual_m": {
+        "odom": 0.05418226834464464,
+        "truth": 0.0581579166509413,
+        "sensor_anchored_initial": 1.0772082485155856
+      },
+      "nearest_surface": [
+        0.0581579166509413,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.9974639492149073,
+        "wall_bottom"
+      ],
+      "range_residual_m": 1.1712811069602687
+    },
+    {
+      "scan_id": "scan_00106",
+      "beam_index": 314,
+      "stamp_ns": 10700000000,
+      "theta_rad": -2.3474658466875553,
+      "range_m": 1.0322270393371582,
+      "neighbor_ranges": [
+        0.7580705881118774,
+        0.8216419219970703,
+        1.0322270393371582,
+        0.9738799929618835,
+        0.964787483215332
+      ],
+      "neighbor_start_index": 312,
+      "truth_world_point": [
+        1.1351175408778487,
+        -0.4536282788260001,
+        0.17066990985234134
+      ],
+      "odom_world_point": [
+        1.1368530564403705,
+        -0.4503879224798635,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.9181721591231181,
+        0.5555411837433166,
+        0.1727574662242935
+      ],
+      "truth_ray_direction_world": [
+        0.2101721554339842,
+        -0.9776623011322704,
+        -0.00202238101928882
+      ],
+      "surface_residual_m": {
+        "odom": 0.050387922479863456,
+        "truth": 0.053628278826000075,
+        "sensor_anchored_initial": 0.746500240818176
+      },
+      "nearest_surface": [
+        0.053628278826000075,
+        "side_barrier"
+      ],
+      "first_analytic_ray_hit": [
+        0.8651376320589467,
+        "box_front"
+      ],
+      "range_residual_m": 0.16708940727821153
+    },
+    {
+      "scan_id": "scan_00311",
+      "beam_index": 265,
+      "stamp_ns": 31200000000,
+      "theta_rad": -1.492255249992013,
+      "range_m": 3.4045658111572266,
+      "neighbor_ranges": [
+        3.1302731037139893,
+        3.260679006576538,
+        3.4045658111572266,
+        "Infinity",
+        "Infinity"
+      ],
+      "neighbor_start_index": 263,
+      "truth_world_point": [
+        3.9467206606666387,
+        -0.582769848993649,
+        0.17355057351103842
+      ],
+      "odom_world_point": [
+        3.952686027874281,
+        -0.5642563267782655,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        2.770579313460834,
+        2.6121885646440646,
+        0.17275746622467736
+      ],
+      "truth_ray_direction_world": [
+        0.34546001236088003,
+        -0.938433442281362,
+        0.0002329540183250243
+      ],
+      "surface_residual_m": {
+        "odom": 0.04731397212571897,
+        "truth": 0.053279339333361264,
+        "sensor_anchored_initial": 1.794070319471667
+      },
+      "nearest_surface": [
+        0.053279339333361264,
+        "wall_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.558793036963331,
+        "wall_front"
+      ],
+      "range_residual_m": 0.1542272258061046
+    }
+  ],
+  "largest_first_hit_range_residuals": [
+    {
+      "scan_id": "scan_00058",
+      "beam_index": 201,
+      "stamp_ns": 5900000000,
+      "theta_rad": -0.3752454910427332,
+      "range_m": 0.6530967950820923,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.6530967950820923,
+        0.6467730402946472,
+        0.6407578587532043
+      ],
+      "neighbor_start_index": 199,
+      "truth_world_point": [
+        1.0999446821254912,
+        0.3005334476394246,
+        0.17452144974360131
+      ],
+      "odom_world_point": [
+        1.0980419492511255,
+        0.3038704395976719,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.5330606062135033,
+        -0.02377312979999878,
+        0.1727573484315268
+      ],
+      "truth_ray_direction_world": [
+        0.8679939638055221,
+        0.49656739993442933,
+        0.002701133010234388
+      ],
+      "surface_residual_m": {
+        "odom": 0.0043375414020381375,
+        "truth": 0.0005363081681718484,
+        "sensor_anchored_initial": 0.16063942963276445
+      },
+      "nearest_surface": [
+        0.0005363081681718484,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.9941975847233886,
+        "wall_front"
+      ],
+      "range_residual_m": 3.3411007896412963
+    },
+    {
+      "scan_id": "scan_00054",
+      "beam_index": 188,
+      "stamp_ns": 5500000000,
+      "theta_rad": -0.14835288375616074,
+      "range_m": 0.6562192440032959,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.6562192440032959,
+        0.6499399542808533,
+        0.6439747214317322
+      ],
+      "neighbor_start_index": 186,
+      "truth_world_point": [
+        1.0999529888118333,
+        0.3031445644010051,
+        0.17464055412373902
+      ],
+      "odom_world_point": [
+        1.0982340071164647,
+        0.30636229918237395,
+        0.17300000000000001
+      ],
+      "truth_sensor_origin_world": [
+        0.5280913616764157,
+        -0.01871632036970892,
+        0.1727573481066303
+      ],
+      "truth_ray_direction_world": [
+        0.8714490353052576,
+        0.49047766841945506,
+        0.0028697817601632154
+      ],
+      "surface_residual_m": {
+        "odom": 0.0066028464885028275,
+        "truth": 0.003144915789632789,
+        "sensor_anchored_initial": 0.3030047128806262
+      },
+      "nearest_surface": [
+        0.003144915789632789,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.9840638954949537,
+        "wall_front"
+      ],
+      "range_residual_m": 3.3278446514916578
+    },
+    {
+      "scan_id": "scan_00061",
+      "beam_index": 207,
+      "stamp_ns": 6200000000,
+      "theta_rad": -0.4799651559442282,
+      "range_m": 0.6332207918167114,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.6332207918167114,
+        0.6272473335266113,
+        0.6214361786842346
+      ],
+      "neighbor_start_index": 205,
+      "truth_world_point": [
+        1.0999915308348704,
+        0.300018522529912,
+        0.17459563963939867
+      ],
+      "odom_world_point": [
+        1.0978818615983423,
+        0.3041827819309801,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.5468766448756174,
+        -0.008249372018175619,
+        0.1727519178179859
+      ],
+      "truth_ray_direction_world": [
+        0.8734945110888819,
+        0.4868252883226821,
+        0.0029116571111367615
+      ],
+      "surface_residual_m": {
+        "odom": 0.0046885152202707885,
+        "truth": 2.036690630250421e-05,
+        "sensor_anchored_initial": 0.10761141929137286
+      },
+      "nearest_surface": [
+        2.036690630250421e-05,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.9532284533989617,
+        "wall_front"
+      ],
+      "range_residual_m": 3.3200076615822502
+    },
+    {
+      "scan_id": "scan_00053",
+      "beam_index": 185,
+      "stamp_ns": 5400000000,
+      "theta_rad": -0.09599305130541325,
+      "range_m": 0.6551730632781982,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.6551730632781982,
+        0.6489915251731873,
+        0.6431198716163635
+      ],
+      "neighbor_start_index": 183,
+      "truth_world_point": [
+        1.0999522119114937,
+        0.3005640594201091,
+        0.1746494689744908
+      ],
+      "odom_world_point": [
+        1.0981830559475076,
+        0.30389587810060653,
+        0.17299999999999996
+      ],
+      "truth_sensor_origin_world": [
+        0.527044916272385,
+        -0.017280860827719638,
+        0.17275734808189708
+      ],
+      "truth_ray_direction_world": [
+        0.8744365843927286,
+        0.4851312394582775,
+        0.0028879711310571617
+      ],
+      "surface_residual_m": {
+        "odom": 0.004298738403842841,
+        "truth": 0.0005660801452240914,
+        "sensor_anchored_initial": 0.3372045086270002
+      },
+      "nearest_surface": [
+        0.0005660801452240914,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.971648883079936,
+        "wall_front"
+      ],
+      "range_residual_m": 3.3164758198017377
+    },
+    {
+      "scan_id": "scan_00064",
+      "beam_index": 209,
+      "stamp_ns": 6500000000,
+      "theta_rad": -0.5148717109113932,
+      "range_m": 0.5935864448547363,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.5935864448547363,
+        0.5884765982627869,
+        0.5836048126220703
+      ],
+      "neighbor_start_index": 207,
+      "truth_world_point": [
+        1.0999286886534976,
+        0.30009094638733297,
+        0.1742596153396485
+      ],
+      "odom_world_point": [
+        1.097806134558356,
+        0.30414695216684307,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.5716639624094759,
+        0.029390023744342797,
+        0.17275728320330724
+      ],
+      "truth_ray_direction_world": [
+        0.8899541605491,
+        0.4560429655856388,
+        0.0025309407742774882
+      ],
+      "surface_residual_m": {
+        "odom": 0.004691509122886193,
+        "truth": 0.00011557055641002016,
+        "sensor_anchored_initial": 0.10770428807114979
+      },
+      "nearest_surface": [
+        0.00011557055641002016,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.852261374310838,
+        "wall_front"
+      ],
+      "range_residual_m": 3.2586749294561015
+    },
+    {
+      "scan_id": "scan_00039",
+      "beam_index": 154,
+      "stamp_ns": 4000000000,
+      "theta_rad": 0.44505855068564415,
+      "range_m": 0.7013818621635437,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.7013818621635437,
+        0.6956980228424072,
+        0.6903135180473328
+      ],
+      "neighbor_start_index": 152,
+      "truth_world_point": [
+        1.0999999433423802,
+        0.3018700938314045,
+        0.17458614537675793
+      ],
+      "odom_world_point": [
+        1.1006365447925965,
+        0.30195245685547717,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.4669226130147539,
+        -3.430549031002102e-05,
+        0.1727574662248456
+      ],
+      "truth_ray_direction_world": [
+        0.9026143453079619,
+        0.43044226776899236,
+        0.0026072518417733846
+      ],
+      "surface_residual_m": {
+        "odom": 0.0019524568554771804,
+        "truth": 0.0018700938322627867,
+        "sensor_anchored_initial": 0.4969505306436216
+      },
+      "nearest_surface": [
+        0.0018700938322627867,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.9142712558814914,
+        "wall_front"
+      ],
+      "range_residual_m": 3.2128893937179477
+    },
+    {
+      "scan_id": "scan_00037",
+      "beam_index": 155,
+      "stamp_ns": 3800000000,
+      "theta_rad": 0.42760527320206165,
+      "range_m": 0.7286651134490967,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.7286651134490967,
+        0.7230257987976074,
+        0.717690110206604
+      ],
+      "neighbor_start_index": 153,
+      "truth_world_point": [
+        1.0999999141675114,
+        0.30208992279586877,
+        0.1746728832727351
+      ],
+      "odom_world_point": [
+        1.1007940655110589,
+        0.3021722785181631,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.4369226130973357,
+        -3.2025332381067974e-05,
+        0.17275746622473706
+      ],
+      "truth_ray_direction_world": [
+        0.9099890866622327,
+        0.41462386843000076,
+        0.0026286657788946676
+      ],
+      "surface_residual_m": {
+        "odom": 0.0021722785181630955,
+        "truth": 0.0020899227976313387,
+        "sensor_anchored_initial": 0.4669516672157971
+      },
+      "nearest_surface": [
+        0.0020899227976313387,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.9155166134703308,
+        "wall_front"
+      ],
+      "range_residual_m": 3.186851500021234
+    },
+    {
+      "scan_id": "scan_00068",
+      "beam_index": 212,
+      "stamp_ns": 6900000000,
+      "theta_rad": -0.5672315433621407,
+      "range_m": 0.5427228212356567,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.5427228212356567,
+        0.5386466383934021,
+        0.5346741080284119
+      ],
+      "neighbor_start_index": 210,
+      "truth_world_point": [
+        1.0999559122731164,
+        0.3013889783583637,
+        0.17408285388506864
+      ],
+      "odom_world_point": [
+        1.0981082196989256,
+        0.3048479840207769,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.6046658710513034,
+        0.07950144130661047,
+        0.17275746428486358
+      ],
+      "truth_ray_direction_world": [
+        0.9126022010538453,
+        0.40884136131693455,
+        0.0024421114210518395
+      ],
+      "surface_residual_m": {
+        "odom": 0.005204015927458503,
+        "truth": 0.0013896778791016734,
+        "sensor_anchored_initial": 0.10839547341665556
+      },
+      "nearest_surface": [
+        0.0013896778791016734,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.7204974139092237,
+        "wall_front"
+      ],
+      "range_residual_m": 3.177774592673567
+    },
+    {
+      "scan_id": "scan_00027",
+      "beam_index": 159,
+      "stamp_ns": 2800000000,
+      "theta_rad": 0.35779216326773167,
+      "range_m": 0.8680278062820435,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.8680278062820435,
+        0.8625323176383972,
+        0.8573655486106873
+      ],
+      "neighbor_start_index": 157,
+      "truth_world_point": [
+        1.0999998913771465,
+        0.3039071336861479,
+        0.1751066221750451
+      ],
+      "odom_world_point": [
+        1.1007527608491874,
+        0.3039895145797171,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.28692261353398574,
+        -2.0644248499583257e-05,
+        0.17275746622448393
+      ],
+      "truth_ray_direction_world": [
+        0.9366949675561109,
+        0.35013599303510545,
+        0.0027063141682328435
+      ],
+      "surface_residual_m": {
+        "odom": 0.003989514579717135,
+        "truth": 0.003907133687657844,
+        "sensor_anchored_initial": 0.31697126675915216
+      },
+      "nearest_surface": [
+        0.003907133687657844,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.964019787736918,
+        "wall_front"
+      ],
+      "range_residual_m": 3.0959919814548744
+    },
+    {
+      "scan_id": "scan_00024",
+      "beam_index": 160,
+      "stamp_ns": 2500000000,
+      "theta_rad": 0.34033888578414917,
+      "range_m": 0.9102694988250732,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.9102694988250732,
+        0.9048168063163757,
+        0.8997014164924622
+      ],
+      "neighbor_start_index": 158,
+      "truth_world_point": [
+        1.0999999683602013,
+        0.30377162831555876,
+        0.17523673226929712
+      ],
+      "odom_world_point": [
+        1.1007819682687214,
+        0.30385397004062703,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.24192261366087026,
+        -1.7224480801908998e-05,
+        0.1727574662247842
+      ],
+      "truth_ray_direction_world": [
+        0.9426629759723807,
+        0.3337350676788302,
+        0.002723661561452969
+      ],
+      "surface_residual_m": {
+        "odom": 0.0038539700406270416,
+        "truth": 0.003771628315691484,
+        "sensor_anchored_initial": 0.2719731791438706
+      },
+      "nearest_surface": [
+        0.003771628315691484,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.9866606434421357,
+        "wall_front"
+      ],
+      "range_residual_m": 3.0763911446170624
+    },
+    {
+      "scan_id": "scan_00115",
+      "beam_index": 272,
+      "stamp_ns": 11600000000,
+      "theta_rad": -1.6144281923770905,
+      "range_m": 0.6282999515533447,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.6282999515533447,
+        0.6135991215705872,
+        0.5997498035430908
+      ],
+      "neighbor_start_index": 270,
+      "truth_world_point": [
+        1.501580519763937,
+        0.3001568953319861,
+        0.1726820717763258
+      ],
+      "odom_world_point": [
+        1.4993807373554704,
+        0.305206031021053,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.9924236402406539,
+        0.6682874366780222,
+        0.1727574662247147
+      ],
+      "truth_ray_direction_world": [
+        0.8103723042863453,
+        -0.5859152788980926,
+        -0.00011999753971408509
+      ],
+      "surface_residual_m": {
+        "odom": 0.0052060310210529925,
+        "truth": 0.0015882880309925629,
+        "sensor_anchored_initial": 0.0574089398598411
+      },
+      "nearest_surface": [
+        0.0015882880309925629,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        3.7006842367310058,
+        "wall_bottom"
+      ],
+      "range_residual_m": 3.072384285177661
+    },
+    {
+      "scan_id": "scan_00021",
+      "beam_index": 161,
+      "stamp_ns": 2200000000,
+      "theta_rad": 0.3228856083005667,
+      "range_m": 0.9522678852081299,
+      "neighbor_ranges": [
+        "Infinity",
+        "Infinity",
+        0.9522678852081299,
+        0.9468843936920166,
+        0.9418463110923767
+      ],
+      "neighbor_start_index": 159,
+      "truth_world_point": [
+        1.1000000220889936,
+        0.30207643015832925,
+        0.17536685881457606
+      ],
+      "odom_world_point": [
+        1.1008112472044518,
+        0.3021588009566097,
+        0.173
+      ],
+      "truth_sensor_origin_world": [
+        0.1969226137791975,
+        -1.3806144557161947e-05,
+        0.17275746622394972
+      ],
+      "truth_ray_direction_world": [
+        0.9483438666131406,
+        0.3172324101183575,
+        0.002740187536678345
+      ],
+      "surface_residual_m": {
+        "odom": 0.0021588009566096966,
+        "truth": 0.0020764301583292566,
+        "sensor_anchored_initial": 0.22695578020854815
+      },
+      "nearest_surface": [
+        0.0020764301583292566,
+        "box_front"
+      ],
+      "first_analytic_ray_hit": [
+        4.0102303817315645,
+        "wall_front"
+      ],
+      "range_residual_m": 3.0579624965234347
+    }
+  ],
+  "surface_residual_counts_over_thresholds": {
+    "odom": {
+      "0.05": 22,
+      "0.1": 6,
+      "0.25": 2,
+      "0.5": 1
+    },
+    "truth": {
+      "0.05": 20,
+      "0.1": 6,
+      "0.25": 2,
+      "0.5": 1
+    },
+    "sensor_anchored_initial": {
+      "0.05": 91432,
+      "0.1": 84861,
+      "0.25": 69482,
+      "0.5": 49708
+    }
+  },
+  "checkpoint_scans": [
+    {
+      "label": "initial",
+      "scan_id": "scan_00000",
+      "stamp_ns": 100000000,
+      "odom_pose_xy_yaw": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_points": 315,
+      "surface_residual_m": {
+        "odom": {
+          "count": 315,
+          "mean": 0.0015175853451199091,
+          "median": 6.012991087650521e-05,
+          "p95": 0.006976046922425305,
+          "max": 0.041815192671810664,
+          "min": 2.700912267838973e-06
+        },
+        "truth": {
+          "count": 315,
+          "mean": 0.001105884758403345,
+          "median": 1.3430628942323608e-07,
+          "p95": 0.0066467161670628605,
+          "max": 0.04078240850816606,
+          "min": 1.1860024073939712e-10
+        },
+        "sensor_anchored_initial": {
+          "count": 315,
+          "mean": 0.0015175853451199091,
+          "median": 6.012991087650521e-05,
+          "p95": 0.006976046922425305,
+          "max": 0.041815192671810664,
+          "min": 2.700912267838973e-06
+        }
+      }
+    },
+    {
+      "label": "translated",
+      "scan_id": "scan_00079",
+      "stamp_ns": 8000000000,
+      "odom_pose_xy_yaw": [
+        0.7102430587770928,
+        0.2436161919842298,
+        0.9935685701438857
+      ],
+      "valid_points": 324,
+      "surface_residual_m": {
+        "odom": {
+          "count": 324,
+          "mean": 0.008005074795314442,
+          "median": 0.004662796909161715,
+          "p95": 0.03030202211823002,
+          "max": 0.043845900866430476,
+          "min": 3.193535597145747e-05
+        },
+        "truth": {
+          "count": 324,
+          "mean": 0.006623305332612336,
+          "median": 0.0032052016462448263,
+          "p95": 0.025263386192650117,
+          "max": 0.034577281995169074,
+          "min": 3.652601536230371e-07
+        },
+        "sensor_anchored_initial": {
+          "count": 324,
+          "mean": 0.506272806681812,
+          "median": 0.49864261133861665,
+          "p95": 1.3205268011925622,
+          "max": 1.4626934262193587,
+          "min": 0.0010207662466434897
+        }
+      }
+    },
+    {
+      "label": "after_turn",
+      "scan_id": "scan_00055",
+      "stamp_ns": 5600000000,
+      "odom_pose_xy_yaw": [
+        0.5516616423796592,
+        3.309869352456322e-05,
+        0.7245013489208639
+      ],
+      "valid_points": 323,
+      "surface_residual_m": {
+        "odom": {
+          "count": 323,
+          "mean": 0.006229490855352017,
+          "median": 0.0028485473658497185,
+          "p95": 0.026167536347119755,
+          "max": 0.049483838990501905,
+          "min": 1.4321055725963205e-05
+        },
+        "truth": {
+          "count": 323,
+          "mean": 0.005357405717043331,
+          "median": 0.0001300125839129862,
+          "p95": 0.030774738510542278,
+          "max": 0.0422044065068059,
+          "min": 2.528829146086764e-09
+        },
+        "sensor_anchored_initial": {
+          "count": 323,
+          "mean": 0.3544717431064205,
+          "median": 0.25913369672781084,
+          "p95": 0.9980332316568139,
+          "max": 1.3236945719281599,
+          "min": 0.0021565701990668984
+        }
+      }
+    },
+    {
+      "label": "final",
+      "scan_id": "scan_00362",
+      "stamp_ns": 36300000000,
+      "odom_pose_xy_yaw": [
+        3.2926422467838576,
+        2.6412069741324165,
+        5.2562121322097255e-16
+      ],
+      "valid_points": 265,
+      "surface_residual_m": {
+        "odom": {
+          "count": 265,
+          "mean": 0.015543877084302937,
+          "median": 0.0157515220177471,
+          "p95": 0.027293721308727155,
+          "max": 0.04741466098896385,
+          "min": 0.0003924946021340858
+        },
+        "truth": {
+          "count": 265,
+          "mean": 0.0019377785849882662,
+          "median": 9.368671923137839e-05,
+          "p95": 0.01225212021133347,
+          "max": 0.0353554831105356,
+          "min": 1.4455513586142388e-07
+        },
+        "sensor_anchored_initial": {
+          "count": 265,
+          "mean": 0.5789092742733551,
+          "median": 0.7208985140427995,
+          "p95": 0.9416348361726388,
+          "max": 1.7622699337413104,
+          "min": 0.002438406893241929
+        }
+      }
+    }
+  ],
+  "initial_ros_messages_missing": {
+    "encoder_stamps": [
+      20000000,
+      40000000,
+      60000000
+    ],
+    "truth_stamps": [
+      20000000,
+      40000000
+    ]
+  },
+  "tolerances": {
+    "same_data_recalculation_m_or_matrix": 1e-09,
+    "final_stop_speed_m_s": 0.005,
+    "final_stop_yaw_rad_s": 0.005,
+    "note": "Audit diagnostics, not professor requirements or physical safety specifications."
+  },
+  "source_sha256": {
+    "attempts/20261018T203622Z/execution.json": "e680bd1308ecc244f0df89b4443ad451dcbe7f2e4f05924b9f5a6196f3825442",
+    "attempts/20261018T203622Z/geometry.json": "ed89958922d1fdf66455466b1766a9d5e3dcf87d0fcd72f62d90a0942ceea747",
+    "attempts/20261018T203622Z/sensor_config.json": "be4b9ed81664bdcfe18a380294d46b211cefb99f9138de135ac72a48d6f5b138",
+    "attempts/20261018T203622Z/odom_origin.json": "e2eb7422d72a3638c912e906f75992b1e0159547ce04c8ae58a20a380964a20a",
+    "attempts/20261018T203622Z/mapping_summary.json": "b30a726a15e24d1ef77003744c642039697443bf9c2743d504dd22d8a6bef14e",
+    "attempts/20261018T203622Z/encoders_native.jsonl": "ce6d8dd43b8460fd4fc32870be5ff22246e83648662758a11e95c67f57f3f637",
+    "attempts/20261018T203622Z/encoders_ros.jsonl": "7e9e59109acba40c17a1c6b059abd46540ed665e84b6e4d9bdacc89cea1068b6",
+    "attempts/20261018T203622Z/truth_native.jsonl": "0fc82e012b980e3f645fb16b92a3abab528c1371014732d6b236501ded0bf2f2",
+    "attempts/20261018T203622Z/truth_ros.jsonl": "780cae0556cb1423eed312239c4873a1fdc3107a4990e4294e0f906c61100ccb",
+    "attempts/20261018T203622Z/sensor_acquisitions.jsonl": "62e180329261e970a02e03160ee21cc984ec198cafa9e5b3095f57a5b49fdf8f",
+    "attempts/20261018T203622Z/scans.jsonl": "a774cc502725be996c74a99034c13e02e1bb7c84d7ac3cc9eb1c84bd30f4c2a6",
+    "attempts/20261018T203622Z/odom.jsonl": "bf8d2fc09a7239a25a47dc48abe9b5ca9f0b648726dbad0f39bef58857eb47d4",
+    "attempts/20261018T203622Z/tf.jsonl": "2f3537da1e09d3ba4a9fc2e71b85424b7f363898054e9a32f93d896c55c05b5b",
+    "attempts/20261018T203622Z/tf_static.jsonl": "7f39e75d0ff28d7083f6f3eae49744b9f479cfcb39507fa8a850c457abcbc5b9",
+    "attempts/20261018T203622Z/clock.jsonl": "286745309aa06ef3fde0d98519dcba6802c9abb5e3d4794a69fd69efc874343b",
+    "attempts/20261018T203622Z/scan_transforms.jsonl": "0cdd1643728630688a01ea380c71f70076506e827ea472e1888f190570d5046c",
+    "attempts/20261018T203622Z/scan_filtering.jsonl": "1dc8d2314fd431f168d2962eeadeb68860509b0f5fe309c47ff8dfe95835f8da",
+    "attempts/20261018T203622Z/coverage.csv": "2792a2309e8b7970e836f90387037bba408a65205a3118a6c9432c4b51c00507",
+    "attempts/20261018T203622Z/points_odom.csv": "6f0072461885fa34931336b70edf1189f912951b1ac6256e3dff2fb847f2fd28",
+    "attempts/20261018T203622Z/scenario.wbt": "9796448a582df123ce33ad177172c6a92bbe10d712ad0b5e617a31f8ef7159f1",
+    "attempts/20261018T203622Z/controller/commands.jsonl": "9e63c58269cb327ecb4ef036491a54b680cb9f83b97a4a99adfc9cf3411cbd81",
+    "attempts/20261018T203622Z/controller/events.json": "1f6ec739aff99843a515d9ab1b84a1fda1124b0bd2abeeedb693e42943f8998b",
+    "attempts/20261018T203622Z/controller/controller_summary.json": "50f3e78eeeaf960a809f2153727cd5e6ca8066eef7433e9c969fa5a49dcba5a3",
+    "attempts/20261018T203622Z/robot.urdf": "13e7076f4bc38df5bb753b44a72ddedd44627833f0484980234a24449f9ead3e",
+    "attempts/20261018T203622Z/scripts/map_collector.py": "377fff1a6f237fbc832bb1930e180429db79349f4e274572a424bf5e0e90024d",
+    "attempts/20261018T203622Z/scripts/odom_driver.py": "0c4a75b0384c10df96b51a3b05943c67d9ba618478d51ac0fcb1cff0233725f5",
+    "attempts/20261018T203622Z/scripts/reactive_controller.py": "aa4dee75292f90985cdc08cc0beeb1ad370d1ea8bb0cb11ed43985c0263f1c82",
+    "attempts/20261018T203622Z/scripts/run_mapping.py": "0de908daff21961e5bd3a3e3fe32110c6cbc5b803dba87dbb907a65dc7999d74",
+    "fontes/SRI03-pagina-035.txt": "4c6049f8d3870270ff62589231c3ee0dc1a6cd9a66f9acb712a9294719cac7d9",
+    "fontes/SRI03-pagina-036.txt": "48f44bd655de2aeb5bc4d87a5abee0c7e30d05eebfbffc0ab11b013d7cbd6592",
+    "fontes/SRI03-pagina-037.txt": "055f041183a6425ef2638542469d955ebb6027828b7e0c27fdaf55777316987d",
+    "fontes/SRI4-TF-pagina-034.txt": "08bc0650983fba8161ebcfa05e712f83b42fa3927c79219b3039af37a1588364",
+    "fontes/SRI4-TF-pagina-035.png": "1a09cc5e1e1b738b139224fb1e950b3480ceddf4ed66e99cf3a5e75ee9ba165a",
+    "fontes/SRI4-TF-pagina-035.txt": "63b33f626b70d51383abf38de4863ed614eb070ecb9f0996c6495401a7821425",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto": "89e959fd20a4587c2228831d902d19490b55a62920786b7762a8b3ed31d16af7",
+    "assets/webots/projects/devices/robotis/protos/RobotisLds01.proto": "8b4691004c5c49250d432e5c74ff69cf8e04bf9aca83df7f9f236d0ab04ca4d0",
+    "assets/webots/projects/appearances/protos/TireRubber.proto": "44d494d487f2099338327349e03b6bb35da00936d6217ce306ab1e94c3e82222",
+    "assets/webots/projects/appearances/protos/Pcb.proto": "31a12b1b730dd258640f49d94215949f0b696ae5b4bb5e516d2f49354acbe765",
+    "assets/webots/projects/appearances/protos/RoughPolymer.proto": "e0046e944d7c4f97fb8f750987225aa026587b5c2313969a7cf09a0612bfd2ae",
+    "assets/webots/projects/appearances/protos/MattePaint.proto": "65911291cb96c9dfd9e43cd216fd4622fc077333c980f1a742c55859f4b51000",
+    "assets/webots/projects/appearances/protos/BrushedAluminium.proto": "d2a2cd1c15c69d62ae9add8ff79f413ae5177c12a981dcaeb8002a11cc04d4ad",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_shape.obj": "370f6af06ce775db05329435aab7ee1340dd7d43d05c9988876e8416d98db4a6",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/inner_wheel.obj": "dea5ca4e522fa7bbd31a12b578612fdcaf4f71ed49867e7413e04d13831ad71e",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/tire.obj": "31dcdf234359ebf57254e16f1147dcb2a177a57c954cc2d79116278fc15a2431",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/wheel_support.obj": "4e04b9a17a2024895dac2b72cd6e86fcda0da7bb235eedd495499ee1fd537e02",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/motors.obj": "c4aec129c8d8e3d7e425c829d2574d009cd7413b043718d409ffa818659aa058",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/cards.obj": "23afaca4fa2580d3851e56df70f2e1037dfd83c8dc58463adfabb0fe28ce9216",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/holders.obj": "7d03bad67db3b7e6cd23c793baad0eb78fac9276744921b6643f66d554b689c4",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/body_floor.obj": "d989200a3bececd8260f9f928608ead6081c78183a69bc26680ec72e0e7a6ec6",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/battery.obj": "0f6bf2d0a52aa985b8ebb608a4ed42a91206b19755ef92450a242a72d05e9929",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/screws.obj": "1ed40c596b1fb01b9362b855b18a06d156009b99f8c7ff9c16bd68bec8ac8313",
+    "assets/webots/projects/robots/robotis/turtlebot/protos/meshes/bars.obj": "081b0edb5380f89933c5be166e8c6f0897fea3b3d0185ca84c92975575e9b770",
+    "assets/webots/projects/objects/factory/tools/protos/CapScrew.proto": "ac5ac0ccb4ebe3a7ae7f865a7c89421a1399cab5d1f79279136638399f692815",
+    "assets/webots/projects/devices/robotis/protos/meshes/turret.obj": "781ed43955e342b027c4b9159b7e1f194d180f40f04ab8754c2c6987a67de64a",
+    "assets/webots/projects/devices/robotis/protos/meshes/wheel.obj": "025e3824da681ea29103f09d1c7094978e0c26edc63874f320f29f4d0932b817",
+    "assets/webots/projects/devices/robotis/protos/meshes/belt.obj": "555825d710c30ba653df4e5aca102d0cc029c3651f9d17392ba8ca7ac786c5e9",
+    "assets/webots/projects/devices/robotis/protos/meshes/base.obj": "86a03d78a2090915452dede05057d559f2b789a46217ecc23a8ba9854315c59d",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_base_color.jpg": "49f65cb0cdc79aab41f9664ae2b1c7f3eda100fd312da42b89e0a7fa1caa12ec",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_roughness.jpg": "efcbbbe0ce039d0ad618efc53a677a1d193fb9c717751b8170bf83040a0b65d3",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_normal.jpg": "d4774f6112411cbeff354c71c8789157e1cee8313c02094a59ed0bd6d4343f7a",
+    "assets/webots/projects/appearances/protos/textures/tire_rubber/bike_tire_rubber_occlusion.jpg": "239b5c3d16860a14d8569c12a3005c5c97c2135b08a121df9adc5b6c45800865",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_base_color.jpg": "a61d9b9df781c82956c39c4fa917f3fc1193ce8ad5344034835944cdf6ca8ed1",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_roughness.jpg": "a39885ae7e9fc085e622cf999f21665f3bd160e62ad52270ba9a6d9b819bd131",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_metalness.jpg": "09eee9d2f31cc67a83512056b2d5f0d02176e43483c6267f0cd86a13e770bd0c",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_normal.jpg": "45e9c39b19856a5e9d276cf3b0450f08b03b55def7e2c4189ffcea3ffd2d1102",
+    "assets/webots/projects/appearances/protos/textures/pcb/pcb_occlusion.jpg": "4d861dfca6bd7b82a9467a4ef2c18167e1e3c68ba4e16c37095273a93e988c75",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_roughness.jpg": "22d41d0b5b5c7459b5fea7bebe8217b468d87a0927ca97207e7c863c96c2e065",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_normal.jpg": "358eabe39b7b9b0c8095ba7a2439ca392ed9a03f86223902039c39d39fd2da35",
+    "assets/webots/projects/appearances/protos/textures/rough_polymer/rough_polymer_occlusion.jpg": "34c312d7a4a97805f527991d2267fd1f56e740c822955495a4798f88e19b2acd",
+    "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_base_color.jpg": "c2364d95b565f27664f09cd06878497e86d8a5a147c43ca1636fbf3a81f2c305",
+    "assets/webots/projects/appearances/protos/textures/matte_car_paint/matte_car_paint_roughness.jpg": "0369c04c58d217621de852dad09c5d6e0c0fc2e99797853e28632811eb4cf759",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg": "02ac2298bf255e55b66e90f329fa3437b4460982bf14277640cbf17307c478f1",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg": "b5bc119049432c574651c0a90b3431fc7ab9abc5688e34d31a77ae89d53fdb16",
+    "assets/webots/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg": "e184e5b17cce514c5afa9efacd020d07f69da6caf20670220b2d46747e8c2e6d",
+    "assets/webots/projects/appearances/protos/OldSteel.proto": "1e1b15289f8c4171284074f4c48c4ed269b4961a4a09bb4d1b1c1b345c311be8",
+    "assets/webots/projects/appearances/protos/ScrewThread.proto": "987e0d56e586f6ddc0b2f618b4698b56f44516238dd0cdeabd4a0347d3bf2505",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg": "9d8baefa0bbea8705d05647ef65b26b8f2f1ba07db9d39adc0d0cf8244b4d76a",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg": "8397d0de9496e78ebcd7b218b4816d5d8fa383c9a9f1765d931fc0df5932b0b0",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg": "de80c5afea7a1f445f0d2bc7f83b3757f9eb616b0f6fcd59675d56882fc653c4",
+    "assets/webots/projects/appearances/protos/textures/old_steel/old_steel_normal.jpg": "7b62dc4ae5bd2fc4c297157c463c2836fd1ea1611e743c680f33c725265ef435",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_base_color.jpg": "a86765be53058e2364acf3196998865e702a0cdd059a2c478947ee28b374b4d4",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_roughness.jpg": "49865d4f1669335705a8ed2042bb6b46a3465d7af8ae9af8004b3e342dca4c21",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_normal.jpg": "d91fcfd1e2fa6f77784c72464b49e96d9b477e775861b5b694c4b2a2c4cf73af",
+    "assets/webots/projects/appearances/protos/textures/screw_thread/screw_thread_occlusion.jpg": "31d63b395bf4117e0e9b3e3233ccfb324f91f5e16b9f8a88fabbb022d2f80ef7",
+    "assets/manifest.json": "d07727252d848d049a1e8f3f233328901aaa3d0333c2a46f6a8ca67d2419cfc3",
+    "assets/odometry_parameter_source.json": "8afebe1caf0d505dcb7054f842892e74c4a2cec4c85180a4c86433c092596f1f",
+    "assets/ros2control_source.yml": "a03a1082e4ccd6b6a3bd358c7f228ce5cb467e781f34c780b9b5ee9b44c7a457",
+    "resultados/selected_run.json": "f9730165e5b86c8b6a1fa78444a05ca223208b048129fb35cffbd471c054fde5"
+  },
+  "method": "stdlib-only alternate midpoint-sinc encoder integration, matrix projection of all valid points, analytic surfaces and rays; no executor imports",
+  "limitations": [
+    "No SLAM, loop closure, global localization, or real-world validation.",
+    "Odometry is planar encoder integration with the preserved official calibration; truth is an independent evaluation reference.",
+    "LiDAR is a noise-zero fixed-render snapshot with time_increment zero; no physical sequential-scan deskew was tested.",
+    "The capture has no intentionally corrupted scans, clock resets, or TF-loss injections; those guards were reviewed in code only.",
+    "Surface residual is distance to known XY boundaries, not occupied/free-space accuracy or absolute mapping accuracy.",
+    "Rendering/cylindrical reprojection, depth precision, body tilt and wheel odometry contribute residuals even with configured noise zero.",
+    "Repeated visits to the same surface at different acquisition times are valid distinct observations; no geographic deduplication is claimed."
+  ]
+}

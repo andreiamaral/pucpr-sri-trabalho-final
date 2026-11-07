@@ -1,0 +1,61 @@
+{
+  "inputs": {
+    "visuais/generate_figures.py": "6128108def0bddf2f009cb299c4e2e3e2dc405606f230cf55b7cf928d24e3e0e",
+    "audit_detection.py": "a9656cbe1b82d0f299599058d81a7e80af90077de21c09a1017ffa7741822f56",
+    "attempts/20261019T004800Z_train/training/results.csv": "8775b4e602f21d17a7dadcbc7c2b1bc90bfa4bdbed10a4ebbd1843b4072ecbbe",
+    "resultados/contagens/metrics.json": "13b27bc79f6d597ed381c273188d63b1c5b1877b7a0fd6fb18851b80ad5b8aff",
+    "resultados/dataset_manifest_selected.json": "6382fd55bbf9b2f23434cf167f2155a0eeaeb246581ae6c23a6f4f8cf5fa553c",
+    "attempts/20261019T005228Z_evaluate/predictions_test.jsonl": "ac1d55d572b428094cd670e5946062fd5bc780ec386fe6e14892a6a03aa2b119",
+    "ros/selection.json": "ab19239a5d342000bcf6e9c4acc7ebeb38a51edfefd7ee9a3ba921b9e01de3e2"
+  },
+  "sample": [
+    {
+      "image_path": "datasets/original/images/test/image1264.jpg",
+      "image_sha256": "0032ffc707c407bda80b804124b1f4e782320da56e4c8e2e81b1c477abf9f244",
+      "tp": 5,
+      "fp": 7,
+      "fn": 27
+    },
+    {
+      "image_path": "datasets/original/images/test/image1133.jpg",
+      "image_sha256": "060258f5709aa420d2997e52dd74e39d10c0b7e557fec102c265189122cc5470",
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "image_path": "datasets/original/images/test/image160.jpg",
+      "image_sha256": "08c5a64df7439897ae585bc16676de65d586143280883c990b19d851bea66bf4",
+      "tp": 5,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "image_path": "datasets/original/images/test/image714.jpeg",
+      "image_sha256": "0abe1730be3da9a15120631ee41a8c3ed7fe66584af691df4d0c30080cc96932",
+      "tp": 0,
+      "fp": 2,
+      "fn": 1
+    },
+    {
+      "image_path": "datasets/original/images/test/image934.jpg",
+      "image_sha256": "0d78ba7db328800407b17690037ab53a1a3b6995a0217c491dba0dcca11d094d",
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_path": "datasets/original/images/test/image810.jpg",
+      "image_sha256": "1112220834864b909cdf4916b51ad54d797869294a41e0cbf48e5d38c46f4977",
+      "tp": 2,
+      "fp": 2,
+      "fn": 2
+    }
+  ],
+  "outputs": {
+    "amostra_teste.png": "ad2403fd05123493b4483d172aff555e223fa8b3cb9277b2343a9f75a9f838a8",
+    "curvas_treino.png": "e6f9835c9f0bd4a39b290a18b1f47ba5541965e0700ee7213e3083c99b7cf298",
+    "metricas_teste.png": "8f8a1e0b669391fdf889a1b6693bfba2377ccadf30b48eef83662f39f6b68ac9"
+  },
+  "scope": "Figures only from preserved training history and frozen test outputs; no model or threshold selection."
+}

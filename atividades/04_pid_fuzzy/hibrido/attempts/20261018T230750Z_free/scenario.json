@@ -1,0 +1,258 @@
+{
+  "scenario": "free",
+  "rho_tolerance_m": 0.035,
+  "truth_diagnostic_tolerance_m": 0.08,
+  "settle_s": 0.5,
+  "terminal_hold_s": 1.2,
+  "warmup_s": 0.6,
+  "odom_stale_wall_s": 0.5,
+  "odom_stale_sim_s": 0.5,
+  "scan_stale_wall_s": 0.35,
+  "scan_stale_sim_s": 0.35,
+  "max_control_dt_s": 0.2,
+  "sim_timeout_s": 90.0,
+  "wall_timeout_s": 145.0,
+  "turn_enter_rad": 0.55,
+  "turn_release_rad": 0.2,
+  "obstacles": [],
+  "avoid_enter_front_m": 0.65,
+  "avoid_exit_front_m": 0.85,
+  "emergency_front_m": 0.28,
+  "emergency_w_rad_s": 0.65,
+  "clear_hold_s": 0.4,
+  "avoid_min_s": 0.6,
+  "corridor_half_width_m": 0.2,
+  "conservative_base_radius_m": 0.12,
+  "minimum_diagnostic_clearance_m": 0.03,
+  "fuzzy_avoid": {
+    "input_memberships": {
+      "front": {
+        "blocked": [
+          "trap",
+          0.12,
+          0.12,
+          0.4,
+          0.7
+        ],
+        "clear": [
+          "trap",
+          0.5,
+          0.9,
+          3.5,
+          3.5
+        ]
+      },
+      "side": {
+        "close": [
+          "trap",
+          0.12,
+          0.12,
+          0.3,
+          0.42
+        ],
+        "ideal": [
+          "tri",
+          0.3,
+          0.48,
+          0.7
+        ],
+        "far": [
+          "trap",
+          0.48,
+          0.8,
+          3.5,
+          3.5
+        ]
+      }
+    },
+    "linear": {
+      "universe": [
+        0.0,
+        0.1
+      ],
+      "grid_points": 201,
+      "outputs": {
+        "slow": [
+          "tri",
+          0.0,
+          0.015,
+          0.03
+        ],
+        "medium": [
+          "tri",
+          0.02,
+          0.045,
+          0.07
+        ],
+        "fast": [
+          "trap",
+          0.06,
+          0.09,
+          0.1,
+          0.1
+        ]
+      },
+      "rules": [
+        {
+          "if": [
+            [
+              "front",
+              "blocked"
+            ]
+          ],
+          "then": "slow"
+        },
+        {
+          "if": [
+            [
+              "front",
+              "clear"
+            ],
+            [
+              "side",
+              "close"
+            ]
+          ],
+          "then": "medium"
+        },
+        {
+          "if": [
+            [
+              "front",
+              "clear"
+            ],
+            [
+              "side",
+              "ideal"
+            ]
+          ],
+          "then": "fast"
+        },
+        {
+          "if": [
+            [
+              "front",
+              "clear"
+            ],
+            [
+              "side",
+              "far"
+            ]
+          ],
+          "then": "medium"
+        }
+      ]
+    },
+    "angular": {
+      "universe": [
+        -0.5,
+        0.65
+      ],
+      "grid_points": 461,
+      "outputs": {
+        "toward_slow": [
+          "tri",
+          -0.5,
+          -0.3,
+          -0.1
+        ],
+        "zero": [
+          "tri",
+          -0.1,
+          0.0,
+          0.1
+        ],
+        "away_slow": [
+          "tri",
+          0.1,
+          0.3,
+          0.5
+        ],
+        "away_fast": [
+          "trap",
+          0.4,
+          0.6,
+          0.65,
+          0.65
+        ]
+      },
+      "rules": [
+        {
+          "if": [
+            [
+              "front",
+              "blocked"
+            ]
+          ],
+          "then": "away_fast"
+        },
+        {
+          "if": [
+            [
+              "front",
+              "clear"
+            ],
+            [
+              "side",
+              "close"
+            ]
+          ],
+          "then": "away_slow"
+        },
+        {
+          "if": [
+            [
+              "front",
+              "clear"
+            ],
+            [
+              "side",
+              "ideal"
+            ]
+          ],
+          "then": "zero"
+        },
+        {
+          "if": [
+            [
+              "front",
+              "clear"
+            ],
+            [
+              "side",
+              "far"
+            ]
+          ],
+          "then": "toward_slow"
+        }
+      ]
+    },
+    "convention": "positive angular output means away from obstacle; multiply by locked turn_sign (+left/-right)"
+  },
+  "pid_linear": {
+    "kp": 0.8,
+    "ki": 0.03,
+    "kd": 0.08,
+    "derivative_tau_s": 0.12,
+    "integral_limit": 1.0,
+    "output_min": 0.0,
+    "output_max": 0.15
+  },
+  "pid_angular": {
+    "kp": 2.2,
+    "ki": 0.05,
+    "kd": 0.15,
+    "derivative_tau_s": 0.12,
+    "integral_limit": 1.0,
+    "output_min": -0.8,
+    "output_max": 0.8
+  },
+  "target_odom_xy": [
+    2.4,
+    0.0
+  ],
+  "expected_terminal": "ARRIVED",
+  "seed": 199,
+  "target_frame": "odom",
+  "sensor_feedback": "wheel encoder odometry and native LiDAR only; truth evaluation separate"
+}

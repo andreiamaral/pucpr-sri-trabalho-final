@@ -1,0 +1,27 @@
+{
+  "all_passed": true,
+  "check_count": 20,
+  "checks": [
+    "analytical micro counts at all thresholds",
+    "analytical ratios",
+    "duplicate detection is FP",
+    "wrong class creates FP and FN",
+    "inclusive confidence equality .25 .50 .75",
+    "inclusive IoU equality and original indices",
+    "empty denominators are null",
+    "FN-only F1 zero while precision null",
+    "one audit record per image class threshold",
+    "CSV rows and null serialization",
+    "score and IoU ties use original indices",
+    "maximum IoU beats earlier GT index",
+    "outside GT preserved without clipping",
+    "reject missing prediction image",
+    "reject duplicate prediction image",
+    "reject out of range class",
+    "reject nonfinite box",
+    "reject nonfinite confidence",
+    "reject dimensions mismatch",
+    "invalid inputs create no output"
+  ],
+  "data": "artificial fixtures only; temporary files removed"
+}

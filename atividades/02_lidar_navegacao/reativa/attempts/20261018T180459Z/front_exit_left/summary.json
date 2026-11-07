@@ -1,0 +1,136 @@
+{
+  "name": "front_exit_left",
+  "folder": "attempts/20261018T180459Z/front_exit_left",
+  "config": {
+    "duration": 25.0,
+    "obstacles": [
+      {
+        "name": "front",
+        "center": [
+          1.3,
+          0,
+          0.25
+        ],
+        "size": [
+          0.4,
+          0.6,
+          0.5
+        ]
+      },
+      {
+        "name": "right_side",
+        "center": [
+          0.7,
+          -0.55,
+          0.25
+        ],
+        "size": [
+          1.4,
+          0.3,
+          0.5
+        ]
+      }
+    ],
+    "expected_turn": "TURN_LEFT",
+    "drop_after": null,
+    "name": "front_exit_left",
+    "model": "official Webots R2025a TurtleBot3Burger",
+    "sensor_noise": 0,
+    "conservative_base_radius_m": 0.12,
+    "scan_sensor_translation_in_base": [
+      -0.03,
+      0,
+      0.173
+    ],
+    "pose_used_by_controller": false
+  },
+  "metrics": {
+    "received_scans": 231,
+    "accepted_scans": 231,
+    "truth_samples": 1302,
+    "command_samples": 604,
+    "path_length_m": 3.3961605339621257,
+    "net_displacement_m": 3.1713362971885855,
+    "final_pose_xyyaw": [
+      2.060404261233452,
+      2.4108282280794557,
+      1.0118034545483916
+    ],
+    "max_x_m": 2.0604045365481034,
+    "min_conservative_clearance_m": 0.18522149478677546,
+    "conservative_base_radius_m": 0.12,
+    "max_tilt_deg": 0.8886506826850685,
+    "max_contact_total_count": 5,
+    "max_contact_obstacle_count": 0,
+    "expected_turn": "TURN_LEFT",
+    "observed_first_turn": "TURN_LEFT",
+    "turn_start_sim_s": 4.3,
+    "resume_sim_s": 6.0600000000000005,
+    "post_turn_path_m": 2.843746323884152,
+    "final_actual_v_m_s": -3.1115820251347856e-08,
+    "final_actual_w_rad_s": 8.861889508641948e-12,
+    "final_state": "FINISHED",
+    "scan_header_clock": "ROS system/wall epoch; not Webots sim time",
+    "ground_truth_clock": "Webots simulation seconds",
+    "angle_increment_first": -0.017501894384622574,
+    "beams_per_scan": [
+      360
+    ]
+  },
+  "checks": [
+    {
+      "name": "controller_exited_cleanly",
+      "passed": true
+    },
+    {
+      "name": "real_ros_laserscans_received",
+      "passed": true
+    },
+    {
+      "name": "fixed_nominal_forward_or_zero",
+      "passed": true
+    },
+    {
+      "name": "turn_commands_zero_linear",
+      "passed": true
+    },
+    {
+      "name": "no_elevated_contacts_observed",
+      "passed": true
+    },
+    {
+      "name": "stationary_at_finish",
+      "passed": true
+    },
+    {
+      "name": "upright",
+      "passed": true
+    },
+    {
+      "name": "positive_conservative_clearance",
+      "passed": true
+    },
+    {
+      "name": "turn_toward_open_side",
+      "passed": true
+    },
+    {
+      "name": "forward_motion_resumed",
+      "passed": true
+    },
+    {
+      "name": "passed_rear_obstacle_plane_with_base_margin",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "source_hashes": {
+    "scans.jsonl": "b6b618f7f710dbd575ce05838170b83dacadce9ff07324ccb2c116d7f75f2cfc",
+    "ground_truth.jsonl": "0fabfb2e2a1e15cb0500f2435139b4b870188a9cc327430a3c4b008a4a475d67",
+    "commands.jsonl": "1b7e420e4f3bf37a5157d4be8c883dd18ef36307efb24d435966cf243117a180",
+    "telemetry.csv": "c2db6010c203ce0c77edd92b4dadf6106e52159dd4382d17ef08a24415367998",
+    "events.json": "e3199117043779448f6d37837355f2a05e2d6c8d78a88f43954140c92caebaa2",
+    "config.json": "c564a778d647983994dec13b85269c281242c37cb091bef88a6f5866cea92073",
+    "execution.json": "16cfe7d5c6b27348937beef39c9012140f5438522fefb42a548648f77eac4956"
+  }
+}

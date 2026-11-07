@@ -1,0 +1,44 @@
+{
+  "name": "polars",
+  "requested_version": null,
+  "started_utc": "2026-10-19T00:32:04.778112+00:00",
+  "verified": true,
+  "version": "2.0.0",
+  "metadata_url": "https://pypi.org/pypi/polars/json",
+  "wheel_metadata": {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "1b75c9cc1256a1360377e6ebcb91105c04c7ae2abefabacceca5eb9eaad92665"
+    },
+    "digests": {
+      "blake2b_256": "ac09cc33bbd5463749c116b62c204d88bed6c02a6cb901eac7adab0d38651b07",
+      "md5": "cb5e575a8326d9f0a806d07978610a1a",
+      "sha256": "35d62f3541b7a6d4c360a2e2f07fccc0c2bcbd33b0ea51c83a25417a47a3f3ad"
+    },
+    "downloads": -1,
+    "filename": "polars-2.0.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "cb5e575a8326d9f0a806d07978610a1a",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 876611,
+    "upload_time": "2026-10-06T11:44:04",
+    "upload_time_iso_8601": "2026-10-06T11:44:04.327938Z",
+    "url": "https://files.pythonhosted.org/packages/ac/09/cc33bbd5463749c116b62c204d88bed6c02a6cb901eac7adab0d38651b07/polars-2.0.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\polars-2.0.0-py3-none-any.whl",
+  "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\polars-2.0.0-py3-none-any.whl.20261019T003207131270Z.part",
+  "bytes_received": 876611,
+  "ranges": [
+    {
+      "start": 0,
+      "end": 876610,
+      "retry": 0
+    }
+  ],
+  "sha256": "35d62f3541b7a6d4c360a2e2f07fccc0c2bcbd33b0ea51c83a25417a47a3f3ad",
+  "elapsed_s": 7.919308900018223
+}

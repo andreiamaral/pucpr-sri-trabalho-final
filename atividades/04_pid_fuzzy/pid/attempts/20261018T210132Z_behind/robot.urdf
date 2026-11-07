@@ -1,0 +1,1 @@
+<?xml version="1.0"?><robot name="TurtleBot3 Burger PID"><webots><device reference="LDS-01" type="Lidar"><ros><enabled>false</enabled></ros></device><plugin type="pid_odom_driver.OdomDriver"/></webots></robot>

@@ -1,0 +1,2 @@
+[INFO] [1794091903.917666721] [sri_nav2_mission]: {"event": "goal_sent", "wall_elapsed_s": 1.1005058529999587, "sim_s": 6.652, "index": 0, "target": [1.5, -1.5, 0.0]}
+[INFO] [1794091903.932628661] [sri_nav2_mission]: {"event": "mission_failed", "wall_elapsed_s": 1.1723578930000258, "sim_s": 6.724, "reason": "goal_rejected"}

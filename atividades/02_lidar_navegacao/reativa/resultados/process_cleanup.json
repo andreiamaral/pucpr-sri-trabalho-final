@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-10-18T18:10:05.691055+00:00",
+  "owned_process_groups": [
+    665,
+    667,
+    668,
+    670,
+    671,
+    672,
+    673,
+    675,
+    676,
+    782,
+    785,
+    786,
+    787,
+    790,
+    889,
+    891,
+    894,
+    996,
+    998,
+    1001
+  ],
+  "remaining_processes": [],
+  "clean": true,
+  "scope": "Only process groups created with start_new_session=True for these recorded attempts."
+}

@@ -1,0 +1,14 @@
+{
+  "terminal": "ODOM_STALE",
+  "last_accepted_odom": {
+    "stamp_ns": 3060000000,
+    "t_sim": 3.06,
+    "x": 0.28060295999999985,
+    "y": 0.0,
+    "yaw": 0.0
+  },
+  "terminal_clock": 3.56,
+  "finished_clock": 4.760000000000001,
+  "wall_elapsed_s": 7.653788044999999,
+  "loss_injected": true
+}

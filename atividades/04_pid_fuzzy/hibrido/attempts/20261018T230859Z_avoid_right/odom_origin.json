@@ -1,0 +1,24 @@
+{
+  "stamp_ns": 20000000,
+  "t_sim": 0.02,
+  "initial_encoder_left_rad": 0.0,
+  "initial_encoder_right_rad": 0.0,
+  "truth_world_position": [
+    -3.757007096247267e-06,
+    7.687993508085841e-09,
+    -3.817860199756273e-05
+  ],
+  "truth_world_orientation_matrix": [
+    0.9998797247150196,
+    4.592426500229713e-07,
+    -0.01550922640255688,
+    3.0029774764355635e-08,
+    0.9999999995023945,
+    3.15469514738968e-05,
+    0.015509226409327106,
+    -3.154362289389364e-05,
+    0.9998797242174603
+  ],
+  "truth_world_yaw": 3.003338703854061e-08,
+  "definition": "odom=(0,0,0 yaw) at first valid encoder pair. World-to-odom alignment for evaluation uses this initial XY/yaw only; truth does not update odometry."
+}

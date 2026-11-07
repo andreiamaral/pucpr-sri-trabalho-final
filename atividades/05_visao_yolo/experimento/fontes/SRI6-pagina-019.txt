@@ -1,0 +1,2 @@
+Marco Antonio Simões Teixeira (marco.simoes@pucpr.br)
+https://docs.ultralytics.com/pt/models/yolo12/

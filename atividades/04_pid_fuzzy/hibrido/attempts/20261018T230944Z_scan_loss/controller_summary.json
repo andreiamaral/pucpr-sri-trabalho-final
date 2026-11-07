@@ -1,0 +1,13 @@
+{
+  "terminal": "SCAN_STALE",
+  "terminal_clock": 3.3400000000000003,
+  "finished_clock": 4.5600000000000005,
+  "last_accepted_odom": {
+    "stamp_ns": 4560000000,
+    "t_sim": 4.5600000000000005,
+    "x": 0.3958284,
+    "y": 0.0,
+    "yaw": 0.0
+  },
+  "wall_elapsed_s": 7.316559584000004
+}

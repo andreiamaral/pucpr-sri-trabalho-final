@@ -1,0 +1,244 @@
+[INFO] [1794092101.308627816] [collision_monitor]: 
+	collision_monitor lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794092101.656792806] [collision_monitor]: Configuring
+[INFO] [1794092101.661041517] [collision_monitor]: [scan]: Creating Scan
+[INFO] [1794092101.663070467] [collision_monitor]: [PolygonStop]: Creating Polygon
+[INFO] [1794092101.663092106] [collision_monitor]: [PolygonStop]: Creating Circle
+[INFO] [1794092101.664614240] [collision_monitor]: [PolygonSlow]: Creating Polygon
+[INFO] [1794092101.665710120] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[INFO] [1794092101.665772710] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[INFO] [1794092101.665947547] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[INFO] [1794092106.162481421] [collision_monitor]: Activating
+[INFO] [1794092106.162552511] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[WARN] [1794092118.696114852] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.223000 seconds. Ignoring the source.
+[WARN] [1794092118.696185446] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092118.755691503] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092121.095174490] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.214000 seconds. Ignoring the source.
+[WARN] [1794092121.095218523] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092121.165668498] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092121.295218071] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.212000 seconds. Ignoring the source.
+[WARN] [1794092121.295263713] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092121.365733843] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092121.495271528] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.210000 seconds. Ignoring the source.
+[WARN] [1794092121.495316334] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092121.555597062] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092121.695269294] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.210000 seconds. Ignoring the source.
+[WARN] [1794092121.695314079] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092121.755665443] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092121.895207841] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.210000 seconds. Ignoring the source.
+[WARN] [1794092121.895252797] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092121.955661003] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092122.095209215] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092122.095252814] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092122.155582474] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092122.295197373] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092122.295531365] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092122.355518456] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092122.495220586] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092122.495269049] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092122.555719666] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092122.695199925] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092122.695243445] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092122.755649335] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092122.895232437] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092122.895275947] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092122.955624137] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092123.095205587] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092123.095247980] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092123.155590681] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092123.295148659] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.207000 seconds. Ignoring the source.
+[WARN] [1794092123.295192095] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092123.355587359] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092123.495243770] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092123.495287909] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092123.555859620] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092123.695220519] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092123.695265718] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092123.755707048] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092123.895216241] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092123.895261254] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092123.955587602] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092124.095199922] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092124.095244626] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092124.155574840] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092124.295214110] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092124.295256339] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092124.355558635] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092124.495272252] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092124.495326588] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092124.555614681] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092124.695235507] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092124.695295927] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092124.755626041] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092124.895218491] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092124.895262403] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092124.955652104] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092125.095575105] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.206000 seconds. Ignoring the source.
+[WARN] [1794092125.095636327] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092125.155644891] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092125.295202186] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092125.295246455] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092125.355659169] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092125.495208405] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092125.495249063] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092125.555526870] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092125.695232593] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.205000 seconds. Ignoring the source.
+[WARN] [1794092125.695279033] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092125.755605044] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092125.895253098] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.204000 seconds. Ignoring the source.
+[WARN] [1794092125.895297283] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092125.955569874] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092126.095389052] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.203000 seconds. Ignoring the source.
+[WARN] [1794092126.095450096] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092126.155628514] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092126.295275123] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.203000 seconds. Ignoring the source.
+[WARN] [1794092126.295314478] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092126.355562645] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092126.495222551] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.201000 seconds. Ignoring the source.
+[WARN] [1794092126.495259014] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092126.555560973] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092126.695165784] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.201000 seconds. Ignoring the source.
+[WARN] [1794092126.695204997] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092126.755549222] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092126.895191121] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.201000 seconds. Ignoring the source.
+[WARN] [1794092126.895230252] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092126.955507902] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092127.095182163] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.201000 seconds. Ignoring the source.
+[WARN] [1794092127.095221561] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092127.165586494] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092134.545389862] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.213000 seconds. Ignoring the source.
+[WARN] [1794092134.545439771] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092134.615597603] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092134.745360461] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.212000 seconds. Ignoring the source.
+[WARN] [1794092134.745406224] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092134.815660678] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092134.945154662] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.211000 seconds. Ignoring the source.
+[WARN] [1794092134.945193314] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092135.015583152] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092135.145433483] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.212000 seconds. Ignoring the source.
+[WARN] [1794092135.145490273] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092135.215836830] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092135.345261355] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.212000 seconds. Ignoring the source.
+[WARN] [1794092135.345331958] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092135.415622120] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092135.545244907] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.212000 seconds. Ignoring the source.
+[WARN] [1794092135.545294991] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092135.615559874] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092135.745335490] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.211000 seconds. Ignoring the source.
+[WARN] [1794092135.745381902] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092135.815605142] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092135.945224447] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.212000 seconds. Ignoring the source.
+[WARN] [1794092135.945265679] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092136.015674585] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092136.145362597] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.212000 seconds. Ignoring the source.
+[WARN] [1794092136.145403233] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092136.215639371] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092136.345173350] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.209000 seconds. Ignoring the source.
+[WARN] [1794092136.345215294] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092136.405604208] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092136.545175561] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.209000 seconds. Ignoring the source.
+[WARN] [1794092136.545216910] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092136.605649323] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092136.745247182] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.207000 seconds. Ignoring the source.
+[WARN] [1794092136.745294220] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092136.805615868] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092136.945255078] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.207000 seconds. Ignoring the source.
+[WARN] [1794092136.945301834] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092137.005609442] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092137.145202246] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.206000 seconds. Ignoring the source.
+[WARN] [1794092137.145245776] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092137.205643865] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092137.345250825] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.206000 seconds. Ignoring the source.
+[WARN] [1794092137.345301014] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092137.405621168] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092137.545322844] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.206000 seconds. Ignoring the source.
+[WARN] [1794092137.545386819] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092137.605569999] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092137.745252646] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.204000 seconds. Ignoring the source.
+[WARN] [1794092137.745292961] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092137.805637289] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092137.945185073] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.202000 seconds. Ignoring the source.
+[WARN] [1794092137.945226823] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092138.005555922] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092138.145244516] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.202000 seconds. Ignoring the source.
+[WARN] [1794092138.145293420] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092138.205822522] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092148.643037054] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.215000 seconds. Ignoring the source.
+[WARN] [1794092148.643088432] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092148.713634917] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092148.843049941] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.213000 seconds. Ignoring the source.
+[WARN] [1794092148.843094969] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092148.913679440] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092149.043148987] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.213000 seconds. Ignoring the source.
+[WARN] [1794092149.043196469] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092149.093414874] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092149.243010532] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.210000 seconds. Ignoring the source.
+[WARN] [1794092149.243054734] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092149.293373363] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092149.443007694] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.210000 seconds. Ignoring the source.
+[WARN] [1794092149.443054244] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092149.503454454] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092149.643022780] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.209000 seconds. Ignoring the source.
+[WARN] [1794092149.643068173] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092149.703515354] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092149.843043827] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092149.843089723] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092149.903506674] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092150.042963680] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092150.043015460] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092150.103439097] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092150.243000272] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092150.243047675] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092150.303409115] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092150.443019355] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.208000 seconds. Ignoring the source.
+[WARN] [1794092150.443082868] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092150.503519856] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092150.643114612] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.203000 seconds. Ignoring the source.
+[WARN] [1794092150.643165558] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092150.703448639] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092161.693031724] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.219000 seconds. Ignoring the source.
+[WARN] [1794092161.693080428] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092161.763429931] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092162.293253112] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.218000 seconds. Ignoring the source.
+[WARN] [1794092162.293375453] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092162.363620451] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092162.493180183] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.219000 seconds. Ignoring the source.
+[WARN] [1794092162.493663699] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092162.554271086] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092162.693090249] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.209000 seconds. Ignoring the source.
+[WARN] [1794092162.693138517] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092162.753643180] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092162.893085965] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.209000 seconds. Ignoring the source.
+[WARN] [1794092162.893138639] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092162.953600521] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092163.093140849] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.209000 seconds. Ignoring the source.
+[WARN] [1794092163.093197689] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092163.153498987] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092163.293123455] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.206000 seconds. Ignoring the source.
+[WARN] [1794092163.293181452] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092163.353444092] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092163.493021315] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.206000 seconds. Ignoring the source.
+[WARN] [1794092163.493072685] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092163.553461889] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092163.692995458] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.203000 seconds. Ignoring the source.
+[WARN] [1794092163.693042915] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092163.753436376] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092163.893094768] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.203000 seconds. Ignoring the source.
+[WARN] [1794092163.893749756] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092163.953498810] [collision_monitor]: Robot to continue normal operation
+[WARN] [1794092164.093234725] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 0.203000 seconds. Ignoring the source.
+[WARN] [1794092164.093289451] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[INFO] [1794092164.153488167] [collision_monitor]: Robot to continue normal operation
+[INFO] [1794092174.031095674] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794092174.031158275] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[INFO] [1794092174.031192176] [collision_monitor]: Deactivating
+[INFO] [1794092174.031206750] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[INFO] [1794092174.041460757] [collision_monitor]: Cleaning up
+[INFO] [1794092174.041494229] [collision_monitor]: [PolygonStop]: Destroying Circle
+[INFO] [1794092174.041500328] [collision_monitor]: [PolygonStop]: Destroying Polygon
+[INFO] [1794092174.041506170] [collision_monitor]: [PolygonSlow]: Destroying Polygon
+[INFO] [1794092174.041510142] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[INFO] [1794092174.041515741] [collision_monitor]: [scan]: Destroying Scan
+[INFO] [1794092174.044323082] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.

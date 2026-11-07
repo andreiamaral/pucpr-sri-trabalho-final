@@ -1,0 +1,83 @@
+{
+  "scope": "Analytical conservative planar collision envelope for the inspected upright Burger model; not a stability or hardware safety certificate. Visual meshes do not define collisions.",
+  "inputs": {
+    "burger": {
+      "file": "assets/webots/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto",
+      "sha256": "89e959fd20a4587c2228831d902d19490b55a62920786b7762a8b3ed31d16af7"
+    },
+    "lidar": {
+      "file": "assets/webots/projects/devices/robotis/protos/RobotisLds01.proto",
+      "sha256": "8b4691004c5c49250d432e5c74ff69cf8e04bf9aca83df7f9f236d0ab04ca4d0"
+    },
+    "screws": {
+      "file": "assets/webots/projects/objects/factory/tools/protos/CapScrew.proto",
+      "sha256": "ac5ac0ccb4ebe3a7ae7f865a7c89421a1399cab5d1f79279136638399f692815"
+    }
+  },
+  "base_origin": "Robot origin at midline of wheel axis, projected to XY",
+  "proposed_circle_radius_m": 0.12,
+  "components": [
+    {
+      "component": "chassis box1",
+      "formula": "hypot(0.032+0.097/2,0.137/2)",
+      "radius_upper_bound_m": 0.10570004730367911
+    },
+    {
+      "component": "chassis box2",
+      "formula": "hypot(0.032+0.135/2,0.095/2)",
+      "radius_upper_bound_m": 0.1102565190816398
+    },
+    {
+      "component": "either wheel, conservative",
+      "formula": "0.08+hypot(0.033,0.018/2)",
+      "radius_upper_bound_m": 0.11420526275297414
+    },
+    {
+      "component": "caster",
+      "formula": "0.081+0.004",
+      "radius_upper_bound_m": 0.085
+    },
+    {
+      "component": "lidar base box, conservative",
+      "formula": "abs(-0.03+0.014)+sqrt(0.07^2+0.01^2+0.1^2)/2",
+      "radius_upper_bound_m": 0.07723724356957945
+    },
+    {
+      "component": "lidar cylinder, conservative",
+      "formula": "0.03+hypot(0.032,0.021/2)",
+      "radius_upper_bound_m": 0.06367862823809782
+    },
+    {
+      "component": "lidar screws, conservative",
+      "formula": "hypot(-0.03+0.035,0.0245)+0.02+hypot(0.0015,0.0025)",
+      "radius_upper_bound_m": 0.04792047544752263
+    }
+  ],
+  "maximum_component_upper_bound_m": 0.11420526275297414,
+  "margin_above_maximum_bound_m": 0.005794737247025852,
+  "default_lidar_slot_xyz_m": [
+    -0.03,
+    0,
+    0.153
+  ],
+  "default_lidar_own_translation_xyz_m": [
+    0,
+    0,
+    0.02
+  ],
+  "default_lidar_origin_in_base_xyz_m": [
+    -0.03,
+    0,
+    0.173
+  ],
+  "lidar_default_min_range_m": 0.12,
+  "lidar_default_max_range_m": 3.5,
+  "lidar_default_noise": 0.0043,
+  "assumptions": [
+    "Robot upright; yaw arbitrary; significant roll/pitch requires recomputing envelope or rejecting planar clearance claims.",
+    "World has not changed dimensions, added protruding collision objects, or overridden sensor translation/rotation.",
+    "Circle centered at Robot origin, not center of mass or LiDAR.",
+    "Circle bound is deliberately loose; negative circle clearance does not alone prove exact-shape collision."
+  ],
+  "formula_scan_to_base": "x_base=-0.03+r*cos(theta); y_base=r*sin(theta), for the default zero sensor yaw"
+}

@@ -1,0 +1,313 @@
+{
+  "source": "resultados/lookups.json",
+  "source_sha256": "326cafc2dc5f9202b2574c31deb9721b2bde2f72b95edf6f644521329a68eada",
+  "selection": "observed_transform, target_frame=world; same query/returned timestamp per pose",
+  "poses": [
+    {
+      "label": "A · posição inicial",
+      "subtitle": "Base (0; 0; 0,16 m) · yaw 0°",
+      "case": "identity_planar",
+      "query_stamp": {
+        "sec": 1,
+        "nanosec": 250000000
+      },
+      "points": {
+        "base_link": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "base_footprint": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "lidar_link": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.36
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "wheel_fl_link": {
+          "xyz": [
+            0.18,
+            0.14,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "wheel_fr_link": {
+          "xyz": [
+            0.18,
+            -0.14,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "wheel_rl_link": {
+          "xyz": [
+            -0.18,
+            0.14,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "wheel_rr_link": {
+          "xyz": [
+            -0.18,
+            -0.14,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "label": "B · translação",
+      "subtitle": "Base (1; −0,5; 0,16 m) · yaw 0°",
+      "case": "translation",
+      "query_stamp": {
+        "sec": 1,
+        "nanosec": 650000000
+      },
+      "points": {
+        "base_link": {
+          "xyz": [
+            1.0,
+            -0.5,
+            0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "base_footprint": {
+          "xyz": [
+            1.0,
+            -0.5,
+            0.0
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "lidar_link": {
+          "xyz": [
+            1.0,
+            -0.5,
+            0.36
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "wheel_fl_link": {
+          "xyz": [
+            1.18,
+            -0.36,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "wheel_fr_link": {
+          "xyz": [
+            1.18,
+            -0.64,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "wheel_rl_link": {
+          "xyz": [
+            0.8200000000000001,
+            -0.36,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "wheel_rr_link": {
+          "xyz": [
+            0.8200000000000001,
+            -0.64,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "label": "C · rotação",
+      "subtitle": "Base (1; −0,5; 0,16 m) · yaw +90°",
+      "case": "yaw_90",
+      "query_stamp": {
+        "sec": 2,
+        "nanosec": 50000000
+      },
+      "points": {
+        "base_link": {
+          "xyz": [
+            1.0,
+            -0.5,
+            0.16
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        },
+        "base_footprint": {
+          "xyz": [
+            1.0,
+            -0.5,
+            0.0
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        },
+        "lidar_link": {
+          "xyz": [
+            1.0,
+            -0.5,
+            0.36
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        },
+        "wheel_fl_link": {
+          "xyz": [
+            0.86,
+            -0.32,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        },
+        "wheel_fr_link": {
+          "xyz": [
+            1.1400000000000001,
+            -0.32000000000000006,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        },
+        "wheel_rl_link": {
+          "xyz": [
+            0.86,
+            -0.6799999999999999,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        },
+        "wheel_rr_link": {
+          "xyz": [
+            1.14,
+            -0.6799999999999999,
+            0.13
+          ],
+          "quaternion_xyzw": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": "free",
+  "folder": "attempts/20261018T180323Z/free",
+  "config": {
+    "duration": 8.0,
+    "obstacles": [],
+    "expected_turn": null,
+    "drop_after": null,
+    "name": "free",
+    "model": "official Webots R2025a TurtleBot3Burger",
+    "sensor_noise": 0,
+    "conservative_base_radius_m": 0.12,
+    "scan_sensor_translation_in_base": [
+      -0.03,
+      0,
+      0.173
+    ],
+    "pose_used_by_controller": false
+  },
+  "metrics": {
+    "received_scans": 81,
+    "accepted_scans": 81,
+    "truth_samples": 450,
+    "command_samples": 253,
+    "path_length_m": 1.1039359734453655,
+    "net_displacement_m": 1.103934806537866,
+    "final_pose_xyyaw": [
+      1.1039323003036452,
+      -8.367023838272502e-05,
+      -2.5736906954981094e-06
+    ],
+    "max_x_m": 1.103932883749034,
+    "min_conservative_clearance_m": null,
+    "conservative_base_radius_m": 0.12,
+    "max_tilt_deg": 0.3994681900384948,
+    "max_contact_total_count": 5,
+    "max_contact_obstacle_count": 0,
+    "expected_turn": null,
+    "observed_first_turn": null,
+    "turn_start_sim_s": null,
+    "resume_sim_s": null,
+    "post_turn_path_m": 0,
+    "final_actual_v_m_s": -2.3102791391815377e-08,
+    "final_actual_w_rad_s": 2.2787561459202403e-12,
+    "final_state": "FINISHED",
+    "scan_header_clock": "ROS system/wall epoch; not Webots sim time",
+    "ground_truth_clock": "Webots simulation seconds",
+    "angle_increment_first": -0.017501894384622574,
+    "beams_per_scan": [
+      360
+    ]
+  },
+  "checks": [
+    {
+      "name": "controller_exited_cleanly",
+      "passed": true
+    },
+    {
+      "name": "real_ros_laserscans_received",
+      "passed": true
+    },
+    {
+      "name": "fixed_nominal_forward_or_zero",
+      "passed": true
+    },
+    {
+      "name": "turn_commands_zero_linear",
+      "passed": true
+    },
+    {
+      "name": "no_elevated_contacts_observed",
+      "passed": true
+    },
+    {
+      "name": "stationary_at_finish",
+      "passed": true
+    },
+    {
+      "name": "upright",
+      "passed": true
+    },
+    {
+      "name": "free_progress",
+      "passed": true
+    },
+    {
+      "name": "no_turn_without_obstacle",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "source_hashes": {
+    "scans.jsonl": "a27cfb38cb0bd4c6326216bec1b7f16a93262826f38e8ebbd6bd462c08f178e0",
+    "ground_truth.jsonl": "79466db0e5fdb6d06b6abe2766ba40f319ae0c7de0109d7b29b142d712c4989e",
+    "commands.jsonl": "aefcd396f79092b09c60c638e0a9303ee793eecbcd7f808717404040ad37e443",
+    "telemetry.csv": "23a6395a701dcefbb3459fb572bf45428ed7a880f8783eeecfe58aa6bf575189",
+    "events.json": "9a3409b868f20f5a34e6f3dc9610ae2a184faa8121d9b18fcb8a90c45baeb2d0",
+    "config.json": "a44a3c0a7012657dd58c374bbe028f8266c2bf142820bee61f8b8ac980c265fa",
+    "execution.json": "f65cb9b9202df8b78f7db60f34e642af0125111fd9b8140baf91bc44c4e46df4"
+  }
+}

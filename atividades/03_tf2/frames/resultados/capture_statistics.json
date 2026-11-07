@@ -1,0 +1,13 @@
+{
+  "lookup_count": 168,
+  "max_translation_error_m": 2.0014830212433605e-16,
+  "max_rotation_error_rad": 0.0,
+  "raw_message_counts": {
+    "observed_poses.jsonl": 47,
+    "tf_messages.jsonl": 41,
+    "tf_static_messages.jsonl": 1,
+    "clock.jsonl": 1915
+  },
+  "static_send_count": 1,
+  "dynamic_send_count": 41
+}

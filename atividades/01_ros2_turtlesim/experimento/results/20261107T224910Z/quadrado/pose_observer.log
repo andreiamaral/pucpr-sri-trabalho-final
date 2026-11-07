@@ -1,0 +1,17 @@
+[WARN] [1794091750.776478606] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1794091750.777387329] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1794091750.978639580] [aula02_759_quadrado.observador_pose]: x=5.5444, y=5.5444, theta=0.0000 rad
+[INFO] [1794091751.981523598] [aula02_759_quadrado.observador_pose]: x=5.5444, y=5.5444, theta=0.0000 rad
+[INFO] [1794091752.991040234] [aula02_759_quadrado.observador_pose]: x=6.5904, y=5.5444, theta=0.0000 rad
+[INFO] [1794091753.996501530] [aula02_759_quadrado.observador_pose]: x=7.3541, y=5.5444, theta=0.0000 rad
+[INFO] [1794091755.004590828] [aula02_759_quadrado.observador_pose]: x=7.4978, y=5.5444, theta=0.3360 rad
+[INFO] [1794091756.013179358] [aula02_759_quadrado.observador_pose]: x=7.5289, y=6.5139, theta=1.5537 rad
+[INFO] [1794091757.019711011] [aula02_759_quadrado.observador_pose]: x=7.5414, y=7.3388, theta=1.5562 rad
+[INFO] [1794091758.029389639] [aula02_759_quadrado.observador_pose]: x=7.5438, y=7.4978, theta=1.7482 rad
+[INFO] [1794091759.036705008] [aula02_759_quadrado.observador_pose]: x=6.6567, y=7.5278, theta=3.1238 rad
+[INFO] [1794091760.046627731] [aula02_759_quadrado.observador_pose]: x=5.7664, y=7.5413, theta=3.1274 rad
+[INFO] [1794091761.052315010] [aula02_759_quadrado.observador_pose]: x=5.5910, y=7.5438, theta=-3.1078 rad
+[INFO] [1794091762.060253090] [aula02_759_quadrado.observador_pose]: x=5.5627, y=6.7454, theta=-1.5898 rad
+[INFO] [1794091763.069200892] [aula02_759_quadrado.observador_pose]: x=5.5479, y=5.7841, theta=-1.5850 rad
+[INFO] [1794091764.075170293] [aula02_759_quadrado.observador_pose]: x=5.5451, y=5.5923, theta=-1.5850 rad
+[INFO] [1794091765.086913723] [aula02_759_quadrado.observador_pose]: x=5.5451, y=5.5910, theta=-1.5850 rad

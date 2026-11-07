@@ -1,0 +1,5 @@
+/aula02_553_timeout/controlador_posicao
+/aula02_553_timeout/observador_pose
+/aula02_553_timeout/turtlesim
+[WARN] [1792344423.791352326] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1792344423.791364384] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.

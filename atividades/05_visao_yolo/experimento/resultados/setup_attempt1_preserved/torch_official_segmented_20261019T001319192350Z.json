@@ -1,0 +1,20 @@
+{
+  "package": "torch",
+  "filename": "torch-2.9.1+cu128-cp312-cp312-manylinux_2_28_x86_64.whl",
+  "started_utc": "2026-10-19T00:13:19.192350+00:00",
+  "pid": 22212,
+  "connections": 8,
+  "block_bytes": 1048576,
+  "path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\torch-2.9.1+cu128-cp312-cp312-manylinux_2_28_x86_64.whl",
+  "partial_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\runtime_downloads_2026-10-18\\segmented\\torch-2.9.1+cu128-cp312-cp312-manylinux_2_28_x86_64.whl.20261019T001319192350Z.part",
+  "log_path": "C:\\Users\\andre\\Documents\\ChatGPT\\Mestrado - PUC\\output\\deteccao_objetos_2026-10-18\\resultados\\setup\\torch_official_segmented_20261019T001319192350Z.json",
+  "ranges": [],
+  "bytes_received": 0,
+  "verified": false,
+  "prior_attempts_preserved": true,
+  "changes_to_venv": false,
+  "status": "failed",
+  "elapsed_s": 0.014999999955762178,
+  "mean_bytes_per_s": 0.0,
+  "error": "URLError(gaierror(11001, 'getaddrinfo failed'))"
+}

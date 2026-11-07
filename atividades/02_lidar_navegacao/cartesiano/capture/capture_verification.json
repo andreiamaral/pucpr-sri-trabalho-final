@@ -1,0 +1,67 @@
+{
+  "checks": [
+    {
+      "name": "20_scans_captured",
+      "passed": true
+    },
+    {
+      "name": "simulation_explicit",
+      "passed": true
+    },
+    {
+      "name": "720_ranges_and_intensities_per_scan",
+      "passed": true
+    },
+    {
+      "name": "frame_consistent",
+      "passed": true
+    },
+    {
+      "name": "timestamps_10hz",
+      "passed": true
+    },
+    {
+      "name": "ranges_json_encoding",
+      "passed": true
+    },
+    {
+      "name": "recorded_world_hash_matches",
+      "passed": true
+    },
+    {
+      "name": "recorded_collector_hash_matches",
+      "passed": true
+    },
+    {
+      "name": "recorded_runner_hash_matches",
+      "passed": true
+    },
+    {
+      "name": "raw_capture_hash_matches",
+      "passed": true
+    },
+    {
+      "name": "owned_processes_stopped",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "scans": 20,
+  "total_ranges": 14400,
+  "finite_returns": 12680,
+  "positive_infinity": 1720,
+  "finite_range_min_m": 1.5586941242218018,
+  "finite_range_max_m": 5.050961971282959,
+  "first_sim_stamp_s": 1.0,
+  "last_sim_stamp_s": 2.9,
+  "unique_range_arrays": 1,
+  "files_sha256": {
+    "dados\\laserscan_gazebo_20scans.json": "7bff3a5f164ece1a65b71a9cae2f7da4a3b6c4f17cf38984b9a43ea9fcef3de2",
+    "capture\\lidar_pratica.sdf": "a0d2e7d2e1139de639749af553cc87633895264a767a33fb96520ae8bb7e9820",
+    "capture\\collect_laserscan.py": "0e8abf4c2c00235fe7c8c2363d907a4af53f0b9f014ba4308971245889156c96",
+    "capture\\run_capture.py": "bc85bbdd31765e214fd4d922553e35d52e9aba2ffcc50599cb288af4efbda79d",
+    "capture\\source_config.json": "ba02a0562c3951a157537ca06542b1c13e4aad39a7818a73b1c7349987251326",
+    "capture\\run_metadata.json": "e3ca73cbd79e70de7783121db282b47c0f9c6465b8e4a9f8cc6f0ed2a9d0f2eb",
+    "capture\\cleanup_verification.json": "06c62baf43b98150060a88513a05cc42f7a94028b742b473517881503ba74349"
+  }
+}

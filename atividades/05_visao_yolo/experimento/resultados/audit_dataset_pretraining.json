@@ -1,0 +1,67 @@
+{
+  "all_bytes_match": true,
+  "all_RGB_and_dimensions_match": true,
+  "all_labels_match": true,
+  "counts_match": true,
+  "byte_errors": [],
+  "pixel_errors": [],
+  "label_errors": [],
+  "counts": {
+    "test": {
+      "images": 141,
+      "boxes": 1251,
+      "class_counts": {
+        "0": 192,
+        "6": 236,
+        "2": 178,
+        "1": 163,
+        "3": 211,
+        "4": 52,
+        "7": 40,
+        "8": 33,
+        "5": 65,
+        "9": 58,
+        "10": 23
+      }
+    },
+    "train": {
+      "images": 1132,
+      "boxes": 9098,
+      "class_counts": {
+        "0": 1341,
+        "6": 1770,
+        "5": 651,
+        "4": 419,
+        "2": 1269,
+        "1": 1146,
+        "3": 1235,
+        "7": 400,
+        "8": 337,
+        "9": 442,
+        "10": 88
+      }
+    },
+    "val": {
+      "images": 143,
+      "boxes": 1172,
+      "class_counts": {
+        "0": 201,
+        "3": 151,
+        "6": 239,
+        "1": 136,
+        "2": 171,
+        "4": 47,
+        "8": 41,
+        "5": 81,
+        "9": 56,
+        "7": 45,
+        "10": 4
+      }
+    }
+  },
+  "duplicate_groups": {
+    "bytes": [],
+    "RGB": []
+  },
+  "source_sha256": "c132df78c2b78ed378734493656980ff661ad19a3454816e33234fead83c9e91"
+}

@@ -1,0 +1,15 @@
+{
+  "source": "ROBOTIS turtlebot3_gazebo installed Jazzy package",
+  "source_sha256": "1f0d0ecda42cf5481de780c42e6aef15054951eb23c736714df1306e789ed771",
+  "changes": [
+    "model name and initial pose",
+    "PosePublisher evaluation-only observer"
+  ],
+  "unchanged": [
+    "mass and inertia",
+    "collision geometry",
+    "joints",
+    "DiffDrive parameters",
+    "LiDAR"
+  ]
+}

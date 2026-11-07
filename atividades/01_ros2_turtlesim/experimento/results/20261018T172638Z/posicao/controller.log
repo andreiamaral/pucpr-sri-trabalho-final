@@ -1,0 +1,4 @@
+[WARN] [1792344415.359867700] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1792344415.360797993] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1792344419.936734360] [aula02_553_posicao.controlador_posicao]: Alvo 1: erro=0.04874
+[INFO] [1792344420.552229585] [aula02_553_posicao.controlador_posicao]: Encerramento: completed; comandos zero=39

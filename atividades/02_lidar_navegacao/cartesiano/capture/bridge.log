@@ -1,0 +1,4 @@
+[WARN] [1792345255.946993956] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1792345255.947904763] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1792345255.968986340] [lidar_pratica_bridge]: Creating GZ->ROS Bridge: [/mestrado_lidar_20261018/scan (gz.msgs.LaserScan) -> /mestrado_lidar_20261018/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[INFO] [1792345265.609970256] [rclcpp]: signal_handler(SIGINT/SIGTERM)

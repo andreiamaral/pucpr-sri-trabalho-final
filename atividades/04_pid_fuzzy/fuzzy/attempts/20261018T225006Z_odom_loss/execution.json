@@ -1,0 +1,95 @@
+{
+  "scenario": "odom_loss",
+  "started_utc": "2026-10-18T22:50:06.365027+00:00",
+  "environment": {
+    "ROS_DOMAIN_ID": "200",
+    "ROS_AUTOMATIC_DISCOVERY_RANGE": "LOCALHOST",
+    "ROS_LOCALHOST_ONLY": "1",
+    "LIBGL_ALWAYS_SOFTWARE": "1"
+  },
+  "webots_port": 14920,
+  "commands": [
+    {
+      "label": "webots",
+      "argv": [
+        "xvfb-run",
+        "-a",
+        "/home/andre/puc_simulators/webots/webots",
+        "--batch",
+        "--mode=realtime",
+        "--no-rendering",
+        "--stdout",
+        "--stderr",
+        "--port=14920",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/fuzzy_turtlebot3_2026-10-18/attempts/20261018T225006Z_odom_loss/scenario.wbt"
+      ],
+      "pid": 1031
+    },
+    {
+      "label": "controller",
+      "argv": [
+        "python3",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/fuzzy_turtlebot3_2026-10-18/attempts/20261018T225006Z_odom_loss/scripts/fuzzy_controller.py",
+        "--folder",
+        "/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/fuzzy_turtlebot3_2026-10-18/attempts/20261018T225006Z_odom_loss"
+      ],
+      "pid": 1035
+    },
+    {
+      "label": "driver",
+      "argv": [
+        "/opt/ros/jazzy/share/webots_ros2_driver/scripts/webots-controller",
+        "--robot-name=TurtleBot3Burger",
+        "--protocol=ipc",
+        "--port=14920",
+        "ros2",
+        "--ros-args",
+        "-p",
+        "robot_description:=/mnt/c/Users/andre/Documents/ChatGPT/Mestrado - PUC/output/fuzzy_turtlebot3_2026-10-18/attempts/20261018T225006Z_odom_loss/robot.urdf",
+        "-p",
+        "set_robot_state_publisher:=false"
+      ],
+      "pid": 1097
+    }
+  ],
+  "snapshot_hashes": {
+    "check_fuzzy_contract.py": "555385168eb223b20b5f02844fbdc56af4b9a543724421dc717f5fddfb9a41a6",
+    "fuzzy_controller.py": "c80ca7efae06ed435c2217dc11ba4da9d7247bdba361b24b54fee92b65418772",
+    "fuzzy_engine.py": "3290ead3d2a95e9ab44fb4d106abe37305f0bc916fe8c85cd15b9634918c7a2f",
+    "fuzzy_odom_driver.py": "f713dcc593e9eb279d39480f991e9abd66b3659796b51343bb35528d4d9e00db",
+    "prepare_practice.py": "db4f4f9c7f2cee709cc04dea9c52b98ce0e1f6b5c5c60f3b23ace73d2baa826a",
+    "run_fuzzy.py": "6b0c518af58b334d367fe226318a647801bccd308d3958de8b8d84df034d9527",
+    "summarize_fuzzy.py": "eddb09350d4dc2098f313a62896fbd824475da12eb1ae43adaf0db9929b30350"
+  },
+  "world_sha256": "7c95582cd44cc232e0488239a20bd7be6e3586ee8d3a68214e7eed7ac86eb254",
+  "scenario_sha256": "0c1d4db2929f25093c8643cf53469c55a892ec13d577cecfe960ddcc5fb4b055",
+  "webots_version": "Webots version: R2025a",
+  "packages": "ros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-tf2-ros\t0.36.23-1noble.20260915.173839\nros-jazzy-webots-ros2-driver\t2025.0.0-1noble.20260915.184608\nros-jazzy-webots-ros2-turtlebot\t2025.0.0-1noble.20261006.041150",
+  "terminal": "ODOM_STALE",
+  "expected_terminal": "ODOM_STALE",
+  "result_code": 0,
+  "finished_utc": "2026-10-18T22:50:15.200256+00:00",
+  "cleanup": [
+    {
+      "label": "driver",
+      "pgid": 1097,
+      "initial_poll": null,
+      "remaining_group_killed": false,
+      "exit_code": -15
+    },
+    {
+      "label": "controller",
+      "pgid": 1035,
+      "initial_poll": 0,
+      "remaining_group_killed": false,
+      "exit_code": 0
+    },
+    {
+      "label": "webots",
+      "pgid": 1031,
+      "initial_poll": null,
+      "remaining_group_killed": false,
+      "exit_code": -15
+    }
+  ]
+}

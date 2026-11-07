@@ -1,0 +1,98 @@
+{
+  "all_passed": true,
+  "check_count": 46,
+  "failed_checks": [],
+  "counts": {
+    "native_encoder_rows": 1818,
+    "native_truth_rows": 1818,
+    "ros_encoder_rows": 1815,
+    "ros_truth_rows": 1816,
+    "odom_rows": 1815,
+    "dynamic_tf": 1815,
+    "static_tf": 1,
+    "clock_rows": 1815,
+    "acquisitions": 363,
+    "scans": 363,
+    "scan_transforms": 363,
+    "raw_rays": 130680,
+    "valid_points": 108842,
+    "rejected_rays": {
+      "positive_infinity": 21838
+    },
+    "cells_0p10m": 384
+  },
+  "metrics": {
+    "max_encoder_arc_error": 4.440892098500626e-16,
+    "max_encoder_delta_error": 0.0,
+    "max_odom_message_error": 4.440892098500626e-16,
+    "max_dynamic_tf_error": 4.440892098500626e-16,
+    "max_scan_tf_composition_error": 4.440892098500626e-16,
+    "max_point_conversion_error_m": 1.831026719408895e-15,
+    "max_truth_point_conversion_error_m": 1.2560739669470201e-15,
+    "surface_residual_m": {
+      "odom": {
+        "count": 108842,
+        "mean": 0.00951138101285009,
+        "median": 0.0069269616406972545,
+        "p95": 0.02795896075532811,
+        "max": 0.5508950657505423,
+        "min": 1.0045164700045461e-10
+      },
+      "truth": {
+        "count": 108842,
+        "mean": 0.005709404875124031,
+        "median": 0.0003136963488147293,
+        "p95": 0.024886950209726477,
+        "max": 0.5509386120647632,
+        "min": 1.2804868276816705e-11
+      },
+      "sensor_anchored_initial": {
+        "count": 108842,
+        "mean": 0.5152727751534234,
+        "median": 0.42774608299016226,
+        "p95": 1.3174630611188909,
+        "max": 1.9182308526476324,
+        "min": 3.636793799444149e-08
+      }
+    },
+    "truth_ray_box_range_residual_m": {
+      "count": 108842,
+      "mean": 0.009345765821675449,
+      "median": 0.000509612413714694,
+      "p95": 0.032032165201559826,
+      "max": 3.3411007896412963,
+      "min": 1.3067324999838092e-11
+    },
+    "valid_rays_without_analytic_box_hit": 0,
+    "truth_z_min_m": 0.16071032351729936,
+    "truth_z_max_m": 0.18695963089661766,
+    "truth_path_m": 4.650322637275184,
+    "truth_net_displacement_m": 4.222307440611984,
+    "max_truth_step_m": 0.0030018832981442752,
+    "truth_yaw_span_rad": 1.0041032660565348,
+    "encoder_vs_truth_position_error_m": {
+      "count": 1818,
+      "mean": 0.010242070009406074,
+      "median": 0.010119456821044303,
+      "p95": 0.023286798375933455,
+      "max": 0.024640352126359802,
+      "min": 0.0
+    },
+    "encoder_vs_truth_yaw_error_rad": {
+      "count": 1818,
+      "mean": 0.006094576436465893,
+      "median": 0.005149700276087299,
+      "p95": 0.01565638265134836,
+      "max": 0.0156707694536026,
+      "min": 0.0
+    },
+    "final_position_error_m": 0.02463995906807118,
+    "final_yaw_error_rad": 0.015591636203442328,
+    "max_tilt_deg": 0.8886506826850685,
+    "min_circle_0p12_clearance_m": 0.17240429157010262,
+    "obstacle_contact_points": 0,
+    "floor_or_other_contact_points": 9090,
+    "final_half_second_max_xy_speed_m_s": 1.7716686300531597e-07,
+    "final_half_second_max_yaw_speed_rad_s": 5.854297577113768e-11
+  }
+}

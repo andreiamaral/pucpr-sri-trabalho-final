@@ -1,0 +1,14 @@
+Marco Antonio Simões Teixeira (marco.simoes@pucpr.br)
+ F1–Confidence Curve: 
+ O que é: mostra o F1 (média harmônica de precision e recall: F1=2PR/(P+R)F1 = 
+2PR/(P+R)F1=2PR/(P+R)) em função do limiar de confiança (conf) usado para aceitar predições.
+ Precision (Precisão): entre tudo que o modelo previu como positivo, qual fração estava certa?
+ Recall (Revocação/Sensibilidade): entre todos os positivos que existiam no rótulo, qual fração o modelo encontrou?
+ Como usar: o pico da curva indica o melhor conf para equilibrar precision e recall.
+ Precision–Confidence Curve:
+ O que é: mostra a precisão (proporção de predições positivas que estão corretas) conforme você varia o 
+conf.
+ Em geral, quanto maior o conf, maior a precisão (você fica mais “exigente”), mas o recall costuma cair.
+ Precision–Recall (PR) Curve:
+ O que é: relaciona precisão (eixo Y) e recall (eixo X) para diferentes limiares (com IoU fixo, tipicamente 0.5).
+ A área sob a curva (AP) é o indicador principal; a média sobre classes é o mAP.
