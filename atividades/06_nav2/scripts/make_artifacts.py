@@ -92,7 +92,8 @@ Verificar sem executar novamente: `python3 atividades/06_nav2/scripts/verify_run
 1. `20261107T224908Z`: o map_server tentou abrir o `map.yaml` relativo do YAML do fabricante. A geração passou a resolver explicitamente o mapa local.
 2. `20261107T225134Z`: meta rejeitada porque o servidor da ação já existia, mas o lifecycle ainda não estava ativo. Foi incluída consulta a `bt_navigator/get_state` antes do primeiro envio; a rejeição interrompeu a missão, conforme o contrato.
 3. `20261107T225237Z`: quatro metas bem-sucedidas com posição por odometria/TF. Não havia pose independente registrada, portanto não foi selecionada para a comparação física simulada.
-4. `{run.name}`: quatro metas e pose independente do Gazebo disponíveis; execução selecionada após verificação dos dados.
+4. `20261107T225457Z`: quatro metas e pose independente do Gazebo disponíveis; primeira verificação completa de referência.
+5. `{run.name}`: nova missão após incluir o watchdog de idade da posição; quatro metas e referência independente confirmadas. Esta execução é a seleção atual.
 
 Os avisos transitórios de TF e de fonte LiDAR permanecem nos logs. Estes ensaios determinísticos não estabelecem precisão em hardware, robustez universal, certificação de segurança ou superioridade estatística.
 '''

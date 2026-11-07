@@ -1,11 +1,11 @@
 {
-  "run": "evidencias/nav2/20261107T225457Z",
+  "run": "evidencias/nav2/20261107T231035Z",
   "source_sha256": {
-    "mission_result.json": "e35864b74ffd0ab39cbdd9b52e784c61585674d9820a9453e62ba9e424d0106e",
-    "execution.json": "790f29d976e87b46a32269396db761182f154f073ebdf98fb762f249c1663bbc",
-    "events.jsonl": "5f36009d8394c8959cb48e56d669a4a7142b481624abbe22a3b0ac8325d3d192",
-    "odometry.csv": "f9b2d246fcec5195e32c200d31780c6fb26cf6713c964c98217a848555bf30a0",
-    "truth.csv": "13c40cec76d1fd151a84da867b17b1f187f7b5c44639bbedc679aafc9d20a9c5"
+    "mission_result.json": "f189e33593c4918553c8ebb51646bca547f6372bdc733bce546c31cfc5e696d7",
+    "execution.json": "dc1318884d1cce9186379be37c4fe83035e9dcd032d2bcad50a46cbb3c6201b4",
+    "events.jsonl": "17329016b316213018e1b8d9c179c77817cdf669b19165a029a70b926e676502",
+    "odometry.csv": "4129dd8c78edbce7b4901c029208e34b403c37668ab3634d6af77a330118498f",
+    "truth.csv": "5827f70ede4957c759e8a1ffa18c5f62a048e798e214379a593431ea1f542315"
   },
   "selection_reason": "Completed four-goal mission with independent Gazebo reference and all acceptance checks passed."
 }

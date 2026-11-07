@@ -20,7 +20,7 @@ Data de organização: 07/11/2026. Escopo: conferir atividades 1–5, executar N
 - [x] Compilação do pacote ROS 2 e missão Nav2 com quatro destinos concluídos.
 - [x] Pose independente do Gazebo registrada; 16 verificações de aceitação aprovadas na seleção inicial.
 - [x] Seis READMEs, README principal, matriz de requisitos, guia de defesa, gráfico PNG/SVG e CI preparados.
-- [ ] Revisão independente e ajustes.
+- [x] Revisão independente e ajustes: watchdog, dependência Webots e saída LiDAR em pasta nova; sete testes aprovados.
 - [ ] Publicação privada no GitHub e conferência de CI.
 - [ ] Sincronização do registro focado no trabalho final no Obsidian.
 

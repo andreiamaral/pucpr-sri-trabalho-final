@@ -2,7 +2,7 @@
   "all_passed": true,
   "check_count": 42,
   "failed": [],
-  "source_hash_count": 125,
+  "source_hash_count": 128,
   "fixed_micro": [
     {
       "confidence": 0.25,

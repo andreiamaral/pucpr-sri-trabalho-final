@@ -1,0 +1,145 @@
+{
+  "all_passed": true,
+  "failure": null,
+  "started_at_utc": "2026-11-07T23:10:43.845799+00:00",
+  "config": {
+    "frame": "map",
+    "initial_pose": [
+      -1.5,
+      -1.5,
+      0.0
+    ],
+    "goals": [
+      [
+        1.5,
+        -1.5,
+        0.0
+      ],
+      [
+        1.5,
+        1.5,
+        1.5707963267948966
+      ],
+      [
+        -1.5,
+        1.5,
+        3.141592653589793
+      ],
+      [
+        -1.5,
+        -1.5,
+        -1.5707963267948966
+      ]
+    ],
+    "arrival_tolerance_m": 0.22,
+    "pose_max_age_wall_s": 1.0,
+    "startup_timeout_wall_s": 120.0,
+    "goal_timeout_wall_s": 180.0
+  },
+  "goals": [
+    {
+      "index": 0,
+      "target": [
+        1.5,
+        -1.5,
+        0.0
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        1.4617522860810557,
+        -1.5246363521992672,
+        0.1314945675881648
+      ],
+      "distance_m": 0.04549546647427351,
+      "pose_fresh": true,
+      "wall_duration_s": 18.368923989999985,
+      "sim_s": 25.095,
+      "truth_world": [
+        1.4931309874580196,
+        -1.457151956696515,
+        0.13743785369709824
+      ],
+      "truth_age_wall_s": 0.045639158000085445,
+      "truth_distance_m": 0.043395139684522396
+    },
+    {
+      "index": 1,
+      "target": [
+        1.5,
+        1.5,
+        1.5707963267948966
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        1.547756036594306,
+        1.388572476534423,
+        1.7140401807691221
+      ],
+      "distance_m": 0.12123007884542686,
+      "pose_fresh": true,
+      "wall_duration_s": 14.567677300000014,
+      "sim_s": 39.661,
+      "truth_world": [
+        1.5191431003098048,
+        1.418755522901751,
+        1.7152873804022934
+      ],
+      "truth_age_wall_s": 0.011604793000060454,
+      "truth_distance_m": 0.08346929584247824
+    },
+    {
+      "index": 2,
+      "target": [
+        -1.5,
+        1.5,
+        3.141592653589793
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        -1.3831515587972742,
+        1.520359001426657,
+        -3.102786310345076
+      ],
+      "distance_m": 0.11860879879080422,
+      "pose_fresh": true,
+      "wall_duration_s": 14.459382870000354,
+      "sim_s": 54.091,
+      "truth_world": [
+        -1.3638290004096425,
+        1.501038070993646,
+        -3.089299402377874
+      ],
+      "truth_age_wall_s": 0.04094079400010742,
+      "truth_distance_m": 0.13617495629088702
+    },
+    {
+      "index": 3,
+      "target": [
+        -1.5,
+        -1.5,
+        -1.5707963267948966
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        -1.5230041474972458,
+        -1.4671540008158916,
+        -1.4281586533940909
+      ],
+      "distance_m": 0.04010050454143296,
+      "pose_fresh": true,
+      "wall_duration_s": 16.75559957700034,
+      "sim_s": 70.835,
+      "truth_world": [
+        -1.4277992545181302,
+        -1.4408537360644003,
+        -1.4200743079318598
+      ],
+      "truth_age_wall_s": 0.03548006700020778,
+      "truth_distance_m": 0.09333396051640246
+    }
+  ],
+  "odom_samples": 1093,
+  "truth_samples": 1324,
+  "tf_lookups_unavailable": 30,
+  "scope": "Gazebo/ROS 2/Nav2; odometry transformed to map at acquisition timestamp; no physical hardware."
+}

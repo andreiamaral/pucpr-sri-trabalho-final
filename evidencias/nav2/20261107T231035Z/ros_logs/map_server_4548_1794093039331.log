@@ -1,0 +1,25 @@
+[INFO] [1794093039.388601902] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794093039.388873196] [map_server]: Creating
+[INFO] [1794093039.642680172] [map_server]: Configuring
+[INFO] [1794093039.642745612] [map_io]: Loading yaml file: /mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/map.yaml
+[INFO] [1794093039.644410927] [map_io]: resolution: 0.05
+[INFO] [1794093039.644427043] [map_io]: origin[0]: -2.8
+[INFO] [1794093039.644430418] [map_io]: origin[1]: -2.8
+[INFO] [1794093039.644432070] [map_io]: origin[2]: 0
+[INFO] [1794093039.644433806] [map_io]: free_thresh: 0.196
+[INFO] [1794093039.644435347] [map_io]: occupied_thresh: 0.65
+[INFO] [1794093039.644437737] [map_io]: mode: trinary
+[INFO] [1794093039.644439893] [map_io]: negate: 0
+[INFO] [1794093039.644570814] [map_io]: Loading image_file: /mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/map.pgm
+[INFO] [1794093039.648978205] [map_io]: Read map /mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/map.pgm: 112 X 112 map @ 0.05 m/cell
+[INFO] [1794093039.670566222] [map_server]: Activating
+[INFO] [1794093039.670692117] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1794093111.569880193] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794093111.569967697] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1794093111.570033250] [map_server]: Deactivating
+[INFO] [1794093111.570042532] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1794093111.580414732] [map_server]: Cleaning up
+[INFO] [1794093111.580501825] [map_server]: Destroying bond (map_server) to lifecycle manager.

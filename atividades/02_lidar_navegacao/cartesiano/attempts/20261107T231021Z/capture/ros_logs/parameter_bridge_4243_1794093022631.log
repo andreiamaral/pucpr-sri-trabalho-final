@@ -1,0 +1,2 @@
+[INFO] [1794093022.641798899] [lidar_pratica_bridge]: Creating GZ->ROS Bridge: [/mestrado_lidar_20261018/scan (gz.msgs.LaserScan) -> /mestrado_lidar_20261018/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[INFO] [1794093032.297955382] [rclcpp]: signal_handler(SIGINT/SIGTERM)

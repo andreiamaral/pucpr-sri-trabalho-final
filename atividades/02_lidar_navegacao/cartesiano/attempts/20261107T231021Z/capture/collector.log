@@ -1,0 +1,22 @@
+[WARN] [1794093022.677680540] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1794093022.678441799] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+Captured 1/20, 720 beams, stamp=1.000000000
+Captured 2/20, 720 beams, stamp=1.100000000
+Captured 3/20, 720 beams, stamp=1.200000000
+Captured 4/20, 720 beams, stamp=1.300000000
+Captured 5/20, 720 beams, stamp=1.400000000
+Captured 6/20, 720 beams, stamp=1.500000000
+Captured 7/20, 720 beams, stamp=1.600000000
+Captured 8/20, 720 beams, stamp=1.700000000
+Captured 9/20, 720 beams, stamp=1.800000000
+Captured 10/20, 720 beams, stamp=1.900000000
+Captured 11/20, 720 beams, stamp=2.000000000
+Captured 12/20, 720 beams, stamp=2.100000000
+Captured 13/20, 720 beams, stamp=2.200000000
+Captured 14/20, 720 beams, stamp=2.300000000
+Captured 15/20, 720 beams, stamp=2.400000000
+Captured 16/20, 720 beams, stamp=2.500000000
+Captured 17/20, 720 beams, stamp=2.600000000
+Captured 18/20, 720 beams, stamp=2.700000000
+Captured 19/20, 720 beams, stamp=2.800000000
+Captured 20/20, 720 beams, stamp=2.900000000

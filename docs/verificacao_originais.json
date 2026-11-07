@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-07",
+  "original_files_checked": 4804,
+  "originals_changed": [],
+  "originals_missing": [],
+  "integrated_derived_files": [
+    {
+      "path": "atividades/02_lidar_navegacao/reativa/AUDITORIA_EXECUCAO.json",
+      "sha256_original": "495e169f4ed190fe6aa1ce94222182ef9e70e541f01bffe8ef6643a90ae03868",
+      "sha256_integrated": "35be0a7896bbfb07765ed411e4b509c6c10b5195c5136e50652d83feb400f3b4"
+    },
+    {
+      "path": "atividades/02_lidar_navegacao/reativa/AUDITORIA_INDEPENDENTE.json",
+      "sha256_original": "495e169f4ed190fe6aa1ce94222182ef9e70e541f01bffe8ef6643a90ae03868",
+      "sha256_integrated": "35be0a7896bbfb07765ed411e4b509c6c10b5195c5136e50652d83feb400f3b4"
+    },
+    {
+      "path": "atividades/02_lidar_navegacao/reativa/scripts/run_scenarios.py",
+      "sha256_original": "c26bcfd203ebec4364f2268a1a589787851ce1ce44f51c9bd2053c35e781b51a",
+      "sha256_integrated": "4e3d7f022fe90783ffd26482531411508076232f7aa2b1703404f6e27d2c4713"
+    },
+    {
+      "path": "atividades/03_tf2/frames/AUDITORIA_INDEPENDENTE.json",
+      "sha256_original": "ccb0e17e70e98db579588fc525d70ad66498a3a7d544c8f21127e57165caac33",
+      "sha256_integrated": "d2a92059a364a46533599f4474d8297300664283ad2a66ae2b1ea4ea06719496"
+    },
+    {
+      "path": "atividades/03_tf2/acumulacao/scripts/run_mapping.py",
+      "sha256_original": "0de908daff21961e5bd3a3e3fe32110c6cbc5b803dba87dbb907a65dc7999d74",
+      "sha256_integrated": "cc013308dbe2cfd29833f29add1671c056641560b6b80baa08a0bf604892de9f"
+    },
+    {
+      "path": "atividades/04_pid_fuzzy/pid/scripts/run_pid.py",
+      "sha256_original": "fa93fccb0e99f6a4e0a26800f1c0ae330f21d495d9fdd2cb07ed5e24cd7617ce",
+      "sha256_integrated": "d501f2db92a120dc811ec6d5cfca92cdf8256326cecd458c77349b94ca4ea5b2"
+    },
+    {
+      "path": "atividades/04_pid_fuzzy/fuzzy/scripts/run_fuzzy.py",
+      "sha256_original": "6b0c518af58b334d367fe226318a647801bccd308d3958de8b8d84df034d9527",
+      "sha256_integrated": "50c7f3486fe23bba26c77c63ab14568dc39c787eab57510d9beed287deef4f02"
+    },
+    {
+      "path": "atividades/04_pid_fuzzy/hibrido/AUDITORIA_INDEPENDENTE.json",
+      "sha256_original": "b2bdbfac2d4cdb3680e7ca6e1f714e7873f6c94cfda39b8fdc0b5c32baf4eb3b",
+      "sha256_integrated": "0585948bb1fe3a4ac90cefb4a8387bf1b731eae53fe2137f9b6e41d9d203d8f4"
+    },
+    {
+      "path": "atividades/04_pid_fuzzy/hibrido/scripts/run_hybrid.py",
+      "sha256_original": "b728a4642c3c96d197d033d1a7ac2ff7200bd5aef3a8da09321dea196e994cf0",
+      "sha256_integrated": "0dae7652146e171545d0301e41acc27d34fb42e9800d0da10196bdacff54a133"
+    },
+    {
+      "path": "atividades/05_visao_yolo/experimento/AUDITORIA_INDEPENDENTE.json",
+      "sha256_original": "02c4f31ecefb60fdc6781b26fdc7efcf665355410cf1609f7ba4cc032daba5ec",
+      "sha256_integrated": "71167650c8ae59d253409c32eedef809cbff20ad370664b2ef0183e24a977f89"
+    },
+    {
+      "path": "atividades/05_visao_yolo/experimento/resultados/download_manifest.json",
+      "sha256_original": "dd7dcfced3cb26660013ba955a00a3d50dbc506c5eb314cd3dbd22a0a017eeed",
+      "sha256_integrated": "5662a2380c38a0f6d64a17d6217b7942ca8a588c8a88c2c0148bbbc72db4d26d"
+    },
+    {
+      "path": "atividades/05_visao_yolo/experimento/ros/selected_run.json",
+      "sha256_original": "9e496888a3ccf97041b2a796b92d5977cbba785a4fe03822bca3552eaba11727",
+      "sha256_integrated": "ce99eac92676f4d3fa1ed18acb3c14434cea71d6b0562fc2050f634f1975d088"
+    },
+    {
+      "path": "atividades/05_visao_yolo/experimento/scripts/run_detection.py",
+      "sha256_original": "0c793e3662c2dcd31356e68ac7af30e7167690253c99ad7c3aef8c9b07504774",
+      "sha256_integrated": "0136b4d595b2cfc3f91841bae4aaa953c306dbdc261254d0b5222960ffdf344f"
+    }
+  ],
+  "note": "Derived files include re-run audits, portable executors, current selections and sanitized temporary download URLs; original source hashes remain preserved."
+}

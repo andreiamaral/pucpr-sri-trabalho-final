@@ -1,0 +1,105 @@
+{
+  "kind": "gazebo_simulated",
+  "hardware_measurements": false,
+  "world_name": "lidar_cartesiano_20261018",
+  "description": "Static horizontal GPU LiDAR; three walls and two boxes. No sensor noise configured.",
+  "world_sdf": "lidar_pratica.sdf",
+  "world_sdf_sha256": "a0d2e7d2e1139de639749af553cc87633895264a767a33fb96520ae8bb7e9820",
+  "sensor_pose_world_xyz_rpy": [
+    0,
+    0,
+    0.3,
+    0,
+    0,
+    0
+  ],
+  "sensor_type": "gpu_lidar",
+  "configured_update_rate_hz": 10,
+  "configured_beams": 720,
+  "configured_min_range_m": 0.1,
+  "configured_max_range_m": 12.0,
+  "coordinate_axes": {
+    "x": "forward",
+    "y": "left",
+    "z": "up"
+  },
+  "obstacles": [
+    {
+      "name": "parede_esquerda",
+      "center_xyz": [
+        0,
+        3.1,
+        0.5
+      ],
+      "size_xyz": [
+        8.2,
+        0.2,
+        1
+      ]
+    },
+    {
+      "name": "parede_direita",
+      "center_xyz": [
+        0,
+        -3.1,
+        0.5
+      ],
+      "size_xyz": [
+        8.2,
+        0.2,
+        1
+      ]
+    },
+    {
+      "name": "parede_traseira",
+      "center_xyz": [
+        -4.1,
+        0,
+        0.5
+      ],
+      "size_xyz": [
+        0.2,
+        6.4,
+        1
+      ]
+    },
+    {
+      "name": "caixa_frontal",
+      "center_xyz": [
+        3,
+        0,
+        0.5
+      ],
+      "size_xyz": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "caixa_diagonal",
+      "center_xyz": [
+        1.5,
+        1.5,
+        0.5
+      ],
+      "size_xyz": [
+        0.8,
+        0.8,
+        1
+      ]
+    }
+  ],
+  "environment": {
+    "ROS_DOMAIN_ID": "187",
+    "ROS_AUTOMATIC_DISCOVERY_RANGE": "LOCALHOST",
+    "ROS_LOCALHOST_ONLY": "1",
+    "GZ_PARTITION": "mestrado_lidar_20261018_4223",
+    "GZ_IP": "127.0.0.1",
+    "LIBGL_ALWAYS_SOFTWARE": "1"
+  },
+  "started_utc": "2026-11-07T23:10:22.220382+00:00",
+  "run_script_sha256": "bc85bbdd31765e214fd4d922553e35d52e9aba2ffcc50599cb288af4efbda79d",
+  "gazebo_sim_version": "8.15.0",
+  "packages": "ros-jazzy-gz-sim-vendor\t0.0.13-1noble.20260905.073557\nros-jazzy-rclpy\t7.1.12-1noble.20260912.162354\nros-jazzy-ros-gz-bridge\t1.0.24-1noble.20260920.234644\nros-jazzy-sensor-msgs\t5.3.8-1noble.20260911.140426"
+}

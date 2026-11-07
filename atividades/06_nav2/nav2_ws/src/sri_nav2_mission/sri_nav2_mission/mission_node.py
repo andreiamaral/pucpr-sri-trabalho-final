@@ -107,6 +107,10 @@ class Mission(Node):
         now = time.monotonic()
         if self.finished:
             return
+        pose_fresh = self.pose is not None and now-self.pose_received <= self.cfg['pose_max_age_wall_s']
+        if not pose_fresh and (self.gate.active is not None or self.results):
+            self.fail('pose_stale')
+            return
         if self.gate.active is None and not self.results:
             if now - self.started > self.cfg['startup_timeout_wall_s']:
                 self.fail('startup_timeout')
@@ -117,7 +121,7 @@ class Mission(Node):
         if not self.nav_active and self.state_future is None and self.state_client.service_is_ready():
             self.state_future = self.state_client.call_async(GetState.Request())
             self.state_future.add_done_callback(self.on_nav_state)
-        if self.gate.active is None and self.pose is not None and self.client.server_is_ready() and self.nav_active:
+        if self.gate.active is None and pose_fresh and self.client.server_is_ready() and self.nav_active:
             self.send_next()
         elif self.goal_started and now - self.goal_started > self.cfg['goal_timeout_wall_s']:
             self.fail('goal_timeout')

@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-11-07T22:49:43.437814+00:00",
+  "created_at_utc": "2026-11-07T23:06:14.342450+00:00",
   "method": "Independent stdlib recalc; controller and driver never imported.",
   "selection_rule": "Exact selection in resultados/selected_runs.json; earlier failed attempts preserved below.",
   "selection_sha256": "e730b71594b2f31d2028ed667fc1391354e5a78a291a6b42f61a1581bcc95f6b",

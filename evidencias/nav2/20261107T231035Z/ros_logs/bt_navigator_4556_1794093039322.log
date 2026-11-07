@@ -1,0 +1,27 @@
+[INFO] [1794093039.353609904] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794093039.382378223] [bt_navigator]: Creating
+[INFO] [1794093040.716699221] [bt_navigator]: Configuring
+[INFO] [1794093040.722030287] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[WARN] [1794093040.727729506] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+Make sure these match your BT and there are not other sources of error codes youreported to your application
+[INFO] [1794093040.767867450] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[INFO] [1794093044.773417785] [bt_navigator]: Activating
+[INFO] [1794093044.822759884] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1794093044.964311330] [bt_navigator]: Begin navigating from current location (-1.50, -1.51) to (1.50, -1.50)
+[INFO] [1794093063.551857977] [bt_navigator]: Goal succeeded
+[INFO] [1794093063.601057520] [bt_navigator]: Begin navigating from current location (1.46, -1.52) to (1.50, 1.50)
+[INFO] [1794093078.151349141] [bt_navigator]: Goal succeeded
+[INFO] [1794093078.202607195] [bt_navigator]: Begin navigating from current location (1.55, 1.39) to (-1.50, 1.50)
+[INFO] [1794093092.873482885] [bt_navigator]: Goal succeeded
+[INFO] [1794093092.928888643] [bt_navigator]: Begin navigating from current location (-1.38, 1.52) to (-1.50, -1.50)
+[INFO] [1794093109.669245252] [bt_navigator]: Goal succeeded
+[INFO] [1794093111.569603060] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794093111.570946218] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1794093111.571024797] [bt_navigator]: Deactivating
+[INFO] [1794093111.571083907] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1794093111.597046720] [bt_navigator]: Cleaning up
+[INFO] [1794093111.973665377] [bt_navigator]: Completed Cleaning up
+[INFO] [1794093111.973720400] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.

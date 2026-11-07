@@ -1,0 +1,21 @@
+{
+  "source": "attempts/20261018T180459Z/front_exit_left/scans.jsonl",
+  "source_sha256": "b6b618f7f710dbd575ce05838170b83dacadce9ff07324ccb2c116d7f75f2cfc",
+  "selected_line_1_based": 1,
+  "selection_rule": "First scan with valid returns in front_exit_left scenario",
+  "header": {
+    "stamp": {
+      "sec": 1792346703,
+      "nanosec": 383756281
+    },
+    "frame_id": "LDS-01"
+  },
+  "ranges": 360,
+  "valid_points": 102,
+  "excluded_ranges": 258,
+  "angle_increment_rad": -0.017501894384622574,
+  "max_inverse_range_error_m": 2.220446049250313e-16,
+  "inverse_range_check_passed": true,
+  "processed_client_date": "2026-11-07",
+  "scope": "Historical native TurtleBot3/Webots LaserScan reprocessed; no new simulation."
+}

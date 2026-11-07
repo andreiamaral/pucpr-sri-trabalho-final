@@ -1,0 +1,113 @@
+{
+  "started_utc": "2026-11-07T23:10:35.535825+00:00",
+  "commands": [
+    {
+      "label": "gazebo",
+      "argv": [
+        "xvfb-run",
+        "-a",
+        "gz",
+        "sim",
+        "-r",
+        "-s",
+        "/mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/world.sdf"
+      ],
+      "pid": 4414
+    },
+    {
+      "label": "bridge",
+      "argv": [
+        "ros2",
+        "run",
+        "ros_gz_bridge",
+        "parameter_bridge",
+        "--ros-args",
+        "-p",
+        "config_file:=/mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/bridge.yaml"
+      ],
+      "pid": 4416
+    },
+    {
+      "label": "robot_state",
+      "argv": [
+        "ros2",
+        "run",
+        "robot_state_publisher",
+        "robot_state_publisher",
+        "--ros-args",
+        "--params-file",
+        "/mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/robot_state.yaml"
+      ],
+      "pid": 4419
+    },
+    {
+      "label": "nav2",
+      "argv": [
+        "ros2",
+        "launch",
+        "nav2_bringup",
+        "bringup_launch.py",
+        "use_sim_time:=true",
+        "map:=/mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/map.yaml",
+        "params_file:=/mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/nav2_params.yaml",
+        "autostart:=true",
+        "use_composition:=False"
+      ],
+      "pid": 4545
+    },
+    {
+      "label": "mission",
+      "argv": [
+        "ros2",
+        "run",
+        "sri_nav2_mission",
+        "mission",
+        "--config",
+        "/mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/atividades/06_nav2/config/mission.yaml",
+        "--out",
+        "/mnt/c/Users/andre/Desktop/MestradoPUC/TrabalhoFinal_SRI/evidencias/nav2/20261107T231035Z"
+      ],
+      "pid": 4792
+    }
+  ],
+  "config_sha256": {
+    "bridge.yaml": "cc39dce413222f55e2799d0658cf5fd1ca0754cf6d0acf595f4cb20a9cb9a53a",
+    "geometry.json": "ed26f051a9d2afde25159172c597d75ae02f08f8257776b685d3355e41de2508",
+    "map.pgm": "9740cf08bb8fef807aaa5bd1d17e918e98d2ba0ace4d169b0b5ff8f7f6fb082d",
+    "map.yaml": "203767479f50c71b52ea1ea2cd2f6c38a044c7215af47a3e8f4882b4df6023eb",
+    "mission.yaml": "aa79f7edf94ea54001fb77b6659c4106e15fd342cacfe74905095f8a0c939484",
+    "model_provenance.json": "0f456e53a578aacfd169b92267ac17411e9012a86a1f6a7b3d87da9197db2ad0",
+    "nav2_params.yaml": "542683759ba6045df50563d42caae037a3111abed5f601e6bf039745aa3e2701",
+    "robot_state.yaml": "4a9e8f49fc284e76d4d27133ce162631e7af1e7430c70910fca6c2cf6349dc4e",
+    "world.sdf": "96592c13e71d4570e466e7b5ba5a6a6ff56cb919cc3ea361b00f9af3c8b50fb8"
+  },
+  "mission_exit_code": 0,
+  "cleanup": [
+    {
+      "label": "mission",
+      "exit_code": 0,
+      "process_group_absent": true
+    },
+    {
+      "label": "nav2",
+      "exit_code": 0,
+      "process_group_absent": true
+    },
+    {
+      "label": "robot_state",
+      "exit_code": 0,
+      "process_group_absent": true
+    },
+    {
+      "label": "bridge",
+      "exit_code": 0,
+      "process_group_absent": true
+    },
+    {
+      "label": "gazebo",
+      "exit_code": -2,
+      "process_group_absent": true
+    }
+  ],
+  "finished_utc": "2026-11-07T23:11:52.840433+00:00"
+}
