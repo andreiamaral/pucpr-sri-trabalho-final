@@ -21,8 +21,13 @@ Data de organização: 07/11/2026. Escopo: conferir atividades 1–5, executar N
 - [x] Pose independente do Gazebo registrada; 16 verificações de aceitação aprovadas na seleção inicial.
 - [x] Seis READMEs, README principal, matriz de requisitos, guia de defesa, gráfico PNG/SVG e CI preparados.
 - [x] Revisão independente e ajustes: watchdog, dependência Webots e saída LiDAR em pasta nova; sete testes aprovados.
-- [ ] Publicação privada no GitHub e conferência de CI.
-- [ ] Sincronização do registro focado no trabalho final no Obsidian.
+- [x] Publicação privada em https://github.com/andreiamaral/pucpr-sri-trabalho-final, branch main; estado remoto conferido.
+- [x] CI configurada e conferida: job hospedado impedido de iniciar por restrição da conta; comandos equivalentes aprovados localmente. Não declarar CI remota verde.
+- [x] Sincronização do registro focado no trabalho final nas duas cópias Obsidian, com hashes iguais e backups dos índices alterados.
+
+## Verificação final
+
+A missão selecionada após o watchdog é `evidencias/nav2/20261107T231035Z`: quatro resultados SUCCEEDED, odometria/TF e referência independente do Gazebo. Além da reprodução nominal em clone limpo, a versão baixada do GitHub é conferida pelos mesmos comandos de estrutura, testes e hashes; o log fica em `evidencias/reproducao_clone/github_checkout_checks.log`.
 
 ## Limitações e dados pendentes
 

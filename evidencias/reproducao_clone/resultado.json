@@ -1,0 +1,109 @@
+{
+  "clone_base_commit": "3915660ca3d437db97a8551167e64c8fd7e9c329",
+  "clone_origin": "local repository clone without hardlinks",
+  "all_four_destinations_succeeded": true,
+  "source_run": "20261107T230713Z",
+  "results": [
+    {
+      "index": 0,
+      "target": [
+        1.5,
+        -1.5,
+        0.0
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        1.4536153113225705,
+        -1.511923950810641,
+        0.14532864775159593
+      ],
+      "distance_m": 0.04789279639608282,
+      "pose_fresh": true,
+      "wall_duration_s": 21.366191367999818,
+      "sim_s": 29.878,
+      "truth_world": [
+        1.4637070706875341,
+        -1.4618533544007464,
+        0.13637190437122243
+      ],
+      "truth_age_wall_s": 0.028882810000141035,
+      "truth_distance_m": 0.052653046336890136
+    },
+    {
+      "index": 1,
+      "target": [
+        1.5,
+        1.5,
+        1.5707963267948966
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        1.510431270537235,
+        1.4494708435252046,
+        1.7297986043452913
+      ],
+      "distance_m": 0.05159464176709963,
+      "pose_fresh": true,
+      "wall_duration_s": 18.45606098899998,
+      "sim_s": 48.316,
+      "truth_world": [
+        1.4743324068071686,
+        1.481646432334544,
+        1.8529362853010385
+      ],
+      "truth_age_wall_s": 0.016447034000066196,
+      "truth_distance_m": 0.031554378243964155
+    },
+    {
+      "index": 2,
+      "target": [
+        -1.5,
+        1.5,
+        3.141592653589793
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        -1.5095380925898296,
+        1.5364575607588273,
+        -2.9936249398953105
+      ],
+      "distance_m": 0.03768459826952849,
+      "pose_fresh": true,
+      "wall_duration_s": 23.954434269000103,
+      "sim_s": 72.251,
+      "truth_world": [
+        -1.4681960328266879,
+        1.5072255908004546,
+        -2.9758875701636747
+      ],
+      "truth_age_wall_s": 0.0009818649996304885,
+      "truth_distance_m": 0.032614436839791205
+    },
+    {
+      "index": 3,
+      "target": [
+        -1.5,
+        -1.5,
+        -1.5707963267948966
+      ],
+      "action_status": 4,
+      "pose_map_from_odom": [
+        -1.518830106068385,
+        -1.4612591514805577,
+        -1.4309700603541142
+      ],
+      "distance_m": 0.04307465889073301,
+      "pose_fresh": true,
+      "wall_duration_s": 18.272747453999727,
+      "sim_s": 90.491,
+      "truth_world": [
+        -1.422770203052257,
+        -1.432319718634707,
+        -1.4048024547416595
+      ],
+      "truth_age_wall_s": 0.041776417000164656,
+      "truth_distance_m": 0.1026891524080067
+    }
+  ],
+  "qualification": "A clean clone executed the nominal four-goal simulation; subsequent pose-age watchdog fix was regression-tested and simulated again in the main copy."
+}

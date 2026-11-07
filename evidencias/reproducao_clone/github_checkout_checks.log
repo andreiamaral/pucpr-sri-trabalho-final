@@ -1,0 +1,39 @@
+2d6e23ccd0a582bcc68c143c40ef03384ec4a694
+{
+  "all_passed": true,
+  "activity_readmes": 6,
+  "local_links_checked": 67,
+  "python_sources_parsed": 118,
+  "files_considered": 2551,
+  "errors": []
+}
+test_action_failure_halts_without_sending_next_goal (test_mission_core.MissionContractTest.test_action_failure_halts_without_sending_next_goal) ... ok
+test_action_success_alone_is_not_measured_arrival (test_mission_core.MissionContractTest.test_action_success_alone_is_not_measured_arrival) ... ok
+test_four_finite_destinations_are_required (test_mission_core.MissionContractTest.test_four_finite_destinations_are_required) ... ok
+test_only_one_goal_can_be_active_and_four_must_complete (test_mission_core.MissionContractTest.test_only_one_goal_can_be_active_and_four_must_complete) ... ok
+test_fresh_pose_allows_first_dispatch (test_pose_watchdog.PoseWatchdogTest.test_fresh_pose_allows_first_dispatch) ... ok
+test_stale_pose_before_first_goal_does_not_dispatch (test_pose_watchdog.PoseWatchdogTest.test_stale_pose_before_first_goal_does_not_dispatch) ... ok
+test_stale_pose_during_active_goal_halts (test_pose_watchdog.PoseWatchdogTest.test_stale_pose_during_active_goal_halts) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+{
+  "all_passed": true,
+  "checks": 17,
+  "failed": [],
+  "run": "evidencias/nav2/20261107T231035Z",
+  "odom_errors_m": [
+    0.04549546647427351,
+    0.12123007884542686,
+    0.11860879879080422,
+    0.04010050454143296
+  ],
+  "gazebo_errors_m": [
+    0.043395139684522396,
+    0.08346929584247824,
+    0.13617495629088702,
+    0.09333396051640246
+  ]
+}
