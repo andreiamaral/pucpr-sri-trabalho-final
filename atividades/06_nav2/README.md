@@ -25,6 +25,21 @@ As metas são `(1,5; -1,5)`, `(1,5; 1,5)`, `(-1,5; 1,5)` e `(-1,5; -1,5)` m no f
 
 A pose verdadeira do Gazebo é coletada por um **PosePublisher usado somente para avaliação**. Não alimenta o controle, a localização ou a escolha das metas. A instrumentação não modifica massas, colisões, juntas ou parâmetros do DiffDrive do modelo oficial.
 
+### Requisito do slide: `/goal_pose` e `/odom`
+
+O enunciado da atividade (slide SRI7) pede publicar cada destino no tópico `/goal_pose` (`geometry_msgs/msg/PoseStamped`) e ler a posição do robô em `/odom` (`nav_msgs/msg/Odometry`). Esta implementação lê `/odom` como pedido, mas envia os destinos pela action `NavigateToPose` do Nav2, que é a interface do `bt_navigator` usada também quando uma meta chega por `/goal_pose` ou pelo botão Nav2 Goal do RViz. Fizemos assim porque a action responde se a meta foi aceita, informa o andamento e devolve o resultado (`SUCCEEDED`, abortada ou cancelada). Com isso, a próxima meta só é enviada depois do resultado e da confirmação da posição a 0,22 m ou menos. Um tópico não devolve nenhuma confirmação.
+
+Para enviar um destino pelo tópico do slide, com a pilha Nav2 ativa, o robô localizado e o mesmo `ROS_DOMAIN_ID` da pilha (o executor completo usa 216), o comando é:
+
+```bash
+source /opt/ros/jazzy/setup.bash
+ros2 topic pub --once /goal_pose geometry_msgs/msg/PoseStamped \
+  "{header: {frame_id: map}, pose: {position: {x: 1.5, y: 1.5, z: 0.0}, orientation: {z: 0.7071, w: 0.7071}}}"
+ros2 topic echo /odom --once
+```
+
+Esse caminho pelo tópico não faz parte das execuções registradas neste repositório e não tem evidência de teste aqui.
+
 ## Código-fonte
 
 - [mission_core.py](nav2_ws/src/sri_nav2_mission/sri_nav2_mission/mission_core.py): valida quatro metas e impede concorrência/avanço sem chegada.

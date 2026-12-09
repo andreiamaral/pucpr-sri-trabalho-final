@@ -10,6 +10,8 @@ Para o feixe `i`, `θ = angle_min + i × angle_increment`, `x = r cos(θ)` e `y 
 
 O avanço nominal é **0,15 m/s**. Durante giro e proteção, a velocidade linear é zero; a velocidade definida não significa translação constante durante toda a manobra.
 
+**Escolha do simulador:** o slide "Simuladores" do SRI03 (Prof. Marco Antonio Simões Teixeira, PUCPR) diz: "Durante a disciplina, utilizaremos o Gazebo, por ser o mais utilizado em projetos com o ROS2; Fiquem à vontade para utilizar outros simuladores!". O mesmo slide cita o Webots entre as opções. Por isso a coleta cartesiana roda no Gazebo e a navegação reativa no Webots R2025a.
+
 ## Código-fonte
 
 - [convert_scan.py](cartesiano/convert_scan.py): filtragem e conversão cartesiana.

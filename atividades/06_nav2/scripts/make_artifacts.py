@@ -56,6 +56,7 @@ def main():
     fig.savefig(output/'trajetoria.svg',bbox_inches='tight')
     plt.close(fig)
     path_length=sum(math.hypot(b['world_x']-a['world_x'],b['world_y']-a['world_y']) for a,b in zip(truth,truth[1:]))
+    path_length_txt=f'{path_length:.2f}'.replace('.',',')
     table='\n'.join(f"| {g['index']+1} | ({g['target'][0]:.1f}, {g['target'][1]:.1f}) | SUCCEEDED (4) | {g['distance_m']*100:.2f} | {g['truth_distance_m']*100:.2f} | {g['wall_duration_s']:.2f} |" for g in result['goals'])
     report=f'''# Nav2 - resultados da missão de quatro destinos
 
@@ -74,7 +75,7 @@ Execução selecionada: `{run.name}` (UTC, 07/11/2026). **Quatro metas concluíd
 - `/odom` foi transformada para `map` no timestamp de aquisição antes da comparação com as metas.
 - Uma meta seguinte só foi enviada depois do resultado SUCCEEDED e de posição recente dentro de **0,22 m**.
 - A referência independente foi a pose do modelo no Gazebo, em eixos alinhados ao mapa. Ela não alimentou o controle.
-- **{len(odom)} amostras de odometria** e **{len(truth)} amostras da pose do Gazebo**; percurso observado de aproximadamente **{path_length:.3f} m** no intervalo registrado pelo observador.
+- **{len(odom)} amostras de odometria** e **{len(truth)} amostras da pose do Gazebo**; percurso observado de aproximadamente **{path_length_txt} m** no intervalo registrado pelo observador.
 - Os cinco grupos de processos criados pelo executor foram confirmados como encerrados.
 
 ## Evidências reproduzíveis

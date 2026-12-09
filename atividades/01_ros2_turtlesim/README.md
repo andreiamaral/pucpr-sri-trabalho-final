@@ -24,6 +24,16 @@ python3 run_lab.py
 
 Para demonstração interativa, execute `ros2 run turtlesim turtlesim_node` em um terminal e, em outro terminal com ROS carregado, `python3 src/position_controller.py --mode square --side 2 --output quadrado.json`. Para uma coordenada, use `--mode target --x 2 --y 8 --output alvo.json`. O observador pode ser executado com `python3 src/pose_observer.py --output pose.csv`.
 
+Para observar a comunicação entre os nós pela linha de comando, como pede a prática, use outro terminal com o ROS carregado e o `turtlesim_node` em execução:
+
+```bash
+ros2 node list                    # nós ativos (ex.: /turtlesim)
+ros2 topic list                   # tópicos, incluindo /turtle1/pose e /turtle1/cmd_vel
+ros2 topic echo /turtle1/pose     # posição (x, y) e orientação (theta) publicadas pelo turtlesim
+```
+
+O `run_lab.py` também executa `ros2 node list` e `ros2 topic info` dos tópicos de pose e velocidade durante o ensaio automático (linhas 60–62).
+
 ## Resultados e evidências
 
 Em **07/11/2026**, nova execução aprovou quadrado, alvo, timeout e ausência inicial de pose. Os erros finais foram **0,04661** e **0,04691**, abaixo da tolerância de 0,05. Houve comando zero e parada observada. Consulte [resultado novo](experimento/results/20261107T224910Z/result.json), CSVs e logs nessa pasta. O ensaio automático usa interface offscreen; os CSVs representam mensagens ROS efetivamente recebidas.

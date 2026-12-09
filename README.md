@@ -40,11 +40,15 @@ python3 -m unittest discover \
 python3 atividades/06_nav2/scripts/verify_run.py
 ```
 
-O segundo comando precisa do pacote Python no caminho: use o overlay ROS compilado (`source atividades/06_nav2/nav2_ws/install/setup.bash`) ou defina `PYTHONPATH=atividades/06_nav2/nav2_ws/src/sri_nav2_mission`. A CI executa verificação estrutural e testes do sequenciamento; **a simulação e a GPU são verificadas localmente**, com logs preservados.
+O segundo comando precisa do pacote Python no caminho: use o overlay ROS compilado (`source atividades/06_nav2/nav2_ws/install/setup.bash`) ou defina `PYTHONPATH=atividades/06_nav2/nav2_ws/src/sri_nav2_mission`. O workflow `.github/workflows/verify.yml` foi preparado para executar a verificação estrutural e os testes do sequenciamento; **a simulação e a GPU são verificadas localmente**, com logs preservados.
+
+**Situação da CI:** as duas execuções do `verify.yml` (07/11/2026) falharam antes de executar qualquer passo (job encerrado em cerca de 2 s, sem passos registrados e sem log disponível no GitHub). Causa em análise; não há indicação de falha nos testes. Os três comandos acima foram executados de novo num clone limpo em 09/12/2026 (Python 3.13, sem ROS) e passaram.
 
 ## Evidências e limites
 
 - [Resultados do Nav2, critérios e tentativas](evidencias/nav2/RELATORIO.md).
+- Apresentação da defesa (09/12/2026), com roteiro: https://andreiamaral.github.io/pucpr-sri-defesa/apresentacao/
+- O artigo da disciplina acompanha esta entrega como documento à parte (ainda sem URL pública).
 - [Conferência das práticas existentes](evidencias/conferencia_atividades_1_a_5/resultado.json): recalcula auditorias dos dados históricos; não representa nova simulação desses experimentos.
 - [Matriz dos requisitos](docs/MATRIZ_REQUISITOS.md) e [roteiro de defesa](docs/DEFESA.md).
 - [Proveniência das cópias](docs/proveniencia_integracao.json): origem, SHA-256 e adaptações de portabilidade. Os originais permanecem na pasta acadêmica de origem.

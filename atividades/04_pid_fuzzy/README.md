@@ -10,6 +10,8 @@ Os três experimentos usam TurtleBot3 Burger / Webots R2025a / ROS 2 Jazzy. O PI
 
 As regras e parâmetros são escolhas de implementação documentadas; não são valores obrigatórios atribuídos ao professor. O controle recebe odometria por encoders e LiDAR; a referência do simulador é usada para avaliação.
 
+**Escolha do simulador:** o slide "Simuladores" do SRI03 (Prof. Marco Antonio Simões Teixeira, PUCPR) diz: "Durante a disciplina, utilizaremos o Gazebo, por ser o mais utilizado em projetos com o ROS2; Fiquem à vontade para utilizar outros simuladores!". O mesmo slide cita o Webots entre as opções. Por isso os três controladores rodam no Webots R2025a.
+
 ## Código-fonte
 
 - [pid_controller.py](pid/scripts/pid_controller.py): P/I/D, erros, saturação e chegada.

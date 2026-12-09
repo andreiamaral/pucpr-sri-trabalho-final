@@ -18,7 +18,7 @@ Execução selecionada: `20261107T231035Z` (UTC, 07/11/2026). **Quatro metas con
 - `/odom` foi transformada para `map` no timestamp de aquisição antes da comparação com as metas.
 - Uma meta seguinte só foi enviada depois do resultado SUCCEEDED e de posição recente dentro de **0,22 m**.
 - A referência independente foi a pose do modelo no Gazebo, em eixos alinhados ao mapa. Ela não alimentou o controle.
-- **1093 amostras de odometria** e **1324 amostras da pose do Gazebo**; percurso observado de aproximadamente **12.340 m** no intervalo registrado pelo observador.
+- **1093 amostras de odometria** e **1324 amostras da pose do Gazebo**; percurso observado de aproximadamente **12,34 m** no intervalo registrado pelo observador.
 - Os cinco grupos de processos criados pelo executor foram confirmados como encerrados.
 
 ## Evidências reproduzíveis

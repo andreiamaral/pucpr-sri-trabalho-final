@@ -10,6 +10,8 @@ Na montagem **Gazebo**, um modelo didático de quatro rodas reproduz os offsets 
 
 Uma transformação converte o ponto por rotação e translação: `p_destino = R × p_origem + t`. É necessário conhecer origem, destino e timestamp; um erro nesses elementos pode produzir um mapa visualmente plausível e incorreto.
 
+**Escolha do simulador:** o slide "Simuladores" do SRI03 (Prof. Marco Antonio Simões Teixeira, PUCPR) diz: "Durante a disciplina, utilizaremos o Gazebo, por ser o mais utilizado em projetos com o ROS2; Fiquem à vontade para utilizar outros simuladores!". O mesmo slide cita o Webots entre as opções. Por isso a montagem dos frames roda no Gazebo e a acumulação em `odom` no Webots R2025a.
+
 ## Código-fonte
 
 - [build_world.py](frames/scripts/build_world.py): modelo de quatro rodas.
